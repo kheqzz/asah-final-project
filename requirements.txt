@@ -1,0 +1,4 @@
+matplotlib==3.10.8 ## KEEP
+matplotlib-inline==0.2.1 ## KEEP
+pandas==2.3.3 # KEEP
+seaborn==0.13.2 # KEEP
