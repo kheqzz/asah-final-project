@@ -1,0 +1,2307 @@
+trx_id,tanggal,jam,menu
+1,2026-09-01,13:22,Americano
+2,2026-09-01,08:15,Americano
+3,2026-09-01,08:16,Americano
+4,2026-09-01,15:25,Americano
+5,2026-09-01,12:38,Americano
+6,2026-09-01,10:27,Americano
+7,2026-09-01,14:08,Americano
+8,2026-09-01,16:57,Arum Manis Espresso
+9,2026-09-01,10:46,Arum Manis Espresso
+10,2026-09-01,11:16,Burnt Butterscohts
+11,2026-09-01,08:32,Burnt Butterscohts
+12,2026-09-01,11:57,Burnt Butterscohts
+13,2026-09-01,15:23,Butterscoth Coffee
+14,2026-09-01,11:32,Caffe Latte
+15,2026-09-01,17:42,Choco-Hazelnut
+16,2026-09-01,12:56,Choco-Hazelnut
+17,2026-09-01,19:02,Creamy Avocado Coffee
+18,2026-09-01,09:02,Creamy Black Coffee
+19,2026-09-01,14:08,Creamy Burnt Butterscohts
+20,2026-09-01,09:33,Creamy Burnt Butterscohts
+21,2026-09-01,11:36,Creamy Burnt Butterscohts
+22,2026-09-01,11:07,Creamy Burnt Butterscohts
+23,2026-09-01,12:30,Creamy Burnt Butterscohts
+24,2026-09-01,09:20,Creamy Burnt Butterscohts
+25,2026-09-01,11:45,Creamy Burnt Butterscohts
+26,2026-09-01,11:30,Creamy Endowment
+27,2026-09-01,11:19,Dark Choco Latte Coffee Series
+28,2026-09-01,11:05,Dark Choco Latte Coffee Series
+29,2026-09-01,12:31,Fruitty Coffee Latte
+30,2026-09-01,12:04,Hazelnut Coffee
+31,2026-09-01,09:12,Lemon Espresso
+32,2026-09-01,12:25,Lemon Espresso
+33,2026-09-01,16:38,Lemon Espresso
+34,2026-09-01,10:36,Lemon Espresso
+35,2026-09-01,09:52,Lemon Espresso
+36,2026-09-01,11:09,Lemon Espresso
+37,2026-09-01,08:52,Lychee Espresso
+38,2026-09-01,15:34,Lychee Espresso
+39,2026-09-01,11:41,Lychee Espresso
+40,2026-09-01,14:48,Mochacino Latte
+41,2026-09-01,16:09,Tropical Espresso
+42,2026-09-01,11:11,Tropical Espresso
+43,2026-09-02,08:45,Americano
+44,2026-09-02,11:33,Americano
+45,2026-09-02,12:48,Americano
+46,2026-09-02,15:52,Arum Manis Espresso
+47,2026-09-02,11:10,Arum Manis Espresso
+48,2026-09-02,12:07,Avocado Coffee
+49,2026-09-02,17:04,Avocado Coffee
+50,2026-09-02,13:52,Creamy Avocado Coffee
+51,2026-09-02,13:13,Creamy Burnt Butterscohts
+52,2026-09-02,15:38,Creamy Burnt Butterscohts
+53,2026-09-02,13:56,Creamy Burnt Butterscohts
+54,2026-09-02,12:49,Creamy Burnt Butterscohts
+55,2026-09-02,11:29,Creamy Burnt Butterscohts
+56,2026-09-02,11:30,Creamy Burnt Butterscohts
+57,2026-09-02,11:47,Creamy Burnt Butterscohts
+58,2026-09-02,16:32,Creamy Burnt Butterscohts
+59,2026-09-02,13:59,Creamy Butterschots Coffee
+60,2026-09-02,10:41,Creamy Matcha Coffee
+61,2026-09-02,17:50,Dark Choco Latte Coffee Series
+62,2026-09-02,13:13,Kopi Susu (Endowment Coffee)
+63,2026-09-02,11:42,Lychee Espresso
+64,2026-09-02,19:16,Strawberry Espresso
+65,2026-09-02,13:37,Strawberry Espresso
+66,2026-09-02,10:43,Strawberry Espresso
+67,2026-09-02,14:56,Tropical Espresso
+68,2026-09-02,17:21,Vanilla Latte
+69,2026-09-03,18:43,Americano
+70,2026-09-03,10:13,Americano
+71,2026-09-03,13:58,Americano
+72,2026-09-03,10:46,Americano
+73,2026-09-03,17:22,Arum Manis Espresso
+74,2026-09-03,11:18,Arum Manis Espresso
+75,2026-09-03,10:42,Butterscoth Coffee
+76,2026-09-03,12:27,Caffe Latte
+77,2026-09-03,17:17,Cappucino Latte
+78,2026-09-03,16:44,Caramel Coffee
+79,2026-09-03,14:32,Caramel Coffee
+80,2026-09-03,18:25,Choco-Caramel
+81,2026-09-03,12:54,Choco-Hazelnut
+82,2026-09-03,13:27,Creamy Avocado Coffee
+83,2026-09-03,14:05,Creamy Burnt Butterscohts
+84,2026-09-03,12:32,Creamy Burnt Butterscohts
+85,2026-09-03,11:54,Creamy Burnt Butterscohts
+86,2026-09-03,17:56,Creamy Burnt Butterscohts
+87,2026-09-03,12:34,Creamy Burnt Butterscohts
+88,2026-09-03,13:57,Creamy Butterschots Coffee
+89,2026-09-03,11:30,Creamy Matcha Coffee
+90,2026-09-03,09:08,Dark Choco Latte Coffee Series
+91,2026-09-03,11:16,Dark Choco Latte Coffee Series
+92,2026-09-03,15:00,Kopi Susu (Endowment Coffee)
+93,2026-09-03,10:09,Lemon Espresso
+94,2026-09-03,10:02,Lemon Espresso
+95,2026-09-03,11:53,Lemon Espresso
+96,2026-09-03,12:07,Lemon Espresso
+97,2026-09-03,18:57,Lychee Espresso
+98,2026-09-03,12:08,Lychee Espresso
+99,2026-09-03,17:52,Lychee Espresso
+100,2026-09-03,10:37,Lychee Espresso
+101,2026-09-03,15:17,Lychee Espresso
+102,2026-09-03,10:48,Mochacino Latte
+103,2026-09-03,09:47,Strawberry Espresso
+104,2026-09-03,12:38,Strawberry Espresso
+105,2026-09-03,11:51,Strawberry Espresso
+106,2026-09-03,12:49,Strawberry Espresso
+107,2026-09-03,13:20,Strawberry Espresso
+108,2026-09-03,15:58,Strawberry Espresso
+109,2026-09-03,19:54,Tropical Espresso
+110,2026-09-03,11:19,Tropical Espresso
+111,2026-09-03,10:17,Tropical Espresso
+112,2026-09-03,16:48,Tropical Espresso
+113,2026-09-03,10:10,Vanilla Latte
+114,2026-09-04,11:10,Americano
+115,2026-09-04,11:46,Americano
+116,2026-09-04,09:57,Americano
+117,2026-09-04,11:12,Burnt Butterscohts
+118,2026-09-04,09:14,Burnt Butterscohts
+119,2026-09-04,09:48,Butterscoth Coffee
+120,2026-09-04,14:33,Cappucino Latte
+121,2026-09-04,13:10,Choco-Caramel
+122,2026-09-04,14:23,Choco-Hazelnut
+123,2026-09-04,11:36,Creamy Avocado Coffee
+124,2026-09-04,11:00,Creamy Burnt Butterscohts
+125,2026-09-04,09:43,Creamy Burnt Butterscohts
+126,2026-09-04,09:02,Creamy Burnt Butterscohts
+127,2026-09-04,09:47,Creamy Burnt Butterscohts
+128,2026-09-04,10:50,Creamy Burnt Butterscohts
+129,2026-09-04,11:44,Creamy Burnt Butterscohts
+130,2026-09-04,12:37,Creamy Burnt Butterscohts
+131,2026-09-04,17:20,Creamy Burnt Butterscohts
+132,2026-09-04,12:29,Creamy Burnt Butterscohts
+133,2026-09-04,15:41,Creamy Burnt Butterscohts
+134,2026-09-04,19:43,Creamy Burnt Butterscohts
+135,2026-09-04,12:06,Creamy Burnt Butterscohts
+136,2026-09-04,09:00,Creamy Burnt Butterscohts
+137,2026-09-04,16:23,Creamy Butterschots Coffee
+138,2026-09-04,12:43,Dark Choco Latte Coffee Series
+139,2026-09-04,13:45,Dark Choco Latte Coffee Series
+140,2026-09-04,12:26,Dark Choco Latte Coffee Series
+141,2026-09-04,11:09,Fruitty Coffee Latte
+142,2026-09-04,08:39,Fruitty Coffee Latte
+143,2026-09-04,19:16,Hazelnut Coffee
+144,2026-09-04,09:26,Lemon Espresso
+145,2026-09-04,12:01,Lemon Espresso
+146,2026-09-04,11:29,Lemon Espresso
+147,2026-09-04,10:21,Lemon Espresso
+148,2026-09-04,11:45,Lemon Espresso
+149,2026-09-04,09:53,Lemon Espresso
+150,2026-09-04,15:07,Lemon Espresso
+151,2026-09-04,09:55,Lychee Espresso
+152,2026-09-04,15:05,Lychee Espresso
+153,2026-09-04,11:18,Lychee Espresso
+154,2026-09-04,14:14,Lychee Espresso
+155,2026-09-04,17:21,Mochacino Latte
+156,2026-09-04,12:06,Strawberry Espresso
+157,2026-09-04,10:20,Strawberry Espresso
+158,2026-09-04,08:18,Tropical Espresso
+159,2026-09-04,13:00,Tropical Espresso
+160,2026-09-04,08:20,Tropical Espresso
+161,2026-09-05,12:53,Americano
+162,2026-09-05,18:20,Americano
+163,2026-09-05,16:52,Americano
+164,2026-09-05,11:02,Americano
+165,2026-09-05,15:46,Americano
+166,2026-09-05,09:12,Arum Manis Espresso
+167,2026-09-05,11:04,Arum Manis Espresso
+168,2026-09-05,12:20,Arum Manis Espresso
+169,2026-09-05,12:23,Burnt Butterscohts
+170,2026-09-05,12:15,Burnt Butterscohts
+171,2026-09-05,16:13,Butterscoth Coffee
+172,2026-09-05,11:12,Butterscoth Coffee
+173,2026-09-05,12:25,Caffe Latte
+174,2026-09-05,12:36,Caffe Latte
+175,2026-09-05,13:50,Cappucino Latte
+176,2026-09-05,10:25,Caramel Coffee
+177,2026-09-05,17:50,Choco-Caramel
+178,2026-09-05,09:38,Choco-Hazelnut
+179,2026-09-05,10:08,Choco-Hazelnut
+180,2026-09-05,12:24,Creamy Black Coffee
+181,2026-09-05,19:07,Creamy Burnt Butterscohts
+182,2026-09-05,10:17,Creamy Burnt Butterscohts
+183,2026-09-05,13:17,Creamy Burnt Butterscohts
+184,2026-09-05,17:22,Creamy Burnt Butterscohts
+185,2026-09-05,11:23,Creamy Burnt Butterscohts
+186,2026-09-05,13:17,Creamy Burnt Butterscohts
+187,2026-09-05,10:46,Creamy Burnt Butterscohts
+188,2026-09-05,11:46,Creamy Burnt Butterscohts
+189,2026-09-05,12:37,Creamy Butterschots Coffee
+190,2026-09-05,11:47,Creamy Endowment
+191,2026-09-05,11:36,Fruitty Coffee Latte
+192,2026-09-05,11:14,Fruitty Coffee Latte
+193,2026-09-05,13:30,Kopi Susu (Endowment Coffee)
+194,2026-09-05,16:03,Kopi Susu (Endowment Coffee)
+195,2026-09-05,10:52,Kopi Susu (Endowment Coffee)
+196,2026-09-05,08:02,Kopi Susu (Endowment Coffee)
+197,2026-09-05,11:13,Lemon Espresso
+198,2026-09-05,14:05,Lemon Espresso
+199,2026-09-05,11:58,Lemon Espresso
+200,2026-09-05,11:15,Lemon Espresso
+201,2026-09-05,16:27,Lemon Espresso
+202,2026-09-05,17:59,Lemon Espresso
+203,2026-09-05,14:11,Lychee Espresso
+204,2026-09-05,17:31,Lychee Espresso
+205,2026-09-05,15:06,Lychee Espresso
+206,2026-09-05,11:42,Lychee Espresso
+207,2026-09-05,13:55,Mochacino Latte
+208,2026-09-05,12:00,Mochacino Latte
+209,2026-09-05,18:58,Strawberry Espresso
+210,2026-09-05,11:03,Strawberry Espresso
+211,2026-09-05,12:51,Tropical Espresso
+212,2026-09-05,12:44,Tropical Espresso
+213,2026-09-05,12:08,Tropical Espresso
+214,2026-09-05,14:14,Tropical Espresso
+215,2026-09-05,09:09,Tropical Espresso
+216,2026-09-05,17:34,Tropical Espresso
+217,2026-09-05,17:07,Vanilla Latte
+218,2026-09-05,11:29,Vanilla Latte
+219,2026-09-05,13:00,Vanilla Latte
+220,2026-09-05,13:37,Vanilla Latte
+221,2026-09-05,15:30,Vanilla Latte
+222,2026-09-07,11:32,Americano
+223,2026-09-07,10:18,Arum Manis Espresso
+224,2026-09-07,11:26,Avocado Coffee
+225,2026-09-07,10:20,Burnt Butterscohts
+226,2026-09-07,08:30,Burnt Butterscohts
+227,2026-09-07,12:36,Butterscoth Coffee
+228,2026-09-07,12:55,Choco-Caramel
+229,2026-09-07,11:35,Creamy Black Coffee
+230,2026-09-07,08:05,Creamy Black Coffee
+231,2026-09-07,10:13,Creamy Burnt Butterscohts
+232,2026-09-07,11:10,Creamy Burnt Butterscohts
+233,2026-09-07,10:22,Creamy Burnt Butterscohts
+234,2026-09-07,16:43,Creamy Burnt Butterscohts
+235,2026-09-07,08:24,Creamy Burnt Butterscohts
+236,2026-09-07,12:54,Creamy Burnt Butterscohts
+237,2026-09-07,13:12,Creamy Burnt Butterscohts
+238,2026-09-07,11:05,Creamy Burnt Butterscohts
+239,2026-09-07,12:42,Creamy Burnt Butterscohts
+240,2026-09-07,14:20,Creamy Burnt Butterscohts
+241,2026-09-07,14:40,Creamy Burnt Butterscohts
+242,2026-09-07,10:52,Creamy Endowment
+243,2026-09-07,10:57,Dark Choco Latte Coffee Series
+244,2026-09-07,13:54,Hazelnut Coffee
+245,2026-09-07,11:07,Kopi Susu (Endowment Coffee)
+246,2026-09-07,15:56,Lemon Espresso
+247,2026-09-07,12:43,Lemon Espresso
+248,2026-09-07,15:35,Lemon Espresso
+249,2026-09-07,12:43,Mochacino Latte
+250,2026-09-07,10:36,Mochacino Latte
+251,2026-09-07,08:15,Strawberry Espresso
+252,2026-09-07,15:44,Tropical Espresso
+253,2026-09-07,10:08,Tropical Espresso
+254,2026-09-07,11:13,Tropical Espresso
+255,2026-09-08,08:36,Americano
+256,2026-09-08,11:13,Americano
+257,2026-09-08,11:52,Americano
+258,2026-09-08,14:44,Americano
+259,2026-09-08,15:08,Americano
+260,2026-09-08,12:04,Americano
+261,2026-09-08,14:13,Arum Manis Espresso
+262,2026-09-08,11:59,Arum Manis Espresso
+263,2026-09-08,10:57,Burnt Butterscohts
+264,2026-09-08,11:52,Burnt Butterscohts
+265,2026-09-08,10:39,Caffe Latte
+266,2026-09-08,08:53,Caramel Coffee
+267,2026-09-08,19:22,Caramel Coffee
+268,2026-09-08,11:50,Creamy Black Coffee
+269,2026-09-08,15:39,Creamy Black Coffee
+270,2026-09-08,17:51,Creamy Black Coffee
+271,2026-09-08,10:01,Creamy Burnt Butterscohts
+272,2026-09-08,08:00,Creamy Burnt Butterscohts
+273,2026-09-08,11:47,Creamy Burnt Butterscohts
+274,2026-09-08,19:23,Creamy Burnt Butterscohts
+275,2026-09-08,11:17,Creamy Burnt Butterscohts
+276,2026-09-08,11:02,Creamy Burnt Butterscohts
+277,2026-09-08,11:03,Creamy Burnt Butterscohts
+278,2026-09-08,12:21,Creamy Burnt Butterscohts
+279,2026-09-08,16:47,Creamy Burnt Butterscohts
+280,2026-09-08,15:07,Creamy Burnt Butterscohts
+281,2026-09-08,09:52,Creamy Butterschots Coffee
+282,2026-09-08,10:42,Creamy Endowment
+283,2026-09-08,11:08,Creamy Matcha Coffee
+284,2026-09-08,11:36,Hazelnut Coffee
+285,2026-09-08,10:48,Kopi Susu (Endowment Coffee)
+286,2026-09-08,09:08,Lemon Espresso
+287,2026-09-08,18:49,Mochacino Latte
+288,2026-09-08,12:29,Strawberry Espresso
+289,2026-09-08,12:28,Tropical Espresso
+290,2026-09-08,13:58,Tropical Espresso
+291,2026-09-08,10:59,Vanilla Latte
+292,2026-09-08,08:31,Vanilla Latte
+293,2026-09-09,13:51,Americano
+294,2026-09-09,11:58,Americano
+295,2026-09-09,10:47,Americano
+296,2026-09-09,12:35,Americano
+297,2026-09-09,13:14,Americano
+298,2026-09-09,11:30,Americano
+299,2026-09-09,09:06,Burnt Butterscohts
+300,2026-09-09,09:32,Butterscoth Coffee
+301,2026-09-09,09:14,Butterscoth Coffee
+302,2026-09-09,16:48,Caramel Coffee
+303,2026-09-09,11:50,Choco-Caramel
+304,2026-09-09,10:43,Choco-Caramel
+305,2026-09-09,10:27,Choco-Caramel
+306,2026-09-09,12:00,Creamy Burnt Butterscohts
+307,2026-09-09,11:11,Creamy Burnt Butterscohts
+308,2026-09-09,17:07,Creamy Burnt Butterscohts
+309,2026-09-09,14:04,Creamy Burnt Butterscohts
+310,2026-09-09,11:03,Creamy Burnt Butterscohts
+311,2026-09-09,13:52,Creamy Burnt Butterscohts
+312,2026-09-09,12:45,Creamy Endowment
+313,2026-09-09,11:26,Dark Choco Latte Coffee Series
+314,2026-09-09,16:41,Fruitty Coffee Latte
+315,2026-09-09,10:00,Hazelnut Coffee
+316,2026-09-09,09:29,Lemon Espresso
+317,2026-09-09,10:19,Lemon Espresso
+318,2026-09-09,10:49,Lemon Espresso
+319,2026-09-09,12:01,Lemon Espresso
+320,2026-09-09,11:03,Lychee Espresso
+321,2026-09-09,09:24,Lychee Espresso
+322,2026-09-09,09:24,Lychee Espresso
+323,2026-09-09,10:38,Mochacino Latte
+324,2026-09-09,11:51,Strawberry Espresso
+325,2026-09-09,10:00,Tropical Espresso
+326,2026-09-09,12:02,Tropical Espresso
+327,2026-09-09,11:38,Tropical Espresso
+328,2026-09-09,15:37,Tropical Espresso
+329,2026-09-10,08:38,Americano
+330,2026-09-10,11:47,Americano
+331,2026-09-10,12:11,Americano
+332,2026-09-10,09:26,Americano
+333,2026-09-10,14:32,Arum Manis Espresso
+334,2026-09-10,10:28,Arum Manis Espresso
+335,2026-09-10,09:27,Avocado Coffee
+336,2026-09-10,10:39,Burnt Butterscohts
+337,2026-09-10,12:12,Burnt Butterscohts
+338,2026-09-10,13:25,Burnt Butterscohts
+339,2026-09-10,15:59,Caffe Latte
+340,2026-09-10,19:09,Caffe Latte
+341,2026-09-10,14:14,Caffe Latte
+342,2026-09-10,10:08,Caramel Coffee
+343,2026-09-10,11:15,Choco-Caramel
+344,2026-09-10,17:40,Creamy Black Coffee
+345,2026-09-10,12:15,Creamy Burnt Butterscohts
+346,2026-09-10,19:16,Creamy Burnt Butterscohts
+347,2026-09-10,14:20,Creamy Burnt Butterscohts
+348,2026-09-10,11:07,Creamy Burnt Butterscohts
+349,2026-09-10,08:10,Creamy Burnt Butterscohts
+350,2026-09-10,16:16,Creamy Burnt Butterscohts
+351,2026-09-10,13:59,Creamy Burnt Butterscohts
+352,2026-09-10,10:11,Creamy Burnt Butterscohts
+353,2026-09-10,10:10,Creamy Burnt Butterscohts
+354,2026-09-10,11:41,Creamy Burnt Butterscohts
+355,2026-09-10,11:00,Creamy Burnt Butterscohts
+356,2026-09-10,11:28,Creamy Burnt Butterscohts
+357,2026-09-10,14:22,Creamy Burnt Butterscohts
+358,2026-09-10,11:13,Creamy Burnt Butterscohts
+359,2026-09-10,10:52,Creamy Burnt Butterscohts
+360,2026-09-10,09:58,Creamy Burnt Butterscohts
+361,2026-09-10,12:24,Creamy Burnt Butterscohts
+362,2026-09-10,12:49,Creamy Butterschots Coffee
+363,2026-09-10,14:15,Creamy Endowment
+364,2026-09-10,15:13,Creamy Endowment
+365,2026-09-10,14:35,Creamy Matcha Coffee
+366,2026-09-10,12:04,Creamy Matcha Coffee
+367,2026-09-10,09:05,Dark Choco Latte Coffee Series
+368,2026-09-10,11:45,Fruitty Coffee Latte
+369,2026-09-10,16:52,Lemon Espresso
+370,2026-09-10,13:57,Lemon Espresso
+371,2026-09-10,17:09,Lemon Espresso
+372,2026-09-10,12:00,Lemon Espresso
+373,2026-09-10,13:40,Lychee Espresso
+374,2026-09-10,11:32,Lychee Espresso
+375,2026-09-10,11:49,Lychee Espresso
+376,2026-09-10,10:38,Strawberry Espresso
+377,2026-09-10,11:11,Strawberry Espresso
+378,2026-09-10,13:10,Strawberry Espresso
+379,2026-09-10,09:31,Tropical Espresso
+380,2026-09-10,15:19,Tropical Espresso
+381,2026-09-10,10:50,Vanilla Latte
+382,2026-09-11,17:16,Americano
+383,2026-09-11,12:01,Americano
+384,2026-09-11,17:06,Americano
+385,2026-09-11,14:26,Americano
+386,2026-09-11,16:54,Americano
+387,2026-09-11,09:29,Americano
+388,2026-09-11,14:42,Arum Manis Espresso
+389,2026-09-11,12:27,Arum Manis Espresso
+390,2026-09-11,11:16,Avocado Coffee
+391,2026-09-11,18:38,Burnt Butterscohts
+392,2026-09-11,11:50,Butterscoth Coffee
+393,2026-09-11,12:09,Butterscoth Coffee
+394,2026-09-11,12:37,Caffe Latte
+395,2026-09-11,11:40,Choco-Caramel
+396,2026-09-11,12:35,Choco-Caramel
+397,2026-09-11,11:33,Choco-Hazelnut
+398,2026-09-11,09:39,Choco-Hazelnut
+399,2026-09-11,15:45,Creamy Burnt Butterscohts
+400,2026-09-11,10:21,Creamy Burnt Butterscohts
+401,2026-09-11,12:51,Creamy Burnt Butterscohts
+402,2026-09-11,11:28,Creamy Burnt Butterscohts
+403,2026-09-11,11:21,Creamy Burnt Butterscohts
+404,2026-09-11,12:02,Creamy Burnt Butterscohts
+405,2026-09-11,10:43,Creamy Burnt Butterscohts
+406,2026-09-11,11:21,Creamy Burnt Butterscohts
+407,2026-09-11,12:48,Creamy Burnt Butterscohts
+408,2026-09-11,13:46,Creamy Burnt Butterscohts
+409,2026-09-11,10:57,Creamy Burnt Butterscohts
+410,2026-09-11,11:18,Creamy Burnt Butterscohts
+411,2026-09-11,10:42,Creamy Burnt Butterscohts
+412,2026-09-11,11:50,Creamy Burnt Butterscohts
+413,2026-09-11,11:16,Creamy Endowment
+414,2026-09-11,13:49,Creamy Endowment
+415,2026-09-11,14:58,Creamy Matcha Coffee
+416,2026-09-11,13:57,Fruitty Coffee Latte
+417,2026-09-11,16:56,Fruitty Coffee Latte
+418,2026-09-11,10:59,Fruitty Coffee Latte
+419,2026-09-11,16:57,Kopi Susu (Endowment Coffee)
+420,2026-09-11,11:08,Lemon Espresso
+421,2026-09-11,13:51,Lemon Espresso
+422,2026-09-11,13:03,Lemon Espresso
+423,2026-09-11,12:23,Lychee Espresso
+424,2026-09-11,11:02,Lychee Espresso
+425,2026-09-11,11:24,Strawberry Espresso
+426,2026-09-11,14:59,Strawberry Espresso
+427,2026-09-11,15:17,Strawberry Espresso
+428,2026-09-11,08:18,Tropical Espresso
+429,2026-09-11,13:45,Tropical Espresso
+430,2026-09-11,12:49,Tropical Espresso
+431,2026-09-11,09:27,Tropical Espresso
+432,2026-09-11,13:03,Tropical Espresso
+433,2026-09-11,12:52,Tropical Espresso
+434,2026-09-11,11:54,Tropical Espresso
+435,2026-09-11,11:36,Tropical Espresso
+436,2026-09-11,12:15,Tropical Espresso
+437,2026-09-11,11:19,Tropical Espresso
+438,2026-09-11,09:44,Tropical Espresso
+439,2026-09-11,12:54,Vanilla Latte
+440,2026-09-12,11:03,Americano
+441,2026-09-12,12:01,Americano
+442,2026-09-12,15:45,Americano
+443,2026-09-12,10:10,Americano
+444,2026-09-12,17:06,Americano
+445,2026-09-12,11:03,Americano
+446,2026-09-12,15:23,Arum Manis Espresso
+447,2026-09-12,12:18,Burnt Butterscohts
+448,2026-09-12,08:45,Butterscoth Coffee
+449,2026-09-12,09:00,Butterscoth Coffee
+450,2026-09-12,13:07,Caffe Latte
+451,2026-09-12,16:43,Caffe Latte
+452,2026-09-12,10:39,Creamy Avocado Coffee
+453,2026-09-12,11:48,Creamy Black Coffee
+454,2026-09-12,14:13,Creamy Burnt Butterscohts
+455,2026-09-12,11:07,Creamy Burnt Butterscohts
+456,2026-09-12,19:44,Creamy Burnt Butterscohts
+457,2026-09-12,11:30,Creamy Burnt Butterscohts
+458,2026-09-12,11:14,Creamy Burnt Butterscohts
+459,2026-09-12,18:29,Creamy Burnt Butterscohts
+460,2026-09-12,10:33,Creamy Butterschots Coffee
+461,2026-09-12,11:11,Creamy Endowment
+462,2026-09-12,09:18,Dark Choco Latte Coffee Series
+463,2026-09-12,10:40,Dark Choco Latte Coffee Series
+464,2026-09-12,13:38,Hazelnut Coffee
+465,2026-09-12,12:18,Hazelnut Coffee
+466,2026-09-12,10:42,Hazelnut Coffee
+467,2026-09-12,10:53,Lemon Espresso
+468,2026-09-12,09:18,Lemon Espresso
+469,2026-09-12,13:52,Lemon Espresso
+470,2026-09-12,13:28,Lemon Espresso
+471,2026-09-12,10:15,Lemon Espresso
+472,2026-09-12,13:04,Lemon Espresso
+473,2026-09-12,12:35,Lychee Espresso
+474,2026-09-12,10:56,Lychee Espresso
+475,2026-09-12,11:00,Lychee Espresso
+476,2026-09-12,18:59,Lychee Espresso
+477,2026-09-12,11:25,Lychee Espresso
+478,2026-09-12,17:21,Mochacino Latte
+479,2026-09-12,12:19,Mochacino Latte
+480,2026-09-12,13:43,Mochacino Latte
+481,2026-09-12,09:07,Strawberry Espresso
+482,2026-09-12,14:01,Strawberry Espresso
+483,2026-09-12,11:02,Strawberry Espresso
+484,2026-09-12,08:21,Vanilla Latte
+485,2026-09-14,11:19,Americano
+486,2026-09-14,11:57,Americano
+487,2026-09-14,13:49,Arum Manis Espresso
+488,2026-09-14,19:51,Avocado Coffee
+489,2026-09-14,15:51,Burnt Butterscohts
+490,2026-09-14,19:03,Burnt Butterscohts
+491,2026-09-14,14:51,Cappucino Latte
+492,2026-09-14,12:11,Choco-Hazelnut
+493,2026-09-14,12:20,Creamy Burnt Butterscohts
+494,2026-09-14,16:27,Creamy Burnt Butterscohts
+495,2026-09-14,11:47,Creamy Burnt Butterscohts
+496,2026-09-14,12:37,Creamy Burnt Butterscohts
+497,2026-09-14,13:55,Creamy Burnt Butterscohts
+498,2026-09-14,13:17,Creamy Burnt Butterscohts
+499,2026-09-14,11:05,Creamy Burnt Butterscohts
+500,2026-09-14,11:24,Creamy Burnt Butterscohts
+501,2026-09-14,11:14,Dark Choco Latte Coffee Series
+502,2026-09-14,10:21,Hazelnut Coffee
+503,2026-09-14,15:33,Hazelnut Coffee
+504,2026-09-14,11:25,Hazelnut Coffee
+505,2026-09-14,10:33,Kopi Susu (Endowment Coffee)
+506,2026-09-14,17:51,Kopi Susu (Endowment Coffee)
+507,2026-09-14,10:23,Lemon Espresso
+508,2026-09-14,16:09,Lemon Espresso
+509,2026-09-14,11:39,Lemon Espresso
+510,2026-09-14,14:54,Lychee Espresso
+511,2026-09-14,12:26,Lychee Espresso
+512,2026-09-14,09:33,Mochacino Latte
+513,2026-09-14,09:17,Strawberry Espresso
+514,2026-09-14,11:29,Strawberry Espresso
+515,2026-09-14,13:42,Strawberry Espresso
+516,2026-09-14,14:41,Strawberry Espresso
+517,2026-09-14,12:20,Tropical Espresso
+518,2026-09-14,08:45,Tropical Espresso
+519,2026-09-14,13:26,Vanilla Latte
+520,2026-09-15,10:21,Americano
+521,2026-09-15,19:20,Americano
+522,2026-09-15,11:38,Americano
+523,2026-09-15,13:47,Americano
+524,2026-09-15,10:01,Americano
+525,2026-09-15,09:45,Arum Manis Espresso
+526,2026-09-15,18:49,Avocado Coffee
+527,2026-09-15,12:31,Butterscoth Coffee
+528,2026-09-15,11:12,Caffe Latte
+529,2026-09-15,09:21,Caffe Latte
+530,2026-09-15,17:01,Caramel Coffee
+531,2026-09-15,10:41,Choco-Hazelnut
+532,2026-09-15,15:41,Creamy Black Coffee
+533,2026-09-15,13:46,Creamy Black Coffee
+534,2026-09-15,11:19,Creamy Burnt Butterscohts
+535,2026-09-15,09:06,Creamy Burnt Butterscohts
+536,2026-09-15,13:52,Creamy Burnt Butterscohts
+537,2026-09-15,15:33,Creamy Burnt Butterscohts
+538,2026-09-15,17:55,Creamy Burnt Butterscohts
+539,2026-09-15,11:25,Creamy Burnt Butterscohts
+540,2026-09-15,16:54,Creamy Burnt Butterscohts
+541,2026-09-15,12:31,Creamy Butterschots Coffee
+542,2026-09-15,12:22,Creamy Butterschots Coffee
+543,2026-09-15,12:14,Creamy Butterschots Coffee
+544,2026-09-15,09:57,Creamy Endowment
+545,2026-09-15,10:47,Creamy Endowment
+546,2026-09-15,08:59,Creamy Matcha Coffee
+547,2026-09-15,10:38,Dark Choco Latte Coffee Series
+548,2026-09-15,10:44,Fruitty Coffee Latte
+549,2026-09-15,10:39,Hazelnut Coffee
+550,2026-09-15,13:19,Hazelnut Coffee
+551,2026-09-15,10:51,Lemon Espresso
+552,2026-09-15,12:56,Lemon Espresso
+553,2026-09-15,17:57,Lemon Espresso
+554,2026-09-15,10:41,Lychee Espresso
+555,2026-09-15,12:59,Mochacino Latte
+556,2026-09-15,11:26,Strawberry Espresso
+557,2026-09-15,08:06,Strawberry Espresso
+558,2026-09-15,09:21,Tropical Espresso
+559,2026-09-15,08:41,Tropical Espresso
+560,2026-09-15,18:08,Tropical Espresso
+561,2026-09-15,19:17,Tropical Espresso
+562,2026-09-15,13:29,Vanilla Latte
+563,2026-09-16,11:45,Americano
+564,2026-09-16,11:37,Americano
+565,2026-09-16,14:07,Americano
+566,2026-09-16,16:40,Americano
+567,2026-09-16,09:11,Arum Manis Espresso
+568,2026-09-16,12:28,Arum Manis Espresso
+569,2026-09-16,11:19,Arum Manis Espresso
+570,2026-09-16,11:14,Avocado Coffee
+571,2026-09-16,10:09,Burnt Butterscohts
+572,2026-09-16,13:15,Butterscoth Coffee
+573,2026-09-16,09:40,Caffe Latte
+574,2026-09-16,10:21,Caffe Latte
+575,2026-09-16,09:30,Choco-Hazelnut
+576,2026-09-16,11:10,Creamy Black Coffee
+577,2026-09-16,11:53,Creamy Burnt Butterscohts
+578,2026-09-16,08:50,Creamy Burnt Butterscohts
+579,2026-09-16,11:19,Creamy Burnt Butterscohts
+580,2026-09-16,12:54,Creamy Burnt Butterscohts
+581,2026-09-16,16:51,Creamy Burnt Butterscohts
+582,2026-09-16,12:28,Creamy Burnt Butterscohts
+583,2026-09-16,18:13,Creamy Burnt Butterscohts
+584,2026-09-16,08:23,Creamy Burnt Butterscohts
+585,2026-09-16,11:54,Creamy Burnt Butterscohts
+586,2026-09-16,11:37,Creamy Burnt Butterscohts
+587,2026-09-16,09:33,Creamy Endowment
+588,2026-09-16,08:53,Creamy Endowment
+589,2026-09-16,13:01,Creamy Matcha Coffee
+590,2026-09-16,12:14,Lemon Espresso
+591,2026-09-16,08:59,Lemon Espresso
+592,2026-09-16,12:23,Lychee Espresso
+593,2026-09-16,13:01,Lychee Espresso
+594,2026-09-16,12:10,Lychee Espresso
+595,2026-09-16,09:02,Lychee Espresso
+596,2026-09-16,17:14,Lychee Espresso
+597,2026-09-16,15:50,Lychee Espresso
+598,2026-09-16,09:54,Mochacino Latte
+599,2026-09-16,15:15,Strawberry Espresso
+600,2026-09-16,17:34,Strawberry Espresso
+601,2026-09-16,18:44,Tropical Espresso
+602,2026-09-16,09:12,Tropical Espresso
+603,2026-09-16,12:35,Tropical Espresso
+604,2026-09-16,15:36,Vanilla Latte
+605,2026-09-17,08:33,Americano
+606,2026-09-17,15:46,Americano
+607,2026-09-17,12:01,Americano
+608,2026-09-17,11:06,Americano
+609,2026-09-17,08:00,Americano
+610,2026-09-17,11:02,Americano
+611,2026-09-17,09:14,Arum Manis Espresso
+612,2026-09-17,12:28,Burnt Butterscohts
+613,2026-09-17,09:06,Burnt Butterscohts
+614,2026-09-17,14:45,Burnt Butterscohts
+615,2026-09-17,09:09,Butterscoth Coffee
+616,2026-09-17,12:52,Caffe Latte
+617,2026-09-17,08:21,Caffe Latte
+618,2026-09-17,13:24,Caramel Coffee
+619,2026-09-17,12:17,Caramel Coffee
+620,2026-09-17,09:39,Choco-Caramel
+621,2026-09-17,16:06,Creamy Avocado Coffee
+622,2026-09-17,14:43,Creamy Black Coffee
+623,2026-09-17,16:26,Creamy Burnt Butterscohts
+624,2026-09-17,11:00,Creamy Burnt Butterscohts
+625,2026-09-17,11:17,Creamy Burnt Butterscohts
+626,2026-09-17,12:10,Creamy Butterschots Coffee
+627,2026-09-17,12:06,Creamy Endowment
+628,2026-09-17,11:25,Creamy Endowment
+629,2026-09-17,14:40,Dark Choco Latte Coffee Series
+630,2026-09-17,12:44,Fruitty Coffee Latte
+631,2026-09-17,12:42,Kopi Susu (Endowment Coffee)
+632,2026-09-17,17:01,Kopi Susu (Endowment Coffee)
+633,2026-09-17,13:23,Lemon Espresso
+634,2026-09-17,15:25,Lemon Espresso
+635,2026-09-17,17:44,Lemon Espresso
+636,2026-09-17,11:37,Lemon Espresso
+637,2026-09-17,11:06,Lychee Espresso
+638,2026-09-17,10:56,Mochacino Latte
+639,2026-09-17,08:37,Mochacino Latte
+640,2026-09-17,13:59,Mochacino Latte
+641,2026-09-17,17:03,Mochacino Latte
+642,2026-09-17,08:02,Strawberry Espresso
+643,2026-09-17,11:57,Strawberry Espresso
+644,2026-09-17,12:22,Strawberry Espresso
+645,2026-09-17,08:14,Tropical Espresso
+646,2026-09-17,13:24,Tropical Espresso
+647,2026-09-18,13:16,Americano
+648,2026-09-18,08:48,Americano
+649,2026-09-18,13:43,Americano
+650,2026-09-18,13:27,Americano
+651,2026-09-18,16:10,Americano
+652,2026-09-18,16:42,Americano
+653,2026-09-18,10:31,Americano
+654,2026-09-18,11:45,Americano
+655,2026-09-18,16:32,Americano
+656,2026-09-18,12:23,Americano
+657,2026-09-18,09:13,Americano
+658,2026-09-18,11:15,Americano
+659,2026-09-18,13:40,Americano
+660,2026-09-18,11:20,Americano
+661,2026-09-18,11:31,Arum Manis Espresso
+662,2026-09-18,19:43,Arum Manis Espresso
+663,2026-09-18,15:13,Avocado Coffee
+664,2026-09-18,18:06,Butterscoth Coffee
+665,2026-09-18,09:29,Butterscoth Coffee
+666,2026-09-18,12:08,Choco-Caramel
+667,2026-09-18,12:10,Choco-Caramel
+668,2026-09-18,13:06,Creamy Avocado Coffee
+669,2026-09-18,12:55,Creamy Avocado Coffee
+670,2026-09-18,16:20,Creamy Black Coffee
+671,2026-09-18,14:59,Creamy Burnt Butterscohts
+672,2026-09-18,17:08,Creamy Burnt Butterscohts
+673,2026-09-18,10:32,Creamy Burnt Butterscohts
+674,2026-09-18,17:02,Creamy Burnt Butterscohts
+675,2026-09-18,11:25,Creamy Burnt Butterscohts
+676,2026-09-18,10:48,Creamy Burnt Butterscohts
+677,2026-09-18,16:56,Creamy Matcha Coffee
+678,2026-09-18,16:24,Dark Choco Latte Coffee Series
+679,2026-09-18,12:33,Dark Choco Latte Coffee Series
+680,2026-09-18,11:40,Hazelnut Coffee
+681,2026-09-18,14:05,Hazelnut Coffee
+682,2026-09-18,10:37,Hazelnut Coffee
+683,2026-09-18,08:36,Lemon Espresso
+684,2026-09-18,11:32,Lemon Espresso
+685,2026-09-18,10:17,Lemon Espresso
+686,2026-09-18,17:59,Lemon Espresso
+687,2026-09-18,16:01,Lemon Espresso
+688,2026-09-18,12:00,Lemon Espresso
+689,2026-09-18,11:45,Lychee Espresso
+690,2026-09-18,16:26,Lychee Espresso
+691,2026-09-18,16:52,Lychee Espresso
+692,2026-09-18,10:13,Lychee Espresso
+693,2026-09-18,13:05,Lychee Espresso
+694,2026-09-18,12:42,Lychee Espresso
+695,2026-09-18,12:58,Lychee Espresso
+696,2026-09-18,08:32,Mochacino Latte
+697,2026-09-18,13:20,Strawberry Espresso
+698,2026-09-18,10:48,Strawberry Espresso
+699,2026-09-18,11:01,Strawberry Espresso
+700,2026-09-18,10:16,Strawberry Espresso
+701,2026-09-18,10:57,Tropical Espresso
+702,2026-09-18,10:28,Tropical Espresso
+703,2026-09-18,10:02,Vanilla Latte
+704,2026-09-19,11:38,Americano
+705,2026-09-19,12:02,Americano
+706,2026-09-19,13:57,Arum Manis Espresso
+707,2026-09-19,12:19,Arum Manis Espresso
+708,2026-09-19,09:49,Avocado Coffee
+709,2026-09-19,10:27,Burnt Butterscohts
+710,2026-09-19,10:58,Butterscoth Coffee
+711,2026-09-19,11:35,Butterscoth Coffee
+712,2026-09-19,10:08,Cappucino Latte
+713,2026-09-19,09:46,Choco-Hazelnut
+714,2026-09-19,12:52,Creamy Avocado Coffee
+715,2026-09-19,18:30,Creamy Avocado Coffee
+716,2026-09-19,11:54,Creamy Avocado Coffee
+717,2026-09-19,11:15,Creamy Black Coffee
+718,2026-09-19,14:13,Creamy Burnt Butterscohts
+719,2026-09-19,12:41,Creamy Burnt Butterscohts
+720,2026-09-19,18:04,Creamy Burnt Butterscohts
+721,2026-09-19,11:32,Creamy Burnt Butterscohts
+722,2026-09-19,09:06,Creamy Burnt Butterscohts
+723,2026-09-19,12:25,Creamy Butterschots Coffee
+724,2026-09-19,16:42,Creamy Matcha Coffee
+725,2026-09-19,13:41,Creamy Matcha Coffee
+726,2026-09-19,15:32,Dark Choco Latte Coffee Series
+727,2026-09-19,10:17,Lemon Espresso
+728,2026-09-19,13:56,Lemon Espresso
+729,2026-09-19,09:37,Lemon Espresso
+730,2026-09-19,11:54,Lemon Espresso
+731,2026-09-19,14:55,Lemon Espresso
+732,2026-09-19,08:04,Lemon Espresso
+733,2026-09-19,14:10,Lemon Espresso
+734,2026-09-19,13:30,Lemon Espresso
+735,2026-09-19,10:06,Lychee Espresso
+736,2026-09-19,15:19,Lychee Espresso
+737,2026-09-19,18:16,Lychee Espresso
+738,2026-09-19,13:20,Mochacino Latte
+739,2026-09-19,11:01,Mochacino Latte
+740,2026-09-19,09:02,Strawberry Espresso
+741,2026-09-19,12:52,Strawberry Espresso
+742,2026-09-19,11:25,Strawberry Espresso
+743,2026-09-19,16:36,Tropical Espresso
+744,2026-09-19,09:12,Tropical Espresso
+745,2026-09-19,13:05,Vanilla Latte
+746,2026-09-21,13:44,Americano
+747,2026-09-21,13:08,Americano
+748,2026-09-21,10:42,Americano
+749,2026-09-21,18:28,Americano
+750,2026-09-21,19:02,Arum Manis Espresso
+751,2026-09-21,11:32,Avocado Coffee
+752,2026-09-21,12:19,Avocado Coffee
+753,2026-09-21,09:53,Creamy Burnt Butterscohts
+754,2026-09-21,10:10,Creamy Burnt Butterscohts
+755,2026-09-21,12:00,Creamy Burnt Butterscohts
+756,2026-09-21,13:26,Creamy Burnt Butterscohts
+757,2026-09-21,14:11,Creamy Burnt Butterscohts
+758,2026-09-21,11:50,Creamy Burnt Butterscohts
+759,2026-09-21,14:16,Creamy Burnt Butterscohts
+760,2026-09-21,11:16,Creamy Burnt Butterscohts
+761,2026-09-21,08:03,Creamy Butterschots Coffee
+762,2026-09-21,19:41,Fruitty Coffee Latte
+763,2026-09-21,18:23,Lemon Espresso
+764,2026-09-21,17:01,Lemon Espresso
+765,2026-09-21,09:42,Lychee Espresso
+766,2026-09-21,13:19,Lychee Espresso
+767,2026-09-21,18:02,Lychee Espresso
+768,2026-09-21,11:13,Strawberry Espresso
+769,2026-09-21,17:43,Strawberry Espresso
+770,2026-09-21,16:29,Strawberry Espresso
+771,2026-09-21,11:08,Tropical Espresso
+772,2026-09-21,12:43,Tropical Espresso
+773,2026-09-21,11:55,Tropical Espresso
+774,2026-09-21,13:25,Vanilla Latte
+775,2026-09-22,09:53,Americano
+776,2026-09-22,09:54,Americano
+777,2026-09-22,13:38,Americano
+778,2026-09-22,09:44,Americano
+779,2026-09-22,10:40,Americano
+780,2026-09-22,09:45,Arum Manis Espresso
+781,2026-09-22,12:47,Avocado Coffee
+782,2026-09-22,09:32,Burnt Butterscohts
+783,2026-09-22,13:20,Caffe Latte
+784,2026-09-22,10:54,Caramel Coffee
+785,2026-09-22,12:08,Choco-Caramel
+786,2026-09-22,10:56,Choco-Hazelnut
+787,2026-09-22,12:23,Choco-Hazelnut
+788,2026-09-22,11:56,Creamy Avocado Coffee
+789,2026-09-22,19:40,Creamy Avocado Coffee
+790,2026-09-22,12:55,Creamy Black Coffee
+791,2026-09-22,09:11,Creamy Burnt Butterscohts
+792,2026-09-22,09:34,Creamy Burnt Butterscohts
+793,2026-09-22,15:26,Creamy Burnt Butterscohts
+794,2026-09-22,11:34,Creamy Burnt Butterscohts
+795,2026-09-22,09:05,Creamy Burnt Butterscohts
+796,2026-09-22,14:44,Creamy Burnt Butterscohts
+797,2026-09-22,08:41,Creamy Burnt Butterscohts
+798,2026-09-22,09:42,Creamy Burnt Butterscohts
+799,2026-09-22,11:29,Creamy Butterschots Coffee
+800,2026-09-22,14:08,Creamy Matcha Coffee
+801,2026-09-22,17:07,Creamy Matcha Coffee
+802,2026-09-22,09:55,Dark Choco Latte Coffee Series
+803,2026-09-22,13:39,Kopi Susu (Endowment Coffee)
+804,2026-09-22,11:39,Kopi Susu (Endowment Coffee)
+805,2026-09-22,17:59,Lychee Espresso
+806,2026-09-22,12:54,Lychee Espresso
+807,2026-09-22,13:23,Strawberry Espresso
+808,2026-09-22,13:39,Strawberry Espresso
+809,2026-09-22,17:22,Tropical Espresso
+810,2026-09-22,08:48,Tropical Espresso
+811,2026-09-22,11:23,Tropical Espresso
+812,2026-09-22,13:54,Tropical Espresso
+813,2026-09-22,10:47,Tropical Espresso
+814,2026-09-22,09:12,Tropical Espresso
+815,2026-09-22,15:16,Vanilla Latte
+816,2026-09-23,11:50,Americano
+817,2026-09-23,12:31,Americano
+818,2026-09-23,09:10,Americano
+819,2026-09-23,10:32,Americano
+820,2026-09-23,19:04,Americano
+821,2026-09-23,11:04,Americano
+822,2026-09-23,10:42,Americano
+823,2026-09-23,09:10,Arum Manis Espresso
+824,2026-09-23,12:38,Arum Manis Espresso
+825,2026-09-23,12:54,Arum Manis Espresso
+826,2026-09-23,10:47,Butterscoth Coffee
+827,2026-09-23,11:22,Caramel Coffee
+828,2026-09-23,13:18,Caramel Coffee
+829,2026-09-23,12:03,Caramel Coffee
+830,2026-09-23,19:06,Choco-Caramel
+831,2026-09-23,09:23,Choco-Caramel
+832,2026-09-23,10:24,Choco-Caramel
+833,2026-09-23,12:21,Choco-Caramel
+834,2026-09-23,18:39,Choco-Hazelnut
+835,2026-09-23,09:44,Creamy Black Coffee
+836,2026-09-23,13:34,Creamy Burnt Butterscohts
+837,2026-09-23,13:39,Creamy Burnt Butterscohts
+838,2026-09-23,11:46,Creamy Burnt Butterscohts
+839,2026-09-23,09:40,Creamy Burnt Butterscohts
+840,2026-09-23,10:36,Creamy Burnt Butterscohts
+841,2026-09-23,13:25,Creamy Burnt Butterscohts
+842,2026-09-23,13:42,Creamy Burnt Butterscohts
+843,2026-09-23,15:48,Creamy Burnt Butterscohts
+844,2026-09-23,10:00,Creamy Burnt Butterscohts
+845,2026-09-23,12:59,Creamy Burnt Butterscohts
+846,2026-09-23,16:10,Creamy Endowment
+847,2026-09-23,15:02,Fruitty Coffee Latte
+848,2026-09-23,10:33,Lemon Espresso
+849,2026-09-23,17:48,Lemon Espresso
+850,2026-09-23,13:17,Lemon Espresso
+851,2026-09-23,11:39,Lemon Espresso
+852,2026-09-23,15:07,Lemon Espresso
+853,2026-09-23,13:04,Lychee Espresso
+854,2026-09-23,13:56,Lychee Espresso
+855,2026-09-23,14:55,Lychee Espresso
+856,2026-09-23,15:23,Lychee Espresso
+857,2026-09-23,12:11,Lychee Espresso
+858,2026-09-23,09:58,Lychee Espresso
+859,2026-09-23,11:01,Strawberry Espresso
+860,2026-09-23,10:00,Strawberry Espresso
+861,2026-09-23,19:40,Vanilla Latte
+862,2026-09-24,19:17,Americano
+863,2026-09-24,08:05,Americano
+864,2026-09-24,11:40,Americano
+865,2026-09-24,12:22,Avocado Coffee
+866,2026-09-24,11:09,Caramel Coffee
+867,2026-09-24,11:36,Caramel Coffee
+868,2026-09-24,12:02,Creamy Black Coffee
+869,2026-09-24,08:57,Creamy Burnt Butterscohts
+870,2026-09-24,09:59,Creamy Burnt Butterscohts
+871,2026-09-24,11:35,Creamy Burnt Butterscohts
+872,2026-09-24,10:41,Creamy Burnt Butterscohts
+873,2026-09-24,15:03,Creamy Burnt Butterscohts
+874,2026-09-24,10:00,Creamy Burnt Butterscohts
+875,2026-09-24,19:09,Creamy Burnt Butterscohts
+876,2026-09-24,16:49,Creamy Burnt Butterscohts
+877,2026-09-24,11:45,Creamy Burnt Butterscohts
+878,2026-09-24,16:49,Creamy Butterschots Coffee
+879,2026-09-24,17:00,Dark Choco Latte Coffee Series
+880,2026-09-24,10:10,Dark Choco Latte Coffee Series
+881,2026-09-24,11:21,Fruitty Coffee Latte
+882,2026-09-24,16:30,Hazelnut Coffee
+883,2026-09-24,09:15,Kopi Susu (Endowment Coffee)
+884,2026-09-24,10:56,Lemon Espresso
+885,2026-09-24,13:11,Lemon Espresso
+886,2026-09-24,19:53,Lemon Espresso
+887,2026-09-24,19:26,Strawberry Espresso
+888,2026-09-24,12:47,Strawberry Espresso
+889,2026-09-24,11:13,Strawberry Espresso
+890,2026-09-24,17:18,Strawberry Espresso
+891,2026-09-24,11:34,Tropical Espresso
+892,2026-09-24,15:50,Tropical Espresso
+893,2026-09-24,13:26,Tropical Espresso
+894,2026-09-24,08:31,Tropical Espresso
+895,2026-09-25,09:33,Americano
+896,2026-09-25,10:40,Americano
+897,2026-09-25,10:36,Americano
+898,2026-09-25,13:32,Americano
+899,2026-09-25,18:05,Americano
+900,2026-09-25,11:09,Americano
+901,2026-09-25,10:59,Americano
+902,2026-09-25,09:02,Americano
+903,2026-09-25,10:37,Arum Manis Espresso
+904,2026-09-25,14:18,Arum Manis Espresso
+905,2026-09-25,13:05,Arum Manis Espresso
+906,2026-09-25,12:30,Arum Manis Espresso
+907,2026-09-25,12:15,Avocado Coffee
+908,2026-09-25,11:37,Burnt Butterscohts
+909,2026-09-25,09:24,Burnt Butterscohts
+910,2026-09-25,10:33,Butterscoth Coffee
+911,2026-09-25,18:36,Caffe Latte
+912,2026-09-25,14:06,Caffe Latte
+913,2026-09-25,17:41,Caramel Coffee
+914,2026-09-25,12:12,Choco-Caramel
+915,2026-09-25,13:45,Creamy Avocado Coffee
+916,2026-09-25,09:20,Creamy Black Coffee
+917,2026-09-25,11:01,Creamy Black Coffee
+918,2026-09-25,09:04,Creamy Black Coffee
+919,2026-09-25,10:37,Creamy Burnt Butterscohts
+920,2026-09-25,09:34,Creamy Burnt Butterscohts
+921,2026-09-25,10:09,Creamy Burnt Butterscohts
+922,2026-09-25,15:49,Creamy Burnt Butterscohts
+923,2026-09-25,10:51,Creamy Burnt Butterscohts
+924,2026-09-25,10:20,Creamy Burnt Butterscohts
+925,2026-09-25,19:46,Creamy Burnt Butterscohts
+926,2026-09-25,16:37,Creamy Burnt Butterscohts
+927,2026-09-25,10:37,Creamy Burnt Butterscohts
+928,2026-09-25,11:50,Creamy Burnt Butterscohts
+929,2026-09-25,11:33,Creamy Burnt Butterscohts
+930,2026-09-25,11:22,Fruitty Coffee Latte
+931,2026-09-25,10:28,Fruitty Coffee Latte
+932,2026-09-25,09:14,Fruitty Coffee Latte
+933,2026-09-25,13:12,Hazelnut Coffee
+934,2026-09-25,13:15,Lemon Espresso
+935,2026-09-25,10:25,Lemon Espresso
+936,2026-09-25,14:52,Lemon Espresso
+937,2026-09-25,13:41,Lemon Espresso
+938,2026-09-25,17:42,Mochacino Latte
+939,2026-09-25,15:36,Strawberry Espresso
+940,2026-09-25,11:24,Strawberry Espresso
+941,2026-09-25,11:28,Strawberry Espresso
+942,2026-09-25,14:16,Strawberry Espresso
+943,2026-09-25,12:26,Strawberry Espresso
+944,2026-09-25,18:44,Strawberry Espresso
+945,2026-09-25,15:16,Tropical Espresso
+946,2026-09-25,09:41,Tropical Espresso
+947,2026-09-25,10:55,Tropical Espresso
+948,2026-09-25,10:41,Tropical Espresso
+949,2026-09-25,10:46,Tropical Espresso
+950,2026-09-25,13:13,Vanilla Latte
+951,2026-09-25,19:01,Vanilla Latte
+952,2026-09-26,16:13,Americano
+953,2026-09-26,10:26,Americano
+954,2026-09-26,16:03,Americano
+955,2026-09-26,16:43,Americano
+956,2026-09-26,16:10,Americano
+957,2026-09-26,11:57,Americano
+958,2026-09-26,09:52,Americano
+959,2026-09-26,12:42,Americano
+960,2026-09-26,16:42,Americano
+961,2026-09-26,11:47,Americano
+962,2026-09-26,11:21,Arum Manis Espresso
+963,2026-09-26,09:05,Arum Manis Espresso
+964,2026-09-26,11:15,Arum Manis Espresso
+965,2026-09-26,12:40,Avocado Coffee
+966,2026-09-26,09:23,Avocado Coffee
+967,2026-09-26,11:26,Avocado Coffee
+968,2026-09-26,08:30,Burnt Butterscohts
+969,2026-09-26,13:18,Burnt Butterscohts
+970,2026-09-26,10:38,Butterscoth Coffee
+971,2026-09-26,11:02,Butterscoth Coffee
+972,2026-09-26,12:46,Cappucino Latte
+973,2026-09-26,18:45,Cappucino Latte
+974,2026-09-26,11:21,Caramel Coffee
+975,2026-09-26,12:17,Choco-Caramel
+976,2026-09-26,11:50,Choco-Hazelnut
+977,2026-09-26,11:10,Creamy Avocado Coffee
+978,2026-09-26,12:02,Creamy Avocado Coffee
+979,2026-09-26,17:32,Creamy Avocado Coffee
+980,2026-09-26,11:45,Creamy Black Coffee
+981,2026-09-26,09:33,Creamy Black Coffee
+982,2026-09-26,09:15,Creamy Black Coffee
+983,2026-09-26,18:20,Creamy Burnt Butterscohts
+984,2026-09-26,16:05,Creamy Burnt Butterscohts
+985,2026-09-26,11:37,Creamy Burnt Butterscohts
+986,2026-09-26,08:04,Creamy Burnt Butterscohts
+987,2026-09-26,13:03,Creamy Burnt Butterscohts
+988,2026-09-26,11:20,Creamy Burnt Butterscohts
+989,2026-09-26,12:29,Creamy Burnt Butterscohts
+990,2026-09-26,15:49,Creamy Burnt Butterscohts
+991,2026-09-26,15:01,Creamy Butterschots Coffee
+992,2026-09-26,10:57,Creamy Endowment
+993,2026-09-26,17:00,Creamy Endowment
+994,2026-09-26,12:43,Hazelnut Coffee
+995,2026-09-26,17:47,Hazelnut Coffee
+996,2026-09-26,12:43,Kopi Susu (Endowment Coffee)
+997,2026-09-26,15:04,Lemon Espresso
+998,2026-09-26,10:52,Lemon Espresso
+999,2026-09-26,13:04,Lemon Espresso
+1000,2026-09-26,19:52,Lemon Espresso
+1001,2026-09-26,12:21,Lemon Espresso
+1002,2026-09-26,10:53,Lemon Espresso
+1003,2026-09-26,12:23,Lemon Espresso
+1004,2026-09-26,19:27,Lychee Espresso
+1005,2026-09-26,12:44,Lychee Espresso
+1006,2026-09-26,10:39,Mochacino Latte
+1007,2026-09-26,09:56,Mochacino Latte
+1008,2026-09-26,12:10,Mochacino Latte
+1009,2026-09-26,14:42,Strawberry Espresso
+1010,2026-09-26,11:08,Tropical Espresso
+1011,2026-09-26,10:11,Tropical Espresso
+1012,2026-09-26,12:41,Vanilla Latte
+1013,2026-09-28,11:08,Americano
+1014,2026-09-28,10:35,Americano
+1015,2026-09-28,11:06,Americano
+1016,2026-09-28,14:17,Americano
+1017,2026-09-28,11:54,Arum Manis Espresso
+1018,2026-09-28,10:17,Arum Manis Espresso
+1019,2026-09-28,10:42,Avocado Coffee
+1020,2026-09-28,15:31,Caramel Coffee
+1021,2026-09-28,18:26,Choco-Caramel
+1022,2026-09-28,11:46,Choco-Hazelnut
+1023,2026-09-28,09:27,Creamy Avocado Coffee
+1024,2026-09-28,08:47,Creamy Black Coffee
+1025,2026-09-28,08:37,Creamy Burnt Butterscohts
+1026,2026-09-28,11:14,Creamy Burnt Butterscohts
+1027,2026-09-28,12:04,Creamy Burnt Butterscohts
+1028,2026-09-28,12:43,Creamy Burnt Butterscohts
+1029,2026-09-28,12:00,Creamy Burnt Butterscohts
+1030,2026-09-28,12:12,Dark Choco Latte Coffee Series
+1031,2026-09-28,15:21,Lychee Espresso
+1032,2026-09-28,11:18,Mochacino Latte
+1033,2026-09-28,11:26,Strawberry Espresso
+1034,2026-09-28,16:08,Strawberry Espresso
+1035,2026-09-28,09:59,Tropical Espresso
+1036,2026-09-29,12:19,Americano
+1037,2026-09-29,17:05,Americano
+1038,2026-09-29,11:08,Americano
+1039,2026-09-29,11:11,Americano
+1040,2026-09-29,11:20,Americano
+1041,2026-09-29,12:27,Americano
+1042,2026-09-29,10:09,Americano
+1043,2026-09-29,11:06,Arum Manis Espresso
+1044,2026-09-29,11:27,Avocado Coffee
+1045,2026-09-29,08:36,Caffe Latte
+1046,2026-09-29,10:23,Caffe Latte
+1047,2026-09-29,10:19,Choco-Hazelnut
+1048,2026-09-29,09:21,Creamy Avocado Coffee
+1049,2026-09-29,12:06,Creamy Avocado Coffee
+1050,2026-09-29,19:37,Creamy Black Coffee
+1051,2026-09-29,11:59,Creamy Black Coffee
+1052,2026-09-29,13:16,Creamy Black Coffee
+1053,2026-09-29,08:02,Creamy Black Coffee
+1054,2026-09-29,14:51,Creamy Black Coffee
+1055,2026-09-29,08:31,Creamy Burnt Butterscohts
+1056,2026-09-29,08:34,Creamy Burnt Butterscohts
+1057,2026-09-29,11:13,Creamy Burnt Butterscohts
+1058,2026-09-29,09:54,Creamy Burnt Butterscohts
+1059,2026-09-29,17:49,Creamy Burnt Butterscohts
+1060,2026-09-29,14:57,Creamy Burnt Butterscohts
+1061,2026-09-29,09:42,Creamy Burnt Butterscohts
+1062,2026-09-29,12:58,Creamy Matcha Coffee
+1063,2026-09-29,09:36,Dark Choco Latte Coffee Series
+1064,2026-09-29,11:49,Dark Choco Latte Coffee Series
+1065,2026-09-29,08:52,Dark Choco Latte Coffee Series
+1066,2026-09-29,11:49,Dark Choco Latte Coffee Series
+1067,2026-09-29,08:56,Fruitty Coffee Latte
+1068,2026-09-29,09:38,Hazelnut Coffee
+1069,2026-09-29,16:59,Lemon Espresso
+1070,2026-09-29,19:45,Lemon Espresso
+1071,2026-09-29,10:52,Lemon Espresso
+1072,2026-09-29,15:05,Lemon Espresso
+1073,2026-09-29,12:56,Lychee Espresso
+1074,2026-09-29,09:15,Lychee Espresso
+1075,2026-09-29,17:55,Strawberry Espresso
+1076,2026-09-29,16:52,Strawberry Espresso
+1077,2026-09-29,15:11,Tropical Espresso
+1078,2026-09-29,11:26,Tropical Espresso
+1079,2026-09-29,15:39,Tropical Espresso
+1080,2026-09-30,17:43,Americano
+1081,2026-09-30,11:49,Americano
+1082,2026-09-30,13:49,Americano
+1083,2026-09-30,11:05,Arum Manis Espresso
+1084,2026-09-30,14:46,Arum Manis Espresso
+1085,2026-09-30,14:59,Butterscoth Coffee
+1086,2026-09-30,11:20,Butterscoth Coffee
+1087,2026-09-30,13:00,Caffe Latte
+1088,2026-09-30,10:44,Cappucino Latte
+1089,2026-09-30,12:46,Choco-Caramel
+1090,2026-09-30,11:35,Choco-Caramel
+1091,2026-09-30,13:40,Creamy Black Coffee
+1092,2026-09-30,12:13,Creamy Black Coffee
+1093,2026-09-30,10:37,Creamy Burnt Butterscohts
+1094,2026-09-30,11:04,Creamy Burnt Butterscohts
+1095,2026-09-30,10:04,Creamy Burnt Butterscohts
+1096,2026-09-30,11:51,Creamy Burnt Butterscohts
+1097,2026-09-30,12:54,Creamy Burnt Butterscohts
+1098,2026-09-30,16:20,Creamy Burnt Butterscohts
+1099,2026-09-30,12:57,Creamy Burnt Butterscohts
+1100,2026-09-30,12:57,Creamy Butterschots Coffee
+1101,2026-09-30,08:20,Creamy Endowment
+1102,2026-09-30,12:04,Creamy Matcha Coffee
+1103,2026-09-30,10:00,Lemon Espresso
+1104,2026-09-30,15:32,Lemon Espresso
+1105,2026-09-30,12:41,Lemon Espresso
+1106,2026-09-30,10:23,Lemon Espresso
+1107,2026-09-30,11:50,Lychee Espresso
+1108,2026-09-30,10:55,Mochacino Latte
+1109,2026-09-30,11:47,Strawberry Espresso
+1110,2026-09-30,10:28,Strawberry Espresso
+1111,2026-09-30,18:31,Strawberry Espresso
+1112,2026-09-30,11:41,Strawberry Espresso
+1113,2026-09-30,18:18,Tropical Espresso
+1114,2026-09-30,13:30,Vanilla Latte
+1115,2026-10-01,19:37,Americano
+1116,2026-10-01,13:26,Americano
+1117,2026-10-01,18:31,Americano
+1118,2026-10-01,10:38,Americano
+1119,2026-10-01,11:58,Americano
+1120,2026-10-01,08:58,Americano
+1121,2026-10-01,14:39,Americano
+1122,2026-10-01,12:33,Americano
+1123,2026-10-01,08:50,Americano
+1124,2026-10-01,18:53,Americano
+1125,2026-10-01,17:37,Arum Manis Espresso
+1126,2026-10-01,11:32,Arum Manis Espresso
+1127,2026-10-01,11:08,Avocado Coffee
+1128,2026-10-01,14:09,Burnt Butterscohts
+1129,2026-10-01,17:10,Burnt Butterscohts
+1130,2026-10-01,18:50,Butterscoth Coffee
+1131,2026-10-01,12:52,Cappucino Latte
+1132,2026-10-01,14:39,Choco-Caramel
+1133,2026-10-01,12:30,Choco-Hazelnut
+1134,2026-10-01,08:54,Choco-Hazelnut
+1135,2026-10-01,12:31,Creamy Burnt Butterscohts
+1136,2026-10-01,12:05,Creamy Burnt Butterscohts
+1137,2026-10-01,12:54,Creamy Burnt Butterscohts
+1138,2026-10-01,10:18,Creamy Butterschots Coffee
+1139,2026-10-01,11:08,Creamy Butterschots Coffee
+1140,2026-10-01,08:44,Hazelnut Coffee
+1141,2026-10-01,12:16,Kopi Susu (Endowment Coffee)
+1142,2026-10-01,17:05,Lemon Espresso
+1143,2026-10-01,11:05,Lemon Espresso
+1144,2026-10-01,10:34,Lychee Espresso
+1145,2026-10-01,10:21,Strawberry Espresso
+1146,2026-10-01,12:39,Strawberry Espresso
+1147,2026-10-01,13:35,Strawberry Espresso
+1148,2026-10-01,09:02,Strawberry Espresso
+1149,2026-10-01,18:05,Tropical Espresso
+1150,2026-10-01,11:38,Tropical Espresso
+1151,2026-10-01,09:56,Tropical Espresso
+1152,2026-10-01,11:21,Tropical Espresso
+1153,2026-10-01,18:37,Tropical Espresso
+1154,2026-10-01,12:03,Tropical Espresso
+1155,2026-10-02,10:15,Americano
+1156,2026-10-02,10:24,Americano
+1157,2026-10-02,09:56,Americano
+1158,2026-10-02,12:26,Americano
+1159,2026-10-02,11:21,Arum Manis Espresso
+1160,2026-10-02,10:49,Arum Manis Espresso
+1161,2026-10-02,15:35,Avocado Coffee
+1162,2026-10-02,11:17,Caffe Latte
+1163,2026-10-02,11:01,Caffe Latte
+1164,2026-10-02,16:41,Caramel Coffee
+1165,2026-10-02,11:05,Choco-Caramel
+1166,2026-10-02,12:31,Choco-Hazelnut
+1167,2026-10-02,11:40,Creamy Avocado Coffee
+1168,2026-10-02,17:09,Creamy Black Coffee
+1169,2026-10-02,14:41,Creamy Black Coffee
+1170,2026-10-02,18:19,Creamy Burnt Butterscohts
+1171,2026-10-02,18:36,Creamy Burnt Butterscohts
+1172,2026-10-02,16:00,Creamy Burnt Butterscohts
+1173,2026-10-02,15:06,Creamy Burnt Butterscohts
+1174,2026-10-02,13:38,Creamy Burnt Butterscohts
+1175,2026-10-02,11:14,Creamy Burnt Butterscohts
+1176,2026-10-02,11:43,Creamy Burnt Butterscohts
+1177,2026-10-02,19:13,Creamy Burnt Butterscohts
+1178,2026-10-02,11:07,Creamy Burnt Butterscohts
+1179,2026-10-02,11:02,Creamy Burnt Butterscohts
+1180,2026-10-02,10:27,Creamy Burnt Butterscohts
+1181,2026-10-02,09:59,Creamy Burnt Butterscohts
+1182,2026-10-02,17:28,Creamy Burnt Butterscohts
+1183,2026-10-02,12:44,Creamy Burnt Butterscohts
+1184,2026-10-02,13:10,Creamy Burnt Butterscohts
+1185,2026-10-02,13:07,Dark Choco Latte Coffee Series
+1186,2026-10-02,14:41,Fruitty Coffee Latte
+1187,2026-10-02,10:12,Fruitty Coffee Latte
+1188,2026-10-02,12:55,Kopi Susu (Endowment Coffee)
+1189,2026-10-02,16:51,Lemon Espresso
+1190,2026-10-02,09:51,Lemon Espresso
+1191,2026-10-02,10:19,Lemon Espresso
+1192,2026-10-02,12:20,Lemon Espresso
+1193,2026-10-02,08:04,Lemon Espresso
+1194,2026-10-02,14:48,Lemon Espresso
+1195,2026-10-02,10:20,Lemon Espresso
+1196,2026-10-02,13:13,Lychee Espresso
+1197,2026-10-02,08:27,Mochacino Latte
+1198,2026-10-02,11:19,Strawberry Espresso
+1199,2026-10-02,16:29,Strawberry Espresso
+1200,2026-10-02,12:26,Strawberry Espresso
+1201,2026-10-02,08:02,Strawberry Espresso
+1202,2026-10-02,12:07,Strawberry Espresso
+1203,2026-10-02,10:56,Tropical Espresso
+1204,2026-10-02,11:03,Tropical Espresso
+1205,2026-10-02,11:48,Tropical Espresso
+1206,2026-10-02,10:07,Tropical Espresso
+1207,2026-10-02,13:56,Tropical Espresso
+1208,2026-10-03,11:55,Americano
+1209,2026-10-03,13:15,Americano
+1210,2026-10-03,15:01,Americano
+1211,2026-10-03,13:55,Americano
+1212,2026-10-03,10:25,Americano
+1213,2026-10-03,12:35,Americano
+1214,2026-10-03,12:56,Americano
+1215,2026-10-03,17:20,Americano
+1216,2026-10-03,19:27,Caffe Latte
+1217,2026-10-03,13:41,Caramel Coffee
+1218,2026-10-03,19:18,Choco-Caramel
+1219,2026-10-03,12:10,Choco-Hazelnut
+1220,2026-10-03,08:54,Choco-Hazelnut
+1221,2026-10-03,11:45,Creamy Black Coffee
+1222,2026-10-03,13:35,Creamy Black Coffee
+1223,2026-10-03,13:10,Creamy Burnt Butterscohts
+1224,2026-10-03,14:02,Creamy Burnt Butterscohts
+1225,2026-10-03,19:23,Creamy Burnt Butterscohts
+1226,2026-10-03,13:13,Creamy Burnt Butterscohts
+1227,2026-10-03,19:58,Creamy Burnt Butterscohts
+1228,2026-10-03,08:14,Creamy Burnt Butterscohts
+1229,2026-10-03,15:22,Creamy Burnt Butterscohts
+1230,2026-10-03,17:47,Creamy Burnt Butterscohts
+1231,2026-10-03,11:19,Creamy Burnt Butterscohts
+1232,2026-10-03,11:47,Creamy Burnt Butterscohts
+1233,2026-10-03,09:20,Creamy Endowment
+1234,2026-10-03,19:55,Creamy Matcha Coffee
+1235,2026-10-03,17:07,Creamy Matcha Coffee
+1236,2026-10-03,16:38,Fruitty Coffee Latte
+1237,2026-10-03,12:24,Fruitty Coffee Latte
+1238,2026-10-03,09:45,Kopi Susu (Endowment Coffee)
+1239,2026-10-03,19:18,Lemon Espresso
+1240,2026-10-03,10:28,Lemon Espresso
+1241,2026-10-03,15:53,Lemon Espresso
+1242,2026-10-03,09:04,Lemon Espresso
+1243,2026-10-03,13:56,Lemon Espresso
+1244,2026-10-03,08:26,Lemon Espresso
+1245,2026-10-03,10:25,Lychee Espresso
+1246,2026-10-03,11:07,Mochacino Latte
+1247,2026-10-03,15:47,Strawberry Espresso
+1248,2026-10-03,15:36,Tropical Espresso
+1249,2026-10-03,13:36,Tropical Espresso
+1250,2026-10-03,18:07,Vanilla Latte
+1251,2026-10-05,13:59,Americano
+1252,2026-10-05,15:09,Americano
+1253,2026-10-05,12:21,Americano
+1254,2026-10-05,11:50,Arum Manis Espresso
+1255,2026-10-05,13:01,Caramel Coffee
+1256,2026-10-05,11:25,Choco-Caramel
+1257,2026-10-05,12:52,Choco-Hazelnut
+1258,2026-10-05,15:01,Creamy Black Coffee
+1259,2026-10-05,10:44,Creamy Black Coffee
+1260,2026-10-05,15:42,Creamy Burnt Butterscohts
+1261,2026-10-05,13:27,Creamy Burnt Butterscohts
+1262,2026-10-05,13:32,Creamy Burnt Butterscohts
+1263,2026-10-05,18:46,Creamy Burnt Butterscohts
+1264,2026-10-05,15:44,Creamy Burnt Butterscohts
+1265,2026-10-05,11:47,Creamy Burnt Butterscohts
+1266,2026-10-05,11:37,Creamy Burnt Butterscohts
+1267,2026-10-05,08:40,Creamy Burnt Butterscohts
+1268,2026-10-05,09:30,Creamy Burnt Butterscohts
+1269,2026-10-05,15:58,Creamy Matcha Coffee
+1270,2026-10-05,10:20,Fruitty Coffee Latte
+1271,2026-10-05,09:56,Hazelnut Coffee
+1272,2026-10-05,14:40,Hazelnut Coffee
+1273,2026-10-05,17:20,Hazelnut Coffee
+1274,2026-10-05,10:13,Hazelnut Coffee
+1275,2026-10-05,10:20,Lychee Espresso
+1276,2026-10-05,11:55,Lychee Espresso
+1277,2026-10-05,11:00,Lychee Espresso
+1278,2026-10-05,09:35,Lychee Espresso
+1279,2026-10-05,15:33,Lychee Espresso
+1280,2026-10-05,11:46,Lychee Espresso
+1281,2026-10-05,15:49,Lychee Espresso
+1282,2026-10-05,11:09,Strawberry Espresso
+1283,2026-10-05,09:48,Tropical Espresso
+1284,2026-10-05,14:12,Vanilla Latte
+1285,2026-10-05,10:14,Vanilla Latte
+1286,2026-10-06,19:34,Americano
+1287,2026-10-06,17:55,Americano
+1288,2026-10-06,11:22,Americano
+1289,2026-10-06,17:22,Americano
+1290,2026-10-06,14:49,Americano
+1291,2026-10-06,11:55,Arum Manis Espresso
+1292,2026-10-06,09:37,Burnt Butterscohts
+1293,2026-10-06,13:26,Caffe Latte
+1294,2026-10-06,12:03,Cappucino Latte
+1295,2026-10-06,17:17,Cappucino Latte
+1296,2026-10-06,13:01,Choco-Caramel
+1297,2026-10-06,12:14,Creamy Avocado Coffee
+1298,2026-10-06,11:36,Creamy Avocado Coffee
+1299,2026-10-06,15:22,Creamy Burnt Butterscohts
+1300,2026-10-06,13:18,Creamy Burnt Butterscohts
+1301,2026-10-06,11:04,Creamy Burnt Butterscohts
+1302,2026-10-06,10:31,Creamy Burnt Butterscohts
+1303,2026-10-06,11:35,Creamy Burnt Butterscohts
+1304,2026-10-06,11:20,Creamy Burnt Butterscohts
+1305,2026-10-06,10:43,Creamy Burnt Butterscohts
+1306,2026-10-06,09:46,Creamy Burnt Butterscohts
+1307,2026-10-06,17:53,Creamy Burnt Butterscohts
+1308,2026-10-06,12:45,Creamy Burnt Butterscohts
+1309,2026-10-06,10:36,Creamy Burnt Butterscohts
+1310,2026-10-06,10:23,Creamy Butterschots Coffee
+1311,2026-10-06,16:16,Creamy Endowment
+1312,2026-10-06,12:42,Creamy Matcha Coffee
+1313,2026-10-06,10:35,Dark Choco Latte Coffee Series
+1314,2026-10-06,12:01,Fruitty Coffee Latte
+1315,2026-10-06,16:39,Hazelnut Coffee
+1316,2026-10-06,11:40,Kopi Susu (Endowment Coffee)
+1317,2026-10-06,11:16,Kopi Susu (Endowment Coffee)
+1318,2026-10-06,10:00,Kopi Susu (Endowment Coffee)
+1319,2026-10-06,14:53,Lemon Espresso
+1320,2026-10-06,10:44,Lemon Espresso
+1321,2026-10-06,15:47,Lychee Espresso
+1322,2026-10-06,08:54,Lychee Espresso
+1323,2026-10-06,11:26,Lychee Espresso
+1324,2026-10-06,10:26,Strawberry Espresso
+1325,2026-10-06,09:20,Strawberry Espresso
+1326,2026-10-06,19:59,Strawberry Espresso
+1327,2026-10-06,12:34,Strawberry Espresso
+1328,2026-10-06,11:48,Tropical Espresso
+1329,2026-10-06,15:37,Tropical Espresso
+1330,2026-10-06,13:41,Vanilla Latte
+1331,2026-10-07,16:28,Americano
+1332,2026-10-07,16:08,Americano
+1333,2026-10-07,10:44,Americano
+1334,2026-10-07,11:38,Americano
+1335,2026-10-07,10:55,Americano
+1336,2026-10-07,11:56,Americano
+1337,2026-10-07,16:53,Americano
+1338,2026-10-07,10:40,Arum Manis Espresso
+1339,2026-10-07,13:04,Avocado Coffee
+1340,2026-10-07,10:54,Butterscoth Coffee
+1341,2026-10-07,11:49,Butterscoth Coffee
+1342,2026-10-07,10:05,Caramel Coffee
+1343,2026-10-07,10:36,Caramel Coffee
+1344,2026-10-07,11:54,Choco-Caramel
+1345,2026-10-07,10:16,Choco-Caramel
+1346,2026-10-07,12:09,Creamy Black Coffee
+1347,2026-10-07,10:14,Creamy Burnt Butterscohts
+1348,2026-10-07,12:43,Creamy Burnt Butterscohts
+1349,2026-10-07,11:51,Creamy Burnt Butterscohts
+1350,2026-10-07,19:14,Creamy Burnt Butterscohts
+1351,2026-10-07,13:34,Creamy Burnt Butterscohts
+1352,2026-10-07,11:18,Creamy Burnt Butterscohts
+1353,2026-10-07,13:34,Creamy Burnt Butterscohts
+1354,2026-10-07,10:05,Creamy Burnt Butterscohts
+1355,2026-10-07,12:49,Creamy Burnt Butterscohts
+1356,2026-10-07,12:34,Creamy Burnt Butterscohts
+1357,2026-10-07,10:58,Creamy Matcha Coffee
+1358,2026-10-07,14:10,Dark Choco Latte Coffee Series
+1359,2026-10-07,11:47,Fruitty Coffee Latte
+1360,2026-10-07,10:28,Hazelnut Coffee
+1361,2026-10-07,11:37,Lemon Espresso
+1362,2026-10-07,15:55,Lemon Espresso
+1363,2026-10-07,15:58,Lemon Espresso
+1364,2026-10-07,11:45,Lemon Espresso
+1365,2026-10-07,09:57,Lychee Espresso
+1366,2026-10-07,11:54,Lychee Espresso
+1367,2026-10-07,10:36,Mochacino Latte
+1368,2026-10-07,15:22,Tropical Espresso
+1369,2026-10-07,11:11,Tropical Espresso
+1370,2026-10-08,15:49,Americano
+1371,2026-10-08,18:47,Americano
+1372,2026-10-08,11:12,Americano
+1373,2026-10-08,12:39,Americano
+1374,2026-10-08,10:35,Americano
+1375,2026-10-08,14:55,Americano
+1376,2026-10-08,14:16,Americano
+1377,2026-10-08,10:00,Americano
+1378,2026-10-08,09:28,Americano
+1379,2026-10-08,13:51,Americano
+1380,2026-10-08,11:31,Arum Manis Espresso
+1381,2026-10-08,12:51,Avocado Coffee
+1382,2026-10-08,09:22,Burnt Butterscohts
+1383,2026-10-08,15:26,Burnt Butterscohts
+1384,2026-10-08,19:51,Cappucino Latte
+1385,2026-10-08,09:35,Caramel Coffee
+1386,2026-10-08,10:48,Choco-Hazelnut
+1387,2026-10-08,12:25,Creamy Avocado Coffee
+1388,2026-10-08,08:08,Creamy Avocado Coffee
+1389,2026-10-08,10:16,Creamy Black Coffee
+1390,2026-10-08,12:09,Creamy Burnt Butterscohts
+1391,2026-10-08,10:18,Creamy Burnt Butterscohts
+1392,2026-10-08,10:32,Creamy Burnt Butterscohts
+1393,2026-10-08,09:07,Creamy Burnt Butterscohts
+1394,2026-10-08,12:14,Creamy Burnt Butterscohts
+1395,2026-10-08,11:32,Creamy Burnt Butterscohts
+1396,2026-10-08,10:49,Creamy Endowment
+1397,2026-10-08,12:35,Fruitty Coffee Latte
+1398,2026-10-08,13:55,Kopi Susu (Endowment Coffee)
+1399,2026-10-08,16:53,Kopi Susu (Endowment Coffee)
+1400,2026-10-08,15:12,Kopi Susu (Endowment Coffee)
+1401,2026-10-08,08:28,Lemon Espresso
+1402,2026-10-08,11:42,Lemon Espresso
+1403,2026-10-08,09:41,Lychee Espresso
+1404,2026-10-08,11:17,Lychee Espresso
+1405,2026-10-08,09:36,Mochacino Latte
+1406,2026-10-08,08:54,Mochacino Latte
+1407,2026-10-08,18:29,Strawberry Espresso
+1408,2026-10-08,17:16,Strawberry Espresso
+1409,2026-10-08,18:04,Strawberry Espresso
+1410,2026-10-08,16:55,Strawberry Espresso
+1411,2026-10-08,08:28,Strawberry Espresso
+1412,2026-10-08,11:30,Strawberry Espresso
+1413,2026-10-08,12:34,Tropical Espresso
+1414,2026-10-08,11:58,Tropical Espresso
+1415,2026-10-08,17:03,Tropical Espresso
+1416,2026-10-09,10:35,Americano
+1417,2026-10-09,10:43,Americano
+1418,2026-10-09,10:13,Americano
+1419,2026-10-09,17:27,Americano
+1420,2026-10-09,10:52,Arum Manis Espresso
+1421,2026-10-09,12:27,Butterscoth Coffee
+1422,2026-10-09,12:31,Caffe Latte
+1423,2026-10-09,12:08,Caffe Latte
+1424,2026-10-09,16:31,Caffe Latte
+1425,2026-10-09,12:04,Cappucino Latte
+1426,2026-10-09,16:29,Caramel Coffee
+1427,2026-10-09,11:24,Creamy Black Coffee
+1428,2026-10-09,13:51,Creamy Burnt Butterscohts
+1429,2026-10-09,11:17,Creamy Burnt Butterscohts
+1430,2026-10-09,11:42,Creamy Burnt Butterscohts
+1431,2026-10-09,08:03,Creamy Burnt Butterscohts
+1432,2026-10-09,11:14,Creamy Burnt Butterscohts
+1433,2026-10-09,11:09,Creamy Burnt Butterscohts
+1434,2026-10-09,12:41,Creamy Burnt Butterscohts
+1435,2026-10-09,08:19,Creamy Burnt Butterscohts
+1436,2026-10-09,14:59,Creamy Burnt Butterscohts
+1437,2026-10-09,11:36,Creamy Burnt Butterscohts
+1438,2026-10-09,09:29,Creamy Burnt Butterscohts
+1439,2026-10-09,12:50,Creamy Burnt Butterscohts
+1440,2026-10-09,09:00,Creamy Burnt Butterscohts
+1441,2026-10-09,10:46,Creamy Butterschots Coffee
+1442,2026-10-09,11:31,Creamy Butterschots Coffee
+1443,2026-10-09,14:32,Creamy Endowment
+1444,2026-10-09,12:11,Creamy Endowment
+1445,2026-10-09,14:22,Creamy Endowment
+1446,2026-10-09,10:14,Creamy Matcha Coffee
+1447,2026-10-09,11:33,Creamy Matcha Coffee
+1448,2026-10-09,12:15,Creamy Matcha Coffee
+1449,2026-10-09,15:02,Dark Choco Latte Coffee Series
+1450,2026-10-09,09:13,Dark Choco Latte Coffee Series
+1451,2026-10-09,13:12,Lemon Espresso
+1452,2026-10-09,09:34,Lemon Espresso
+1453,2026-10-09,16:50,Mochacino Latte
+1454,2026-10-09,11:25,Strawberry Espresso
+1455,2026-10-09,13:13,Strawberry Espresso
+1456,2026-10-09,08:52,Tropical Espresso
+1457,2026-10-09,10:03,Tropical Espresso
+1458,2026-10-10,09:01,Americano
+1459,2026-10-10,11:11,Americano
+1460,2026-10-10,13:14,Americano
+1461,2026-10-10,17:49,Arum Manis Espresso
+1462,2026-10-10,12:32,Arum Manis Espresso
+1463,2026-10-10,10:16,Arum Manis Espresso
+1464,2026-10-10,16:33,Arum Manis Espresso
+1465,2026-10-10,09:44,Avocado Coffee
+1466,2026-10-10,17:54,Burnt Butterscohts
+1467,2026-10-10,17:45,Burnt Butterscohts
+1468,2026-10-10,15:32,Caffe Latte
+1469,2026-10-10,09:25,Cappucino Latte
+1470,2026-10-10,13:08,Caramel Coffee
+1471,2026-10-10,14:25,Caramel Coffee
+1472,2026-10-10,11:56,Choco-Caramel
+1473,2026-10-10,09:09,Choco-Caramel
+1474,2026-10-10,10:23,Creamy Avocado Coffee
+1475,2026-10-10,13:54,Creamy Avocado Coffee
+1476,2026-10-10,12:01,Creamy Avocado Coffee
+1477,2026-10-10,13:25,Creamy Burnt Butterscohts
+1478,2026-10-10,13:38,Creamy Burnt Butterscohts
+1479,2026-10-10,13:27,Creamy Burnt Butterscohts
+1480,2026-10-10,19:16,Creamy Burnt Butterscohts
+1481,2026-10-10,11:03,Creamy Burnt Butterscohts
+1482,2026-10-10,15:44,Creamy Burnt Butterscohts
+1483,2026-10-10,11:33,Creamy Burnt Butterscohts
+1484,2026-10-10,14:42,Creamy Burnt Butterscohts
+1485,2026-10-10,14:04,Creamy Burnt Butterscohts
+1486,2026-10-10,14:00,Creamy Burnt Butterscohts
+1487,2026-10-10,11:15,Creamy Burnt Butterscohts
+1488,2026-10-10,10:49,Creamy Burnt Butterscohts
+1489,2026-10-10,11:39,Creamy Burnt Butterscohts
+1490,2026-10-10,09:56,Creamy Burnt Butterscohts
+1491,2026-10-10,10:24,Creamy Matcha Coffee
+1492,2026-10-10,15:22,Creamy Matcha Coffee
+1493,2026-10-10,15:45,Fruitty Coffee Latte
+1494,2026-10-10,12:21,Hazelnut Coffee
+1495,2026-10-10,10:37,Lemon Espresso
+1496,2026-10-10,10:22,Lemon Espresso
+1497,2026-10-10,12:29,Lemon Espresso
+1498,2026-10-10,16:59,Lemon Espresso
+1499,2026-10-10,09:40,Lychee Espresso
+1500,2026-10-10,15:23,Lychee Espresso
+1501,2026-10-10,08:02,Lychee Espresso
+1502,2026-10-10,09:27,Lychee Espresso
+1503,2026-10-10,09:15,Lychee Espresso
+1504,2026-10-10,08:33,Mochacino Latte
+1505,2026-10-10,15:35,Mochacino Latte
+1506,2026-10-10,17:25,Strawberry Espresso
+1507,2026-10-10,19:23,Strawberry Espresso
+1508,2026-10-10,11:52,Tropical Espresso
+1509,2026-10-10,09:25,Tropical Espresso
+1510,2026-10-10,14:07,Vanilla Latte
+1511,2026-10-12,12:17,Americano
+1512,2026-10-12,11:54,Arum Manis Espresso
+1513,2026-10-12,11:33,Arum Manis Espresso
+1514,2026-10-12,09:57,Arum Manis Espresso
+1515,2026-10-12,17:47,Avocado Coffee
+1516,2026-10-12,12:49,Burnt Butterscohts
+1517,2026-10-12,09:32,Creamy Black Coffee
+1518,2026-10-12,08:01,Creamy Black Coffee
+1519,2026-10-12,09:04,Creamy Burnt Butterscohts
+1520,2026-10-12,11:06,Creamy Burnt Butterscohts
+1521,2026-10-12,11:25,Creamy Burnt Butterscohts
+1522,2026-10-12,16:00,Creamy Burnt Butterscohts
+1523,2026-10-12,12:34,Creamy Burnt Butterscohts
+1524,2026-10-12,11:58,Creamy Burnt Butterscohts
+1525,2026-10-12,11:34,Creamy Butterschots Coffee
+1526,2026-10-12,11:58,Creamy Butterschots Coffee
+1527,2026-10-12,17:08,Creamy Matcha Coffee
+1528,2026-10-12,09:51,Lemon Espresso
+1529,2026-10-12,13:39,Lemon Espresso
+1530,2026-10-12,11:20,Lemon Espresso
+1531,2026-10-12,11:41,Lemon Espresso
+1532,2026-10-12,12:01,Lychee Espresso
+1533,2026-10-12,14:34,Mochacino Latte
+1534,2026-10-12,11:27,Strawberry Espresso
+1535,2026-10-12,15:15,Strawberry Espresso
+1536,2026-10-12,13:18,Tropical Espresso
+1537,2026-10-12,11:42,Tropical Espresso
+1538,2026-10-12,10:34,Tropical Espresso
+1539,2026-10-13,18:36,Americano
+1540,2026-10-13,12:09,Americano
+1541,2026-10-13,18:16,Americano
+1542,2026-10-13,11:51,Americano
+1543,2026-10-13,11:47,Americano
+1544,2026-10-13,11:49,Americano
+1545,2026-10-13,12:38,Americano
+1546,2026-10-13,09:28,Americano
+1547,2026-10-13,09:53,Americano
+1548,2026-10-13,12:32,Arum Manis Espresso
+1549,2026-10-13,11:13,Arum Manis Espresso
+1550,2026-10-13,14:12,Avocado Coffee
+1551,2026-10-13,15:10,Caffe Latte
+1552,2026-10-13,16:01,Caffe Latte
+1553,2026-10-13,17:20,Choco-Hazelnut
+1554,2026-10-13,13:06,Creamy Avocado Coffee
+1555,2026-10-13,18:24,Creamy Black Coffee
+1556,2026-10-13,12:52,Creamy Burnt Butterscohts
+1557,2026-10-13,09:01,Creamy Burnt Butterscohts
+1558,2026-10-13,11:26,Creamy Burnt Butterscohts
+1559,2026-10-13,11:33,Creamy Burnt Butterscohts
+1560,2026-10-13,10:55,Creamy Burnt Butterscohts
+1561,2026-10-13,11:06,Creamy Burnt Butterscohts
+1562,2026-10-13,09:03,Creamy Burnt Butterscohts
+1563,2026-10-13,09:06,Creamy Burnt Butterscohts
+1564,2026-10-13,17:15,Creamy Endowment
+1565,2026-10-13,11:52,Creamy Endowment
+1566,2026-10-13,15:38,Dark Choco Latte Coffee Series
+1567,2026-10-13,08:29,Hazelnut Coffee
+1568,2026-10-13,10:09,Hazelnut Coffee
+1569,2026-10-13,13:59,Hazelnut Coffee
+1570,2026-10-13,19:21,Lychee Espresso
+1571,2026-10-13,09:24,Strawberry Espresso
+1572,2026-10-13,10:52,Tropical Espresso
+1573,2026-10-13,09:32,Tropical Espresso
+1574,2026-10-13,17:26,Tropical Espresso
+1575,2026-10-13,12:21,Vanilla Latte
+1576,2026-10-14,10:05,Americano
+1577,2026-10-14,11:46,Americano
+1578,2026-10-14,15:04,Americano
+1579,2026-10-14,10:43,Arum Manis Espresso
+1580,2026-10-14,19:57,Arum Manis Espresso
+1581,2026-10-14,16:20,Avocado Coffee
+1582,2026-10-14,11:29,Burnt Butterscohts
+1583,2026-10-14,10:02,Butterscoth Coffee
+1584,2026-10-14,12:50,Caffe Latte
+1585,2026-10-14,10:13,Cappucino Latte
+1586,2026-10-14,14:04,Cappucino Latte
+1587,2026-10-14,15:38,Choco-Hazelnut
+1588,2026-10-14,13:13,Creamy Avocado Coffee
+1589,2026-10-14,11:01,Creamy Avocado Coffee
+1590,2026-10-14,17:26,Creamy Burnt Butterscohts
+1591,2026-10-14,11:31,Creamy Burnt Butterscohts
+1592,2026-10-14,12:03,Creamy Burnt Butterscohts
+1593,2026-10-14,11:42,Creamy Burnt Butterscohts
+1594,2026-10-14,10:54,Creamy Burnt Butterscohts
+1595,2026-10-14,11:10,Creamy Burnt Butterscohts
+1596,2026-10-14,13:05,Creamy Burnt Butterscohts
+1597,2026-10-14,13:53,Creamy Burnt Butterscohts
+1598,2026-10-14,12:12,Creamy Butterschots Coffee
+1599,2026-10-14,11:51,Creamy Butterschots Coffee
+1600,2026-10-14,12:10,Creamy Endowment
+1601,2026-10-14,11:41,Creamy Matcha Coffee
+1602,2026-10-14,15:00,Creamy Matcha Coffee
+1603,2026-10-14,18:31,Creamy Matcha Coffee
+1604,2026-10-14,08:11,Fruitty Coffee Latte
+1605,2026-10-14,17:19,Kopi Susu (Endowment Coffee)
+1606,2026-10-14,15:37,Kopi Susu (Endowment Coffee)
+1607,2026-10-14,16:30,Lemon Espresso
+1608,2026-10-14,13:22,Lychee Espresso
+1609,2026-10-14,11:25,Lychee Espresso
+1610,2026-10-14,11:28,Lychee Espresso
+1611,2026-10-14,12:16,Strawberry Espresso
+1612,2026-10-14,10:04,Strawberry Espresso
+1613,2026-10-14,10:15,Tropical Espresso
+1614,2026-10-14,13:51,Vanilla Latte
+1615,2026-10-15,11:40,Americano
+1616,2026-10-15,12:11,Americano
+1617,2026-10-15,11:08,Americano
+1618,2026-10-15,10:36,Americano
+1619,2026-10-15,11:14,Arum Manis Espresso
+1620,2026-10-15,17:39,Arum Manis Espresso
+1621,2026-10-15,13:41,Butterscoth Coffee
+1622,2026-10-15,09:55,Caramel Coffee
+1623,2026-10-15,09:17,Choco-Caramel
+1624,2026-10-15,16:37,Choco-Hazelnut
+1625,2026-10-15,15:26,Creamy Burnt Butterscohts
+1626,2026-10-15,13:17,Creamy Burnt Butterscohts
+1627,2026-10-15,10:37,Creamy Burnt Butterscohts
+1628,2026-10-15,12:48,Creamy Burnt Butterscohts
+1629,2026-10-15,14:17,Creamy Burnt Butterscohts
+1630,2026-10-15,08:15,Creamy Burnt Butterscohts
+1631,2026-10-15,13:50,Creamy Burnt Butterscohts
+1632,2026-10-15,11:02,Creamy Burnt Butterscohts
+1633,2026-10-15,10:06,Creamy Butterschots Coffee
+1634,2026-10-15,11:33,Creamy Butterschots Coffee
+1635,2026-10-15,10:41,Creamy Endowment
+1636,2026-10-15,12:24,Creamy Endowment
+1637,2026-10-15,10:20,Dark Choco Latte Coffee Series
+1638,2026-10-15,11:47,Lemon Espresso
+1639,2026-10-15,14:22,Lemon Espresso
+1640,2026-10-15,14:56,Lemon Espresso
+1641,2026-10-15,17:38,Lychee Espresso
+1642,2026-10-15,17:02,Lychee Espresso
+1643,2026-10-15,12:49,Lychee Espresso
+1644,2026-10-15,12:23,Lychee Espresso
+1645,2026-10-15,11:37,Lychee Espresso
+1646,2026-10-15,11:44,Mochacino Latte
+1647,2026-10-15,10:58,Mochacino Latte
+1648,2026-10-15,17:05,Mochacino Latte
+1649,2026-10-15,16:35,Strawberry Espresso
+1650,2026-10-15,10:21,Strawberry Espresso
+1651,2026-10-15,08:52,Tropical Espresso
+1652,2026-10-15,08:18,Tropical Espresso
+1653,2026-10-15,17:38,Tropical Espresso
+1654,2026-10-15,09:42,Tropical Espresso
+1655,2026-10-15,11:15,Vanilla Latte
+1656,2026-10-16,11:21,Americano
+1657,2026-10-16,12:51,Americano
+1658,2026-10-16,12:20,Americano
+1659,2026-10-16,13:32,Americano
+1660,2026-10-16,17:24,Americano
+1661,2026-10-16,12:17,Americano
+1662,2026-10-16,17:32,Arum Manis Espresso
+1663,2026-10-16,11:06,Avocado Coffee
+1664,2026-10-16,09:04,Avocado Coffee
+1665,2026-10-16,12:36,Avocado Coffee
+1666,2026-10-16,09:47,Burnt Butterscohts
+1667,2026-10-16,13:13,Butterscoth Coffee
+1668,2026-10-16,11:02,Cappucino Latte
+1669,2026-10-16,10:04,Caramel Coffee
+1670,2026-10-16,15:53,Caramel Coffee
+1671,2026-10-16,09:31,Choco-Caramel
+1672,2026-10-16,12:29,Choco-Hazelnut
+1673,2026-10-16,09:12,Creamy Avocado Coffee
+1674,2026-10-16,08:38,Creamy Avocado Coffee
+1675,2026-10-16,11:03,Creamy Avocado Coffee
+1676,2026-10-16,11:05,Creamy Black Coffee
+1677,2026-10-16,08:40,Creamy Black Coffee
+1678,2026-10-16,09:35,Creamy Burnt Butterscohts
+1679,2026-10-16,14:13,Creamy Burnt Butterscohts
+1680,2026-10-16,13:34,Creamy Burnt Butterscohts
+1681,2026-10-16,11:12,Creamy Burnt Butterscohts
+1682,2026-10-16,11:11,Creamy Burnt Butterscohts
+1683,2026-10-16,14:53,Creamy Burnt Butterscohts
+1684,2026-10-16,11:07,Creamy Burnt Butterscohts
+1685,2026-10-16,11:00,Creamy Burnt Butterscohts
+1686,2026-10-16,11:33,Creamy Butterschots Coffee
+1687,2026-10-16,08:12,Creamy Endowment
+1688,2026-10-16,12:13,Creamy Matcha Coffee
+1689,2026-10-16,16:21,Hazelnut Coffee
+1690,2026-10-16,15:11,Hazelnut Coffee
+1691,2026-10-16,11:33,Hazelnut Coffee
+1692,2026-10-16,17:37,Kopi Susu (Endowment Coffee)
+1693,2026-10-16,08:27,Kopi Susu (Endowment Coffee)
+1694,2026-10-16,10:13,Lemon Espresso
+1695,2026-10-16,17:56,Lemon Espresso
+1696,2026-10-16,14:33,Lemon Espresso
+1697,2026-10-16,14:48,Lemon Espresso
+1698,2026-10-16,11:00,Lemon Espresso
+1699,2026-10-16,11:39,Lychee Espresso
+1700,2026-10-16,16:43,Lychee Espresso
+1701,2026-10-16,08:51,Lychee Espresso
+1702,2026-10-16,08:56,Lychee Espresso
+1703,2026-10-16,11:12,Lychee Espresso
+1704,2026-10-16,10:29,Mochacino Latte
+1705,2026-10-16,14:01,Strawberry Espresso
+1706,2026-10-16,11:10,Strawberry Espresso
+1707,2026-10-16,08:00,Tropical Espresso
+1708,2026-10-17,10:24,Americano
+1709,2026-10-17,09:57,Americano
+1710,2026-10-17,17:04,Americano
+1711,2026-10-17,11:44,Americano
+1712,2026-10-17,17:26,Americano
+1713,2026-10-17,09:23,Arum Manis Espresso
+1714,2026-10-17,12:24,Arum Manis Espresso
+1715,2026-10-17,11:21,Arum Manis Espresso
+1716,2026-10-17,13:10,Avocado Coffee
+1717,2026-10-17,15:30,Butterscoth Coffee
+1718,2026-10-17,08:54,Caffe Latte
+1719,2026-10-17,11:02,Caramel Coffee
+1720,2026-10-17,12:50,Caramel Coffee
+1721,2026-10-17,10:18,Choco-Caramel
+1722,2026-10-17,11:23,Choco-Caramel
+1723,2026-10-17,13:55,Creamy Black Coffee
+1724,2026-10-17,13:38,Creamy Burnt Butterscohts
+1725,2026-10-17,12:10,Creamy Burnt Butterscohts
+1726,2026-10-17,10:37,Creamy Burnt Butterscohts
+1727,2026-10-17,09:29,Creamy Burnt Butterscohts
+1728,2026-10-17,12:58,Creamy Burnt Butterscohts
+1729,2026-10-17,13:40,Creamy Burnt Butterscohts
+1730,2026-10-17,09:44,Creamy Burnt Butterscohts
+1731,2026-10-17,11:21,Creamy Burnt Butterscohts
+1732,2026-10-17,11:08,Creamy Burnt Butterscohts
+1733,2026-10-17,14:24,Creamy Burnt Butterscohts
+1734,2026-10-17,13:28,Creamy Burnt Butterscohts
+1735,2026-10-17,17:54,Creamy Burnt Butterscohts
+1736,2026-10-17,11:52,Creamy Burnt Butterscohts
+1737,2026-10-17,09:02,Creamy Burnt Butterscohts
+1738,2026-10-17,12:22,Creamy Burnt Butterscohts
+1739,2026-10-17,17:39,Creamy Burnt Butterscohts
+1740,2026-10-17,10:59,Creamy Burnt Butterscohts
+1741,2026-10-17,10:25,Creamy Butterschots Coffee
+1742,2026-10-17,08:09,Creamy Butterschots Coffee
+1743,2026-10-17,12:45,Creamy Matcha Coffee
+1744,2026-10-17,11:28,Creamy Matcha Coffee
+1745,2026-10-17,11:28,Fruitty Coffee Latte
+1746,2026-10-17,11:49,Hazelnut Coffee
+1747,2026-10-17,12:48,Hazelnut Coffee
+1748,2026-10-17,11:44,Hazelnut Coffee
+1749,2026-10-17,09:20,Hazelnut Coffee
+1750,2026-10-17,09:30,Hazelnut Coffee
+1751,2026-10-17,10:18,Hazelnut Coffee
+1752,2026-10-17,15:07,Lemon Espresso
+1753,2026-10-17,15:05,Lemon Espresso
+1754,2026-10-17,16:23,Lychee Espresso
+1755,2026-10-17,11:51,Lychee Espresso
+1756,2026-10-17,13:21,Lychee Espresso
+1757,2026-10-17,19:32,Lychee Espresso
+1758,2026-10-17,11:05,Mochacino Latte
+1759,2026-10-17,09:15,Strawberry Espresso
+1760,2026-10-17,11:59,Strawberry Espresso
+1761,2026-10-17,18:00,Strawberry Espresso
+1762,2026-10-17,11:31,Strawberry Espresso
+1763,2026-10-17,11:56,Strawberry Espresso
+1764,2026-10-17,17:20,Strawberry Espresso
+1765,2026-10-17,08:11,Strawberry Espresso
+1766,2026-10-17,15:50,Tropical Espresso
+1767,2026-10-17,09:12,Vanilla Latte
+1768,2026-10-17,11:41,Vanilla Latte
+1769,2026-10-19,10:33,Americano
+1770,2026-10-19,11:55,Americano
+1771,2026-10-19,09:14,Americano
+1772,2026-10-19,11:00,Avocado Coffee
+1773,2026-10-19,08:40,Burnt Butterscohts
+1774,2026-10-19,10:19,Caffe Latte
+1775,2026-10-19,17:14,Creamy Avocado Coffee
+1776,2026-10-19,12:09,Creamy Black Coffee
+1777,2026-10-19,15:40,Creamy Burnt Butterscohts
+1778,2026-10-19,11:33,Creamy Burnt Butterscohts
+1779,2026-10-19,09:21,Creamy Burnt Butterscohts
+1780,2026-10-19,12:26,Creamy Burnt Butterscohts
+1781,2026-10-19,11:59,Creamy Burnt Butterscohts
+1782,2026-10-19,11:16,Creamy Burnt Butterscohts
+1783,2026-10-19,09:13,Creamy Burnt Butterscohts
+1784,2026-10-19,10:26,Creamy Burnt Butterscohts
+1785,2026-10-19,10:23,Creamy Burnt Butterscohts
+1786,2026-10-19,12:01,Creamy Butterschots Coffee
+1787,2026-10-19,11:14,Creamy Butterschots Coffee
+1788,2026-10-19,09:42,Creamy Butterschots Coffee
+1789,2026-10-19,10:56,Fruitty Coffee Latte
+1790,2026-10-19,16:56,Vanilla Latte
+1791,2026-10-20,09:23,Americano
+1792,2026-10-20,13:50,Americano
+1793,2026-10-20,14:27,Americano
+1794,2026-10-20,11:31,Americano
+1795,2026-10-20,09:10,Americano
+1796,2026-10-20,10:20,Arum Manis Espresso
+1797,2026-10-20,09:24,Arum Manis Espresso
+1798,2026-10-20,13:47,Burnt Butterscohts
+1799,2026-10-20,11:17,Burnt Butterscohts
+1800,2026-10-20,12:03,Caffe Latte
+1801,2026-10-20,11:03,Caffe Latte
+1802,2026-10-20,14:42,Choco-Caramel
+1803,2026-10-20,10:55,Creamy Burnt Butterscohts
+1804,2026-10-20,09:35,Creamy Burnt Butterscohts
+1805,2026-10-20,19:19,Creamy Burnt Butterscohts
+1806,2026-10-20,13:31,Creamy Burnt Butterscohts
+1807,2026-10-20,08:46,Creamy Burnt Butterscohts
+1808,2026-10-20,13:53,Creamy Burnt Butterscohts
+1809,2026-10-20,13:39,Creamy Burnt Butterscohts
+1810,2026-10-20,13:25,Creamy Butterschots Coffee
+1811,2026-10-20,09:08,Creamy Matcha Coffee
+1812,2026-10-20,16:50,Dark Choco Latte Coffee Series
+1813,2026-10-20,17:03,Kopi Susu (Endowment Coffee)
+1814,2026-10-20,08:32,Kopi Susu (Endowment Coffee)
+1815,2026-10-20,10:37,Lemon Espresso
+1816,2026-10-20,13:26,Lemon Espresso
+1817,2026-10-20,10:14,Lemon Espresso
+1818,2026-10-20,16:18,Lemon Espresso
+1819,2026-10-20,12:59,Lychee Espresso
+1820,2026-10-20,16:38,Lychee Espresso
+1821,2026-10-20,10:12,Mochacino Latte
+1822,2026-10-20,14:31,Tropical Espresso
+1823,2026-10-20,11:00,Tropical Espresso
+1824,2026-10-20,17:08,Tropical Espresso
+1825,2026-10-20,10:14,Vanilla Latte
+1826,2026-10-21,08:21,Americano
+1827,2026-10-21,13:51,Americano
+1828,2026-10-21,15:57,Americano
+1829,2026-10-21,09:08,Americano
+1830,2026-10-21,17:15,Americano
+1831,2026-10-21,11:41,Americano
+1832,2026-10-21,13:10,Arum Manis Espresso
+1833,2026-10-21,08:25,Arum Manis Espresso
+1834,2026-10-21,10:21,Avocado Coffee
+1835,2026-10-21,17:02,Burnt Butterscohts
+1836,2026-10-21,13:18,Caramel Coffee
+1837,2026-10-21,10:41,Creamy Burnt Butterscohts
+1838,2026-10-21,12:20,Creamy Burnt Butterscohts
+1839,2026-10-21,09:22,Creamy Burnt Butterscohts
+1840,2026-10-21,10:37,Creamy Burnt Butterscohts
+1841,2026-10-21,08:43,Creamy Burnt Butterscohts
+1842,2026-10-21,11:31,Creamy Burnt Butterscohts
+1843,2026-10-21,12:06,Creamy Burnt Butterscohts
+1844,2026-10-21,17:14,Creamy Burnt Butterscohts
+1845,2026-10-21,19:28,Creamy Burnt Butterscohts
+1846,2026-10-21,13:26,Creamy Burnt Butterscohts
+1847,2026-10-21,12:01,Creamy Burnt Butterscohts
+1848,2026-10-21,09:47,Creamy Burnt Butterscohts
+1849,2026-10-21,19:07,Creamy Burnt Butterscohts
+1850,2026-10-21,10:29,Creamy Burnt Butterscohts
+1851,2026-10-21,11:08,Creamy Butterschots Coffee
+1852,2026-10-21,11:56,Creamy Endowment
+1853,2026-10-21,12:02,Creamy Endowment
+1854,2026-10-21,11:02,Creamy Endowment
+1855,2026-10-21,12:00,Creamy Endowment
+1856,2026-10-21,08:44,Dark Choco Latte Coffee Series
+1857,2026-10-21,08:52,Fruitty Coffee Latte
+1858,2026-10-21,15:18,Kopi Susu (Endowment Coffee)
+1859,2026-10-21,13:32,Kopi Susu (Endowment Coffee)
+1860,2026-10-21,09:05,Lemon Espresso
+1861,2026-10-21,09:57,Lemon Espresso
+1862,2026-10-21,08:16,Lemon Espresso
+1863,2026-10-21,09:34,Lemon Espresso
+1864,2026-10-21,10:44,Lemon Espresso
+1865,2026-10-21,12:04,Lemon Espresso
+1866,2026-10-21,10:29,Lychee Espresso
+1867,2026-10-21,13:10,Lychee Espresso
+1868,2026-10-21,09:46,Lychee Espresso
+1869,2026-10-21,09:49,Strawberry Espresso
+1870,2026-10-21,11:36,Tropical Espresso
+1871,2026-10-21,09:18,Vanilla Latte
+1872,2026-10-22,15:13,Americano
+1873,2026-10-22,12:14,Americano
+1874,2026-10-22,08:50,Americano
+1875,2026-10-22,08:28,Americano
+1876,2026-10-22,12:01,Arum Manis Espresso
+1877,2026-10-22,10:34,Arum Manis Espresso
+1878,2026-10-22,10:32,Avocado Coffee
+1879,2026-10-22,10:52,Burnt Butterscohts
+1880,2026-10-22,10:11,Cappucino Latte
+1881,2026-10-22,16:24,Caramel Coffee
+1882,2026-10-22,11:13,Creamy Avocado Coffee
+1883,2026-10-22,16:26,Creamy Black Coffee
+1884,2026-10-22,17:16,Creamy Black Coffee
+1885,2026-10-22,09:49,Creamy Burnt Butterscohts
+1886,2026-10-22,16:55,Creamy Burnt Butterscohts
+1887,2026-10-22,11:01,Creamy Burnt Butterscohts
+1888,2026-10-22,13:56,Creamy Burnt Butterscohts
+1889,2026-10-22,13:09,Creamy Burnt Butterscohts
+1890,2026-10-22,09:33,Creamy Burnt Butterscohts
+1891,2026-10-22,09:03,Creamy Burnt Butterscohts
+1892,2026-10-22,19:29,Creamy Burnt Butterscohts
+1893,2026-10-22,08:09,Creamy Matcha Coffee
+1894,2026-10-22,09:05,Fruitty Coffee Latte
+1895,2026-10-22,08:18,Hazelnut Coffee
+1896,2026-10-22,10:06,Lychee Espresso
+1897,2026-10-22,14:21,Lychee Espresso
+1898,2026-10-22,12:25,Mochacino Latte
+1899,2026-10-22,14:10,Mochacino Latte
+1900,2026-10-22,12:18,Mochacino Latte
+1901,2026-10-22,09:58,Strawberry Espresso
+1902,2026-10-22,13:34,Strawberry Espresso
+1903,2026-10-22,15:00,Strawberry Espresso
+1904,2026-10-22,09:21,Strawberry Espresso
+1905,2026-10-22,18:23,Tropical Espresso
+1906,2026-10-22,12:55,Tropical Espresso
+1907,2026-10-22,16:33,Tropical Espresso
+1908,2026-10-22,11:53,Tropical Espresso
+1909,2026-10-23,17:12,Americano
+1910,2026-10-23,11:55,Americano
+1911,2026-10-23,11:28,Americano
+1912,2026-10-23,11:38,Americano
+1913,2026-10-23,12:13,Americano
+1914,2026-10-23,13:31,Americano
+1915,2026-10-23,12:32,Arum Manis Espresso
+1916,2026-10-23,10:44,Arum Manis Espresso
+1917,2026-10-23,16:31,Arum Manis Espresso
+1918,2026-10-23,14:40,Arum Manis Espresso
+1919,2026-10-23,16:07,Arum Manis Espresso
+1920,2026-10-23,13:34,Butterscoth Coffee
+1921,2026-10-23,16:54,Cappucino Latte
+1922,2026-10-23,11:31,Cappucino Latte
+1923,2026-10-23,10:53,Creamy Avocado Coffee
+1924,2026-10-23,11:51,Creamy Burnt Butterscohts
+1925,2026-10-23,17:01,Creamy Burnt Butterscohts
+1926,2026-10-23,09:46,Creamy Burnt Butterscohts
+1927,2026-10-23,11:17,Creamy Burnt Butterscohts
+1928,2026-10-23,09:08,Creamy Burnt Butterscohts
+1929,2026-10-23,15:12,Creamy Burnt Butterscohts
+1930,2026-10-23,09:56,Creamy Burnt Butterscohts
+1931,2026-10-23,10:46,Creamy Burnt Butterscohts
+1932,2026-10-23,13:52,Creamy Burnt Butterscohts
+1933,2026-10-23,10:38,Creamy Burnt Butterscohts
+1934,2026-10-23,12:58,Creamy Burnt Butterscohts
+1935,2026-10-23,10:26,Creamy Butterschots Coffee
+1936,2026-10-23,12:08,Creamy Butterschots Coffee
+1937,2026-10-23,10:15,Creamy Butterschots Coffee
+1938,2026-10-23,18:25,Creamy Endowment
+1939,2026-10-23,13:06,Creamy Matcha Coffee
+1940,2026-10-23,09:18,Fruitty Coffee Latte
+1941,2026-10-23,16:32,Hazelnut Coffee
+1942,2026-10-23,16:43,Kopi Susu (Endowment Coffee)
+1943,2026-10-23,12:00,Kopi Susu (Endowment Coffee)
+1944,2026-10-23,09:21,Lemon Espresso
+1945,2026-10-23,10:35,Lemon Espresso
+1946,2026-10-23,09:11,Lemon Espresso
+1947,2026-10-23,11:01,Lemon Espresso
+1948,2026-10-23,16:05,Lychee Espresso
+1949,2026-10-23,18:35,Lychee Espresso
+1950,2026-10-23,11:31,Lychee Espresso
+1951,2026-10-23,15:16,Lychee Espresso
+1952,2026-10-23,12:04,Lychee Espresso
+1953,2026-10-23,15:53,Lychee Espresso
+1954,2026-10-23,14:23,Lychee Espresso
+1955,2026-10-23,10:00,Lychee Espresso
+1956,2026-10-23,11:36,Mochacino Latte
+1957,2026-10-23,12:07,Mochacino Latte
+1958,2026-10-23,10:53,Mochacino Latte
+1959,2026-10-23,11:07,Strawberry Espresso
+1960,2026-10-23,14:00,Strawberry Espresso
+1961,2026-10-23,12:03,Tropical Espresso
+1962,2026-10-23,11:27,Tropical Espresso
+1963,2026-10-23,12:50,Tropical Espresso
+1964,2026-10-23,08:10,Tropical Espresso
+1965,2026-10-23,12:56,Tropical Espresso
+1966,2026-10-23,18:49,Tropical Espresso
+1967,2026-10-23,12:00,Tropical Espresso
+1968,2026-10-24,12:50,Americano
+1969,2026-10-24,10:35,Americano
+1970,2026-10-24,16:33,Americano
+1971,2026-10-24,11:49,Arum Manis Espresso
+1972,2026-10-24,18:03,Arum Manis Espresso
+1973,2026-10-24,14:20,Arum Manis Espresso
+1974,2026-10-24,12:38,Arum Manis Espresso
+1975,2026-10-24,08:04,Avocado Coffee
+1976,2026-10-24,09:01,Avocado Coffee
+1977,2026-10-24,10:50,Burnt Butterscohts
+1978,2026-10-24,11:48,Burnt Butterscohts
+1979,2026-10-24,10:10,Butterscoth Coffee
+1980,2026-10-24,11:59,Caffe Latte
+1981,2026-10-24,10:15,Caffe Latte
+1982,2026-10-24,18:16,Caffe Latte
+1983,2026-10-24,11:53,Caffe Latte
+1984,2026-10-24,12:38,Caramel Coffee
+1985,2026-10-24,12:36,Choco-Hazelnut
+1986,2026-10-24,12:28,Choco-Hazelnut
+1987,2026-10-24,13:22,Choco-Hazelnut
+1988,2026-10-24,12:52,Creamy Avocado Coffee
+1989,2026-10-24,11:25,Creamy Black Coffee
+1990,2026-10-24,10:20,Creamy Black Coffee
+1991,2026-10-24,10:46,Creamy Burnt Butterscohts
+1992,2026-10-24,10:22,Creamy Burnt Butterscohts
+1993,2026-10-24,11:34,Creamy Burnt Butterscohts
+1994,2026-10-24,11:49,Creamy Burnt Butterscohts
+1995,2026-10-24,09:50,Creamy Burnt Butterscohts
+1996,2026-10-24,11:26,Creamy Burnt Butterscohts
+1997,2026-10-24,11:46,Creamy Burnt Butterscohts
+1998,2026-10-24,11:53,Creamy Butterschots Coffee
+1999,2026-10-24,16:34,Creamy Butterschots Coffee
+2000,2026-10-24,16:02,Creamy Butterschots Coffee
+2001,2026-10-24,09:09,Creamy Endowment
+2002,2026-10-24,11:01,Creamy Matcha Coffee
+2003,2026-10-24,11:57,Dark Choco Latte Coffee Series
+2004,2026-10-24,08:56,Dark Choco Latte Coffee Series
+2005,2026-10-24,11:01,Dark Choco Latte Coffee Series
+2006,2026-10-24,10:28,Kopi Susu (Endowment Coffee)
+2007,2026-10-24,14:18,Lemon Espresso
+2008,2026-10-24,11:21,Lychee Espresso
+2009,2026-10-24,11:33,Lychee Espresso
+2010,2026-10-24,10:58,Strawberry Espresso
+2011,2026-10-24,10:09,Strawberry Espresso
+2012,2026-10-24,10:56,Tropical Espresso
+2013,2026-10-24,08:58,Tropical Espresso
+2014,2026-10-24,12:36,Tropical Espresso
+2015,2026-10-24,11:46,Tropical Espresso
+2016,2026-10-24,09:59,Vanilla Latte
+2017,2026-10-24,12:15,Vanilla Latte
+2018,2026-10-24,12:21,Vanilla Latte
+2019,2026-10-26,09:24,Americano
+2020,2026-10-26,11:03,Americano
+2021,2026-10-26,09:01,Americano
+2022,2026-10-26,15:19,Arum Manis Espresso
+2023,2026-10-26,15:33,Avocado Coffee
+2024,2026-10-26,18:15,Burnt Butterscohts
+2025,2026-10-26,11:22,Burnt Butterscohts
+2026,2026-10-26,13:48,Butterscoth Coffee
+2027,2026-10-26,12:39,Butterscoth Coffee
+2028,2026-10-26,12:26,Choco-Caramel
+2029,2026-10-26,10:05,Creamy Avocado Coffee
+2030,2026-10-26,10:05,Creamy Black Coffee
+2031,2026-10-26,15:22,Creamy Burnt Butterscohts
+2032,2026-10-26,17:17,Creamy Burnt Butterscohts
+2033,2026-10-26,11:21,Creamy Burnt Butterscohts
+2034,2026-10-26,15:26,Creamy Burnt Butterscohts
+2035,2026-10-26,12:45,Creamy Burnt Butterscohts
+2036,2026-10-26,10:11,Creamy Burnt Butterscohts
+2037,2026-10-26,12:15,Fruitty Coffee Latte
+2038,2026-10-26,12:58,Lemon Espresso
+2039,2026-10-26,12:42,Lemon Espresso
+2040,2026-10-26,10:14,Lemon Espresso
+2041,2026-10-26,16:06,Lemon Espresso
+2042,2026-10-26,09:41,Lychee Espresso
+2043,2026-10-26,16:57,Lychee Espresso
+2044,2026-10-26,11:18,Lychee Espresso
+2045,2026-10-26,09:50,Lychee Espresso
+2046,2026-10-26,16:52,Strawberry Espresso
+2047,2026-10-26,15:33,Strawberry Espresso
+2048,2026-10-26,13:22,Strawberry Espresso
+2049,2026-10-26,10:31,Strawberry Espresso
+2050,2026-10-26,16:54,Tropical Espresso
+2051,2026-10-26,11:48,Vanilla Latte
+2052,2026-10-26,12:21,Vanilla Latte
+2053,2026-10-27,08:39,Americano
+2054,2026-10-27,09:55,Arum Manis Espresso
+2055,2026-10-27,12:23,Arum Manis Espresso
+2056,2026-10-27,12:03,Arum Manis Espresso
+2057,2026-10-27,09:57,Arum Manis Espresso
+2058,2026-10-27,11:02,Burnt Butterscohts
+2059,2026-10-27,11:27,Burnt Butterscohts
+2060,2026-10-27,10:34,Butterscoth Coffee
+2061,2026-10-27,11:31,Caramel Coffee
+2062,2026-10-27,11:42,Choco-Caramel
+2063,2026-10-27,11:59,Creamy Avocado Coffee
+2064,2026-10-27,10:48,Creamy Black Coffee
+2065,2026-10-27,13:47,Creamy Black Coffee
+2066,2026-10-27,10:05,Creamy Burnt Butterscohts
+2067,2026-10-27,15:51,Creamy Burnt Butterscohts
+2068,2026-10-27,13:51,Creamy Burnt Butterscohts
+2069,2026-10-27,10:13,Creamy Burnt Butterscohts
+2070,2026-10-27,11:02,Creamy Burnt Butterscohts
+2071,2026-10-27,18:18,Creamy Burnt Butterscohts
+2072,2026-10-27,17:35,Creamy Burnt Butterscohts
+2073,2026-10-27,14:59,Creamy Burnt Butterscohts
+2074,2026-10-27,09:06,Creamy Butterschots Coffee
+2075,2026-10-27,11:18,Creamy Matcha Coffee
+2076,2026-10-27,09:21,Fruitty Coffee Latte
+2077,2026-10-27,09:37,Fruitty Coffee Latte
+2078,2026-10-27,16:42,Kopi Susu (Endowment Coffee)
+2079,2026-10-27,12:48,Lemon Espresso
+2080,2026-10-27,10:31,Lemon Espresso
+2081,2026-10-27,15:33,Lychee Espresso
+2082,2026-10-27,09:56,Mochacino Latte
+2083,2026-10-27,11:08,Mochacino Latte
+2084,2026-10-27,11:06,Strawberry Espresso
+2085,2026-10-27,12:59,Strawberry Espresso
+2086,2026-10-27,15:09,Strawberry Espresso
+2087,2026-10-27,12:09,Tropical Espresso
+2088,2026-10-27,11:16,Tropical Espresso
+2089,2026-10-27,15:57,Tropical Espresso
+2090,2026-10-27,19:16,Tropical Espresso
+2091,2026-10-27,11:40,Vanilla Latte
+2092,2026-10-28,11:20,Americano
+2093,2026-10-28,10:04,Americano
+2094,2026-10-28,11:08,Americano
+2095,2026-10-28,14:55,Americano
+2096,2026-10-28,11:09,Americano
+2097,2026-10-28,09:08,Americano
+2098,2026-10-28,10:48,Arum Manis Espresso
+2099,2026-10-28,13:20,Arum Manis Espresso
+2100,2026-10-28,11:37,Arum Manis Espresso
+2101,2026-10-28,09:02,Arum Manis Espresso
+2102,2026-10-28,13:29,Butterscoth Coffee
+2103,2026-10-28,11:41,Butterscoth Coffee
+2104,2026-10-28,17:55,Caffe Latte
+2105,2026-10-28,13:47,Cappucino Latte
+2106,2026-10-28,11:35,Caramel Coffee
+2107,2026-10-28,14:42,Caramel Coffee
+2108,2026-10-28,10:11,Caramel Coffee
+2109,2026-10-28,10:02,Choco-Caramel
+2110,2026-10-28,11:14,Choco-Hazelnut
+2111,2026-10-28,09:44,Creamy Black Coffee
+2112,2026-10-28,15:31,Creamy Burnt Butterscohts
+2113,2026-10-28,10:21,Creamy Burnt Butterscohts
+2114,2026-10-28,11:24,Creamy Burnt Butterscohts
+2115,2026-10-28,19:50,Creamy Burnt Butterscohts
+2116,2026-10-28,12:28,Creamy Burnt Butterscohts
+2117,2026-10-28,11:47,Creamy Burnt Butterscohts
+2118,2026-10-28,10:55,Creamy Butterschots Coffee
+2119,2026-10-28,12:48,Creamy Butterschots Coffee
+2120,2026-10-28,13:43,Creamy Endowment
+2121,2026-10-28,10:43,Creamy Endowment
+2122,2026-10-28,18:43,Fruitty Coffee Latte
+2123,2026-10-28,11:21,Fruitty Coffee Latte
+2124,2026-10-28,19:23,Kopi Susu (Endowment Coffee)
+2125,2026-10-28,14:09,Lemon Espresso
+2126,2026-10-28,14:12,Lemon Espresso
+2127,2026-10-28,10:47,Lemon Espresso
+2128,2026-10-28,11:52,Lychee Espresso
+2129,2026-10-28,11:22,Lychee Espresso
+2130,2026-10-28,09:22,Lychee Espresso
+2131,2026-10-28,11:26,Lychee Espresso
+2132,2026-10-28,12:01,Strawberry Espresso
+2133,2026-10-28,17:33,Strawberry Espresso
+2134,2026-10-28,11:38,Strawberry Espresso
+2135,2026-10-28,12:30,Strawberry Espresso
+2136,2026-10-28,08:14,Tropical Espresso
+2137,2026-10-28,15:26,Tropical Espresso
+2138,2026-10-28,13:55,Tropical Espresso
+2139,2026-10-28,12:54,Tropical Espresso
+2140,2026-10-28,11:45,Vanilla Latte
+2141,2026-10-29,10:03,Americano
+2142,2026-10-29,12:04,Americano
+2143,2026-10-29,08:56,Americano
+2144,2026-10-29,10:43,Americano
+2145,2026-10-29,17:37,Arum Manis Espresso
+2146,2026-10-29,10:42,Arum Manis Espresso
+2147,2026-10-29,10:21,Caramel Coffee
+2148,2026-10-29,10:01,Caramel Coffee
+2149,2026-10-29,11:04,Caramel Coffee
+2150,2026-10-29,12:46,Choco-Caramel
+2151,2026-10-29,12:57,Choco-Hazelnut
+2152,2026-10-29,15:20,Choco-Hazelnut
+2153,2026-10-29,14:29,Creamy Avocado Coffee
+2154,2026-10-29,13:29,Creamy Avocado Coffee
+2155,2026-10-29,12:52,Creamy Avocado Coffee
+2156,2026-10-29,13:33,Creamy Burnt Butterscohts
+2157,2026-10-29,09:16,Creamy Burnt Butterscohts
+2158,2026-10-29,10:34,Creamy Burnt Butterscohts
+2159,2026-10-29,16:49,Creamy Burnt Butterscohts
+2160,2026-10-29,13:19,Creamy Burnt Butterscohts
+2161,2026-10-29,17:57,Creamy Burnt Butterscohts
+2162,2026-10-29,18:42,Creamy Burnt Butterscohts
+2163,2026-10-29,09:55,Creamy Burnt Butterscohts
+2164,2026-10-29,09:36,Creamy Burnt Butterscohts
+2165,2026-10-29,12:11,Creamy Burnt Butterscohts
+2166,2026-10-29,10:10,Creamy Butterschots Coffee
+2167,2026-10-29,14:06,Creamy Butterschots Coffee
+2168,2026-10-29,13:56,Creamy Endowment
+2169,2026-10-29,10:24,Hazelnut Coffee
+2170,2026-10-29,12:00,Kopi Susu (Endowment Coffee)
+2171,2026-10-29,12:35,Kopi Susu (Endowment Coffee)
+2172,2026-10-29,13:58,Kopi Susu (Endowment Coffee)
+2173,2026-10-29,12:07,Kopi Susu (Endowment Coffee)
+2174,2026-10-29,13:09,Lemon Espresso
+2175,2026-10-29,10:47,Lemon Espresso
+2176,2026-10-29,08:04,Lemon Espresso
+2177,2026-10-29,17:34,Lemon Espresso
+2178,2026-10-29,10:51,Lemon Espresso
+2179,2026-10-29,10:50,Mochacino Latte
+2180,2026-10-29,12:39,Strawberry Espresso
+2181,2026-10-29,11:26,Tropical Espresso
+2182,2026-10-29,19:04,Vanilla Latte
+2183,2026-10-29,08:05,Vanilla Latte
+2184,2026-10-30,11:43,Americano
+2185,2026-10-30,13:28,Americano
+2186,2026-10-30,12:46,Americano
+2187,2026-10-30,08:22,Arum Manis Espresso
+2188,2026-10-30,11:54,Arum Manis Espresso
+2189,2026-10-30,08:24,Arum Manis Espresso
+2190,2026-10-30,11:55,Arum Manis Espresso
+2191,2026-10-30,11:43,Burnt Butterscohts
+2192,2026-10-30,19:27,Butterscoth Coffee
+2193,2026-10-30,11:20,Butterscoth Coffee
+2194,2026-10-30,11:48,Butterscoth Coffee
+2195,2026-10-30,12:20,Caffe Latte
+2196,2026-10-30,11:06,Cappucino Latte
+2197,2026-10-30,09:44,Caramel Coffee
+2198,2026-10-30,08:30,Choco-Hazelnut
+2199,2026-10-30,11:51,Choco-Hazelnut
+2200,2026-10-30,09:42,Choco-Hazelnut
+2201,2026-10-30,08:08,Choco-Hazelnut
+2202,2026-10-30,10:11,Creamy Burnt Butterscohts
+2203,2026-10-30,09:57,Creamy Burnt Butterscohts
+2204,2026-10-30,14:49,Creamy Burnt Butterscohts
+2205,2026-10-30,12:42,Creamy Burnt Butterscohts
+2206,2026-10-30,14:40,Creamy Burnt Butterscohts
+2207,2026-10-30,10:04,Creamy Burnt Butterscohts
+2208,2026-10-30,09:37,Creamy Burnt Butterscohts
+2209,2026-10-30,13:07,Creamy Burnt Butterscohts
+2210,2026-10-30,13:21,Creamy Burnt Butterscohts
+2211,2026-10-30,11:31,Creamy Burnt Butterscohts
+2212,2026-10-30,08:37,Creamy Burnt Butterscohts
+2213,2026-10-30,12:32,Creamy Butterschots Coffee
+2214,2026-10-30,15:41,Creamy Butterschots Coffee
+2215,2026-10-30,11:13,Creamy Butterschots Coffee
+2216,2026-10-30,14:00,Creamy Matcha Coffee
+2217,2026-10-30,10:44,Creamy Matcha Coffee
+2218,2026-10-30,12:46,Dark Choco Latte Coffee Series
+2219,2026-10-30,17:04,Dark Choco Latte Coffee Series
+2220,2026-10-30,19:50,Fruitty Coffee Latte
+2221,2026-10-30,12:18,Fruitty Coffee Latte
+2222,2026-10-30,10:41,Hazelnut Coffee
+2223,2026-10-30,12:53,Hazelnut Coffee
+2224,2026-10-30,10:47,Hazelnut Coffee
+2225,2026-10-30,15:21,Kopi Susu (Endowment Coffee)
+2226,2026-10-30,11:02,Kopi Susu (Endowment Coffee)
+2227,2026-10-30,09:35,Lemon Espresso
+2228,2026-10-30,19:31,Lemon Espresso
+2229,2026-10-30,18:28,Lemon Espresso
+2230,2026-10-30,16:45,Lemon Espresso
+2231,2026-10-30,15:00,Lemon Espresso
+2232,2026-10-30,19:12,Lemon Espresso
+2233,2026-10-30,12:21,Lychee Espresso
+2234,2026-10-30,09:05,Mochacino Latte
+2235,2026-10-30,10:52,Strawberry Espresso
+2236,2026-10-30,10:06,Strawberry Espresso
+2237,2026-10-30,19:52,Strawberry Espresso
+2238,2026-10-30,11:44,Tropical Espresso
+2239,2026-10-30,15:09,Tropical Espresso
+2240,2026-10-30,12:31,Vanilla Latte
+2241,2026-10-31,14:01,Americano
+2242,2026-10-31,12:41,Americano
+2243,2026-10-31,15:55,Americano
+2244,2026-10-31,19:44,Americano
+2245,2026-10-31,13:59,Americano
+2246,2026-10-31,17:00,Americano
+2247,2026-10-31,11:15,Americano
+2248,2026-10-31,09:47,Arum Manis Espresso
+2249,2026-10-31,13:52,Arum Manis Espresso
+2250,2026-10-31,14:46,Avocado Coffee
+2251,2026-10-31,13:19,Burnt Butterscohts
+2252,2026-10-31,16:21,Cappucino Latte
+2253,2026-10-31,10:54,Cappucino Latte
+2254,2026-10-31,17:06,Caramel Coffee
+2255,2026-10-31,11:38,Choco-Caramel
+2256,2026-10-31,11:04,Choco-Caramel
+2257,2026-10-31,08:18,Choco-Caramel
+2258,2026-10-31,10:22,Choco-Hazelnut
+2259,2026-10-31,14:04,Choco-Hazelnut
+2260,2026-10-31,09:33,Creamy Burnt Butterscohts
+2261,2026-10-31,12:23,Creamy Burnt Butterscohts
+2262,2026-10-31,10:28,Creamy Burnt Butterscohts
+2263,2026-10-31,11:20,Creamy Burnt Butterscohts
+2264,2026-10-31,13:12,Creamy Burnt Butterscohts
+2265,2026-10-31,10:22,Creamy Burnt Butterscohts
+2266,2026-10-31,10:45,Creamy Burnt Butterscohts
+2267,2026-10-31,11:19,Creamy Burnt Butterscohts
+2268,2026-10-31,11:20,Creamy Burnt Butterscohts
+2269,2026-10-31,19:35,Creamy Burnt Butterscohts
+2270,2026-10-31,10:50,Creamy Burnt Butterscohts
+2271,2026-10-31,09:41,Creamy Burnt Butterscohts
+2272,2026-10-31,10:05,Creamy Butterschots Coffee
+2273,2026-10-31,12:19,Creamy Butterschots Coffee
+2274,2026-10-31,16:46,Creamy Butterschots Coffee
+2275,2026-10-31,17:36,Creamy Butterschots Coffee
+2276,2026-10-31,16:38,Creamy Matcha Coffee
+2277,2026-10-31,12:41,Dark Choco Latte Coffee Series
+2278,2026-10-31,09:22,Dark Choco Latte Coffee Series
+2279,2026-10-31,13:47,Dark Choco Latte Coffee Series
+2280,2026-10-31,12:37,Dark Choco Latte Coffee Series
+2281,2026-10-31,08:54,Fruitty Coffee Latte
+2282,2026-10-31,11:01,Fruitty Coffee Latte
+2283,2026-10-31,10:57,Fruitty Coffee Latte
+2284,2026-10-31,14:28,Fruitty Coffee Latte
+2285,2026-10-31,11:38,Lemon Espresso
+2286,2026-10-31,10:01,Lemon Espresso
+2287,2026-10-31,16:55,Lemon Espresso
+2288,2026-10-31,12:23,Lychee Espresso
+2289,2026-10-31,09:54,Lychee Espresso
+2290,2026-10-31,13:19,Mochacino Latte
+2291,2026-10-31,12:39,Strawberry Espresso
+2292,2026-10-31,11:51,Strawberry Espresso
+2293,2026-10-31,19:36,Strawberry Espresso
+2294,2026-10-31,08:52,Strawberry Espresso
+2295,2026-10-31,11:11,Strawberry Espresso
+2296,2026-10-31,16:41,Strawberry Espresso
+2297,2026-10-31,11:56,Strawberry Espresso
+2298,2026-10-31,12:54,Tropical Espresso
+2299,2026-10-31,11:55,Tropical Espresso
+2300,2026-10-31,11:35,Tropical Espresso
+2301,2026-10-31,14:30,Tropical Espresso
+2302,2026-10-31,13:52,Tropical Espresso
+2303,2026-10-31,10:01,Vanilla Latte
+2304,2026-10-31,14:11,Vanilla Latte
+2305,2026-10-31,10:00,Vanilla Latte
+2306,2026-10-31,12:48,Vanilla Latte

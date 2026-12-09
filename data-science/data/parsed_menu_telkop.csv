@@ -1,0 +1,192 @@
+menu,item,quantity,unit
+Americano,Es Batu,,
+Americano,air dingin,100.0,gr
+Americano,Kopi,40.0,gr
+Lemon Espresso,Sirup Lemon,20.0,gr
+Lychee Espresso,Sirup Lychee,20.0,gr
+Strawberry Espresso,Sirup Strawberry,20.0,gr
+Tropical Espresso,Sirup Tropical,20.0,gr
+Lemon Espresso,Es Batu,,
+Lychee Espresso,Es Batu,,
+Strawberry Espresso,Es Batu,,
+Tropical Espresso,Es Batu,,
+Lemon Espresso,Air dingin,100.0,gr
+Lychee Espresso,Air dingin,100.0,gr
+Strawberry Espresso,Air dingin,100.0,gr
+Tropical Espresso,Air dingin,100.0,gr
+Lemon Espresso,Kopi,40.0,gr
+Lychee Espresso,Kopi,40.0,gr
+Strawberry Espresso,Kopi,40.0,gr
+Tropical Espresso,Kopi,40.0,gr
+Arum Manis Espresso,Sirup Arum Manis,15.0,gr
+Arum Manis Espresso,Air dingin,100.0,gr
+Arum Manis Espresso,Es Batu,,
+Arum Manis Espresso,Kopi,35.0,gr
+Kopi Susu (Endowment Coffee),Gula Aren,13.0,gr
+Kopi Susu (Endowment Coffee),Es Batu,,
+Kopi Susu (Endowment Coffee),Susu,90.0,gr
+Kopi Susu (Endowment Coffee),Evaporasi,25.0,gr
+Kopi Susu (Endowment Coffee),SKM,2.0,gr
+Kopi Susu (Endowment Coffee),Creamer,25.0,gr
+Kopi Susu (Endowment Coffee),Kopi,40.0,gr
+Kopi Susu (Endowment Coffee),Fill es batu,,
+Avocado Coffee,Bubuk,9.0,gr
+Avocado Coffee,SKM,5.0,gr
+Avocado Coffee,Susu,95.0,gr
+Avocado Coffee,Creamer,10.0,gr
+Avocado Coffee,Es Batu,100.0,gr
+Avocado Coffee,Kopi,40.0,gr
+Burnt Butterscohts,Sirup Burn Butterscoth,10.0,ml
+Burnt Butterscohts,Gula Aren,3.0,gr
+Burnt Butterscohts,Es Batu,,
+Burnt Butterscohts,Susu,90.0,gr
+Burnt Butterscohts,SKM,3.0,gr
+Burnt Butterscohts,Krimer,25.0,gr
+Burnt Butterscohts,Kopi,40.0,gr
+Burnt Butterscohts,Evaporasi,5.0,gr
+Caffe Latte,Gula Aren,15.0,gr
+Caffe Latte,Es Batu,,
+Caffe Latte,Kopi,40.0,gr
+Caffe Latte,Creamer,20.0,gr
+Caffe Latte,Susu STEAM,95.0,gr
+Caffe Latte,Fill Es Batu,,
+Cappucino Latte,Bubuk,15.0,gr
+Mochacino Latte,Bubuk,15.0,gr
+Vanilla Latte,Bubuk,15.0,gr
+Cappucino Latte,Es Batu,,
+Mochacino Latte,Es Batu,,
+Vanilla Latte,Es Batu,,
+Cappucino Latte,Kopi,40.0,gr
+Mochacino Latte,Kopi,40.0,gr
+Vanilla Latte,Kopi,40.0,gr
+Cappucino Latte,Creamer,20.0,gr
+Mochacino Latte,Creamer,20.0,gr
+Vanilla Latte,Creamer,20.0,gr
+Cappucino Latte,Susu STEAM,95.0,gr
+Mochacino Latte,Susu STEAM,95.0,gr
+Vanilla Latte,Susu STEAM,95.0,gr
+Cappucino Latte,Fill Es Batu,,
+Mochacino Latte,Fill Es Batu,,
+Vanilla Latte,Fill Es Batu,,
+Fruitty Coffee Latte,Sirup Tropical Punch,20.0,gr
+Fruitty Coffee Latte,Es Batu,,
+Fruitty Coffee Latte,Kopi,40.0,gr
+Fruitty Coffee Latte,Creamer,20.0,gr
+Fruitty Coffee Latte,Susu STEAM,95.0,gr
+Fruitty Coffee Latte,Fill Es Batu,,
+Caramel Coffee,Sirup Caramel,16.0,gr
+Hazelnut Coffee,Sirup Hazelnut,16.0,gr
+Butterscoth Coffee,Sirup Butterscoth,16.0,gr
+Caramel Coffee,Gula Aren,3.0,gr
+Hazelnut Coffee,Gula Aren,3.0,gr
+Butterscoth Coffee,Gula Aren,3.0,gr
+Caramel Coffee,Es Batu,,
+Hazelnut Coffee,Es Batu,,
+Butterscoth Coffee,Es Batu,,
+Caramel Coffee,Susu,90.0,gr
+Hazelnut Coffee,Susu,90.0,gr
+Butterscoth Coffee,Susu,90.0,gr
+Caramel Coffee,SKM,3.0,gr
+Hazelnut Coffee,SKM,3.0,gr
+Butterscoth Coffee,SKM,3.0,gr
+Caramel Coffee,Creamer,20.0,gr
+Hazelnut Coffee,Creamer,20.0,gr
+Butterscoth Coffee,Creamer,20.0,gr
+Caramel Coffee,Kopi,40.0,gr
+Hazelnut Coffee,Kopi,40.0,gr
+Butterscoth Coffee,Kopi,40.0,gr
+Caramel Coffee,Evaporasi,10.0,gr
+Hazelnut Coffee,Evaporasi,10.0,gr
+Butterscoth Coffee,Evaporasi,10.0,gr
+Choco-Hazelnut,Sirup Choco-Hazelnut,16.0,gr
+Choco-Caramel,Sirup Choco-Caramel,16.0,gr
+Choco-Hazelnut,Bubuk Choco,10.0,gr
+Choco-Caramel,Bubuk Choco,10.0,gr
+Choco-Hazelnut,Es Batu,,
+Choco-Caramel,Es Batu,,
+Choco-Hazelnut,Susu,90.0,gr
+Choco-Caramel,Susu,90.0,gr
+Choco-Hazelnut,SKM,3.0,gr
+Choco-Caramel,SKM,3.0,gr
+Choco-Hazelnut,Creamer,20.0,gr
+Choco-Caramel,Creamer,20.0,gr
+Choco-Hazelnut,Kopi,40.0,gr
+Choco-Caramel,Kopi,40.0,gr
+Choco-Hazelnut,Evaporasi,10.0,gr
+Choco-Caramel,Evaporasi,10.0,gr
+Dark Choco Latte Coffee Series,Sirup,9.0,gr
+Dark Choco Latte Coffee Series,Bubuk Dark Choco,7.0,gr
+Dark Choco Latte Coffee Series,Larutkan dengan susu panas,30.0,gr
+Dark Choco Latte Coffee Series,Susu dingin,60.0,gr
+Dark Choco Latte Coffee Series,Es batu,,
+Dark Choco Latte Coffee Series,Kopi,40.0,gr
+Dark Choco Latte Coffee Series,Susu STEAM,40.0,gr
+Creamy Burnt Butterscohts,Sirup,10.0,ml
+Creamy Burnt Butterscohts,Gula Aren,3.0,ml
+Creamy Burnt Butterscohts,Creamer bubuk,5.0,gr
+Creamy Burnt Butterscohts,Susu bubuk,4.0,gr
+Creamy Burnt Butterscohts,Larutkan dengan STEAM SUSU,30.0,gr
+Creamy Burnt Butterscohts,Es Batu,,
+Creamy Burnt Butterscohts,Susu,60.0,gr
+Creamy Burnt Butterscohts,SKM,3.0,gr
+Creamy Burnt Butterscohts,Kopi,40.0,gr
+Creamy Burnt Butterscohts,Evaporasi,15.0,gr
+Creamy Burnt Butterscohts,Creamer,25.0,gr
+Creamy Endowment,Gula Aren,13.0,gr
+Creamy Endowment,Creamer bubuk,7.0,gr
+Creamy Endowment,Susu bubuk,4.0,gr
+Creamy Endowment,Larutkan dengan STEAM SUSU,30.0,gr
+Creamy Endowment,Es Batu,,
+Creamy Endowment,Susu,90.0,gr
+Creamy Endowment,SKM,3.0,gr
+Creamy Endowment,Evaporasi,25.0,gr
+Creamy Endowment,Kopi,45.0,gr
+Creamy Black Coffee,Gula Aren,13.0,gr
+Creamy Black Coffee,Creamer bubuk,7.0,gr
+Creamy Black Coffee,Susu bubuk,4.0,gr
+Creamy Black Coffee,Kopi,15.0,gr
+Creamy Black Coffee,Larutkan dengan STEAM SUSU,30.0,gr
+Creamy Black Coffee,Es Batu,,
+Creamy Black Coffee,Susu,85.0,gr
+Creamy Black Coffee,SKM,3.0,gr
+Creamy Black Coffee,Evaporasi,25.0,gr
+Creamy Black Coffee,Kopi,45.0,gr
+Creamy Matcha Coffee,Green Tea bubuk,10.0,gr
+Creamy Matcha Coffee,Matcha Powder,2.0,gr
+Creamy Matcha Coffee,Creamer bubuk,7.0,gr
+Creamy Matcha Coffee,Susu bubuk,4.0,gr
+Creamy Matcha Coffee,Larutkan dengan STEAM SUSU,30.0,gr
+Creamy Matcha Coffee,Es Batu,,
+Creamy Matcha Coffee,Susu,90.0,gr
+Creamy Matcha Coffee,SKM,5.0,gr
+Creamy Matcha Coffee,Evaporasi,25.0,gr
+Creamy Matcha Coffee,Kopi,45.0,gr
+Creamy Butterschots Coffee,Sirup Creamy,17.0,ml
+Caramel Coffee,Sirup Caramel,17.0,ml
+Creamy Butterschots Coffee,Gula Aren,3.0,ml
+Caramel Coffee,Gula Aren,3.0,ml
+Creamy Butterschots Coffee,Creamer bubuk,7.0,gr
+Caramel Coffee,Creamer bubuk,7.0,gr
+Creamy Butterschots Coffee,Susu bubuk,4.0,gr
+Caramel Coffee,Susu bubuk,4.0,gr
+Creamy Butterschots Coffee,Larutkan dengan STEAM SUSU,30.0,gr
+Caramel Coffee,Larutkan dengan STEAM SUSU,30.0,gr
+Creamy Butterschots Coffee,Es Batu,,
+Caramel Coffee,Es Batu,,
+Creamy Butterschots Coffee,Susu,85.0,gr
+Caramel Coffee,Susu,85.0,gr
+Creamy Butterschots Coffee,SKM,3.0,gr
+Caramel Coffee,SKM,3.0,gr
+Creamy Butterschots Coffee,Evaporasi,20.0,gr
+Caramel Coffee,Evaporasi,20.0,gr
+Creamy Butterschots Coffee,Kopi,45.0,gr
+Caramel Coffee,Kopi,45.0,gr
+Creamy Avocado Coffee,Bubuk Avocado,10.0,gr
+Creamy Avocado Coffee,Creamer bubuk,7.0,gr
+Creamy Avocado Coffee,Susu bubuk,4.0,gr
+Creamy Avocado Coffee,Larutkan dengan STEAM SUSU,30.0,gr
+Creamy Avocado Coffee,Es Batu,,
+Creamy Avocado Coffee,Susu,85.0,gr
+Creamy Avocado Coffee,SKM,3.0,gr
+Creamy Avocado Coffee,Evaporasi,25.0,gr
+Creamy Avocado Coffee,Kopi,45.0,gr
