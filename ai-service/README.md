@@ -1,8 +1,8 @@
-# Tel-U Coffee AI Forecasting Service (v2.1.0)
+# Tel-U Coffee AI Forecasting Service (v2.2.0)
 
-REST API layanan kecerdasan buatan untuk **Tim SYNAPSIX (A26-CS023)** yang menyediakan:
+REST API layanan kecerdasan buatan untuk **Tim SYNAPSIX (A26-CS023)** dengan arsitektur **Hybrid Real-Time** yang menyediakan:
 1. **Prediksi Kebutuhan Stok Jangka Pendek** menggunakan model **Linear Regression** untuk 11 bahan baku utama (status `CRITICAL`, `WARNING`, dan `SAFE`).
-2. **Analisis Tren Bulanan Dinamis** (perbandingan otomatis 2 bulan terakhir yang tersedia di data beserta estimasi restock 26 hari kerja).
+2. **Analisis Tren Bulanan Dinamis** (perbandingan otomatis 2 bulan terakhir beserta estimasi restock 26 hari kerja).
 3. **Insight Transaksi** (Top 5 menu terlaris & jam sibuk operasional).
 4. **Rekomendasi Belanja & Operasional (Generative AI)** berbasis **Gemini API** dengan mekanisme *fallback* otomatis.
 
@@ -18,90 +18,82 @@ REST API layanan kecerdasan buatan untuk **Tim SYNAPSIX (A26-CS023)** yang menye
 ## Dokumentasi Endpoint
 
 ### 1. Health Check
-Mengecek apakah server AI aktif.
 ```http
 GET /
 ```
 
-### 2. Prediksi Stok, Tren Bulanan & Rekomendasi AI
+### 2. Daftar Referensi 11 Bahan Baku (Untuk Seeding DB)
+Gunakan endpoint ini untuk menyamakan `ingredient_id` (`1`–`11`) di database Full-Stack.
 ```http
-GET /api/ai/forecast?days=6&include_ai_summary=true
+GET /api/ai/ingredients
 ```
 
-#### Query Parameters
-| Parameter | Tipe | Default | Rentang | Keterangan |
-| :--- | :--- | :--- | :--- | :--- |
-| `days` | `integer` | `6` | `1` – `30` | Jumlah hari kerja yang diprediksi (`6` = Senin–Sabtu). |
-| `include_ai_summary` | `boolean` | `true` | `true` / `false` | Sertakan teks rekomendasi belanja dari Gemini AI. Set `false` jika butuh respons super cepat tanpa memanggil LLM. |
+### 3. Prediksi Stok — Mode Hybrid Real-Time (Utama untuk Integrasi DB)
+Menggabungkan stok terkini dan transaksi/pemakaian terbaru dari database Full-Stack ke atas baseline historis, lalu melatih ulang prediksi secara *real-time*. Semua field di body bersifat **opsional** (aman meskipun database masih kosong atau baru berisi data *dummy*).
 
-#### Contoh Request (`curl`)
-```bash
-curl -X GET "[https://asah-final-project-production.up.railway.app/api/ai/forecast?days=6&include_ai_summary=true](https://asah-final-project-production.up.railway.app/api/ai/forecast?days=6&include_ai_summary=true)" \
-  -H "accept: application/json"
+```http
+POST /api/ai/forecast
+Content-Type: application/json
 ```
 
-#### Contoh Integrasi Frontend (`JavaScript / Fetch`)
+#### Contoh Request Body
+```json
+{
+  "days": 6,
+  "include_ai_summary": true,
+  "current_stocks": [
+    { "ingredient_id": 1, "current_stock": 8500 },
+    { "ingredient_id": 2, "current_stock": 500 },
+    { "ingredient_id": 11, "current_stock": 35 }
+  ],
+  "recent_daily_usages": [
+    { "date": "2026-12-11", "ingredient_id": 1, "used_amount": 3500 },
+    { "date": "2026-12-11", "ingredient_id": 2, "used_amount": 2400 }
+  ],
+  "recent_transactions": [
+    { "timestamp": "2026-12-11T10:15:00", "menu_name": "Americano", "qty": 3 },
+    { "timestamp": "2026-12-11T11:20:00", "menu_name": "Creamy Burnt Butterscohts", "qty": 5 }
+  ]
+}
+```
+
+#### Contoh Integrasi (`JavaScript / Fetch`)
 ```javascript
 const AI_BASE_URL = "[https://asah-final-project-production.up.railway.app](https://asah-final-project-production.up.railway.app)";
 
-export async function getStockForecast(days = 6, includeAiSummary = true) {
-  const res = await fetch(
-    `${AI_BASE_URL}/api/ai/forecast?days=${days}&include_ai_summary=${includeAiSummary}`
-  );
+export async function getRealtimeStockForecast(payload) {
+  const res = await fetch(`${AI_BASE_URL}/api/ai/forecast`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  });
   if (!res.ok) throw new Error(`AI Service error: ${res.status}`);
   return await res.json();
 }
 ```
 
-> **Catatan untuk Frontend:** Field `ai_recommendation` dikembalikan dalam format **Markdown** (mengandung `**bold**`, `*italic*`, dan `\n`). Disarankan merendernya menggunakan library seperti `react-markdown` agar tampilan laporan rapi di dashboard.
-
-#### Struktur Response (`200 OK`)
-```json
-{
-  "status": "success",
-  "generated_at": "2026-12-11T15:52:30.986710+00:00",
-  "model_used": "Linear Regression",
-  "forecast_days": 6,
-  "monthly_trend_period": "2026-09 vs 2026-10",
-  "transaction_insights": {
-    "top_5_menus": {
-      "Creamy Burnt Butterscohts": 472,
-      "Americano": 268
-    },
-    "peak_hours_wib": ["11:00", "12:00", "10:00"]
-  },
-  "ai_recommendation": "Halo! Sebagai asisten manajemen inventaris Tel-U Coffee Purwokerto...",
-  "data": [
-    {
-      "ingredient_id": 1,
-      "ingredient_name": "Susu",
-      "unit": "gr/ml",
-      "current_stock": 3000,
-      "predicted_daily_usage": 3231.61,
-      "days_until_empty": 0.9,
-      "recommended_restock": 20268,
-      "alert_status": "CRITICAL"
-    }
-  ],
-  "monthly_trend_data": [
-    {
-      "ingredient_id": 1,
-      "ingredient_name": "Susu",
-      "unit": "gr/ml",
-      "prev_month_daily_avg": 2408.8,
-      "curr_month_daily_avg": 2634.6,
-      "trend_percentage": "+9.4%",
-      "trend_direction": "NAIK",
-      "estimated_monthly_need": 74921,
-      "recommended_monthly_restock": 83160
-    }
-  ]
-}
+### 4. Prediksi Stok — Mode Baseline (Testing & Fallback)
+Membaca dataset historis Tel-U Coffee tanpa input tambahan.
+```http
+GET /api/ai/forecast?days=6&include_ai_summary=true
 ```
 
-#### Keterangan Status & Tren
-* **`alert_status`:** `CRITICAL` (stok habis < 2 hari), `WARNING` (stok habis < 3 hari), `SAFE` (stok aman).
-* **`trend_direction`:** `NAIK` (konsumsi meningkat signifikan), `STABIL`, `TURUN` (kurangi pembelian untuk mencegah *overstock*).
+| Parameter | Tipe | Default | Rentang | Keterangan |
+| :--- | :--- | :--- | :--- | :--- |
+| `days` | `integer` | `6` | `1` – `30` | Jumlah hari kerja yang diprediksi (`6` = Senin–Sabtu). |
+| `include_ai_summary` | `boolean` | `true` | `true` / `false` | Sertakan teks rekomendasi belanja dari Gemini AI. Set `false` untuk respons instan tanpa LLM. |
+
+---
+
+## Struktur Response (`200 OK`)
+
+Struktur respons `GET` dan `POST` identik:
+* **`data_source_mode`**: `"hybrid_realtime"` (jika ada input dari DB) atau `"historical_baseline"`.
+* **`realtime_updates_applied`**: Jumlah `stocks_updated`, `daily_usages_added`, dan `transactions_added` yang berhasil diproses.
+* **`data`**: Array 11 bahan berisi `current_stock`, `predicted_daily_usage`, `days_until_empty`, `recommended_restock`, dan `alert_status` (`CRITICAL`, `WARNING`, `SAFE`).
+* **`monthly_trend_data`**: Perbandingan rata-rata harian 2 bulan terakhir (`trend_percentage`, `trend_direction`: `NAIK`/`STABIL`/`TURUN`, dan `recommended_monthly_restock`).
+* **`transaction_insights`**: `top_5_menus` dan `peak_hours_wib`.
+* **`ai_recommendation`**: Teks rekomendasi dalam format **Markdown** (disarankan dirender di Frontend menggunakan `react-markdown`).
 
 ---
 
@@ -119,7 +111,7 @@ export async function getStockForecast(days = 6, includeAiSummary = true) {
    ```bash
    pip install -r requirements.txt
    ```
-4. Buat file `.env` di dalam folder `ai-service/` dan isi API key Gemini:
+4. Buat file `.env` di dalam folder `ai-service/`:
    ```env
    GEMINI_API_KEY=your_gemini_api_key_here
    ```
@@ -128,16 +120,3 @@ export async function getStockForecast(days = 6, includeAiSummary = true) {
    uvicorn main:app --reload --port 8000
    ```
    Akses dokumentasi lokal di `http://127.0.0.1:8000/docs`.
-
----
-
-## Struktur Folder
-```text
-ai-service/
-├── data/                         # Dataset transaksi, pemakaian harian, & stok
-├── notebooks/                    # Notebook eksperimen & evaluasi model ML (Colab)
-├── main.py                       # Aplikasi FastAPI, model ML, & integrasi Gemini AI
-├── requirements.txt              # Daftar dependensi Python
-├── .gitignore                    # Mengabaikan .env dan venv/
-└── README.md                     # Dokumentasi API & panduan integrasi
-```
