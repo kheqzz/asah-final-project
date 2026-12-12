@@ -1,6 +1,6 @@
 import os
 from datetime import datetime, timezone
-from typing import List, Optional
+from typing import Dict, List, Optional, Tuple
 
 import numpy as np
 import pandas as pd
@@ -17,9 +17,9 @@ app = FastAPI(
     title="Tel-U Coffee AI Forecasting Service",
     description=(
         "REST API Prediksi Stok Jangka Pendek (Linear Regression), Analisis Tren Bulanan Dinamis, "
-        "& Rekomendasi Belanja (Gemini AI) - Mode Baseline & Hybrid Real-Time - Tim SYNAPSIX (A26-CS023)"
+        "& Rekomendasi Belanja (Gemini AI) - Dynamic All Ingredients & Hybrid Real-Time - Tim SYNAPSIX (A26-CS023)"
     ),
-    version="2.2.0",
+    version="2.3.0",
 )
 
 # Izinkan akses dari Frontend & Backend (CORS)
@@ -35,14 +35,18 @@ BASE_DIR = os.path.dirname(__file__)
 DATA_DIR = os.path.join(BASE_DIR, "data")
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 
-TARGET_ITEMS = [
+# Urutan prioritas awal agar ID 1-11 tetap konsisten; bahan lain di dataset otomatis menyusul setelahnya
+PRIMARY_ITEM_ORDER = [
     "Susu", "Kopi", "Krimer Bubuk", "Palm Sugar",
     "Syrup Fruitpunch", "Syrup Lemon", "SKM",
     "Bubuk Susu", "Syrup Strawberry", "Syrup Lychee", "Cup Plastik",
 ]
 
-ID_TO_ITEM = {idx: name for idx, name in enumerate(TARGET_ITEMS, start=1)}
-ITEM_LOWER_MAP = {name.lower(): name for name in TARGET_ITEMS}
+NON_INGREDIENT_COLS = {
+    "tanggal", "date", "hari", "day_of_week", "is_saturday", "unnamed: 0"
+}
+
+PCS_KEYWORDS = ("cup", "gelas", "sedotan", "straw", "lid", "tutup", "pcs")
 
 PCS_TO_GRAMS = {
     "Kopi": 1000,
@@ -61,14 +65,14 @@ PCS_TO_GRAMS = {
 # Pydantic Schemas untuk Hybrid Real-Time POST
 # ==========================================
 class StockItemInput(BaseModel):
-    ingredient_id: Optional[int] = Field(default=None, ge=1, le=11, description="ID bahan baku (1-11)")
+    ingredient_id: Optional[int] = Field(default=None, ge=1, description="ID bahan baku sesuai GET /api/ai/ingredients")
     ingredient_name: Optional[str] = Field(default=None, description="Nama bahan baku (opsional jika ID diisi)")
-    current_stock: float = Field(..., ge=0, description="Stok terkini di database (gr/ml, atau pcs untuk Cup Plastik)")
+    current_stock: float = Field(..., ge=0, description="Stok terkini di database (gr/ml, atau pcs untuk item kemasan)")
 
 
 class DailyUsageInput(BaseModel):
     date: str = Field(..., description="Tanggal pemakaian format YYYY-MM-DD")
-    ingredient_id: Optional[int] = Field(default=None, ge=1, le=11, description="ID bahan baku (1-11)")
+    ingredient_id: Optional[int] = Field(default=None, ge=1, description="ID bahan baku sesuai GET /api/ai/ingredients")
     ingredient_name: Optional[str] = Field(default=None, description="Nama bahan baku (opsional jika ID diisi)")
     used_amount: float = Field(..., ge=0, description="Total pemakaian bahan pada tanggal tersebut")
 
@@ -121,6 +125,15 @@ class ForecastRequest(BaseModel):
 # ==========================================
 # Helper Functions
 # ==========================================
+def is_pcs_item(item_name: str) -> bool:
+    low = item_name.lower()
+    return any(kw in low for kw in PCS_KEYWORDS)
+
+
+def get_item_unit(item_name: str) -> str:
+    return "pcs" if is_pcs_item(item_name) else "gr/ml"
+
+
 def get_gram_per_pcs(item_name: str) -> float:
     low = item_name.lower()
     for key, val in PCS_TO_GRAMS.items():
@@ -129,12 +142,17 @@ def get_gram_per_pcs(item_name: str) -> float:
     return PCS_TO_GRAMS["default"]
 
 
-def resolve_item_name(ingredient_id: Optional[int], ingredient_name: Optional[str]) -> Optional[str]:
-    """Mencocokkan bahan baku berdasarkan ID (1-11) atau nama bahan (case-insensitive)."""
-    if ingredient_id is not None and ingredient_id in ID_TO_ITEM:
-        return ID_TO_ITEM[ingredient_id]
+def resolve_item_name(
+    ingredient_id: Optional[int],
+    ingredient_name: Optional[str],
+    id_to_item: Dict[int, str],
+    item_lower_map: Dict[str, str],
+) -> Optional[str]:
+    """Mencocokkan bahan baku berdasarkan ID atau nama bahan (case-insensitive)."""
+    if ingredient_id is not None and ingredient_id in id_to_item:
+        return id_to_item[ingredient_id]
     if ingredient_name:
-        return ITEM_LOWER_MAP.get(ingredient_name.strip().lower())
+        return item_lower_map.get(ingredient_name.strip().lower())
     return None
 
 
@@ -157,36 +175,91 @@ def parse_hour(ts: str) -> Optional[int]:
     return None
 
 
-def load_datasets():
-    """Membaca dan menyelaraskan 4 dataset baseline dari tim Data Science."""
+def load_datasets() -> Tuple[pd.DataFrame, Dict[str, float], pd.DataFrame, List[str]]:
+    """Membaca seluruh bahan baku secara dinamis dari 4 dataset baseline."""
     df_usage = pd.read_csv(os.path.join(DATA_DIR, "synthetic_daily_usage.csv"))
     df_stok = pd.read_csv(os.path.join(DATA_DIR, "stok_telkop.csv"))
     df_gabungan = pd.read_csv(os.path.join(DATA_DIR, "data_gabungan.csv"))
     df_trx = pd.read_csv(os.path.join(DATA_DIR, "synthetic_transactions.csv"))
 
+    df_usage.columns = [str(c).strip() for c in df_usage.columns]
     df_usage["tanggal"] = pd.to_datetime(df_usage["tanggal"])
     df_stok["tanggal"] = pd.to_datetime(df_stok["tanggal"])
-    df_stok["item"] = df_stok["item"].str.strip()
+    df_stok["item"] = df_stok["item"].astype(str).str.strip()
     df_gabungan["tanggal"] = pd.to_datetime(df_gabungan["tanggal"])
 
     # Gabungkan total_transaksi sebagai pemakaian harian Cup Plastik
-    df_usage = df_usage.merge(
-        df_gabungan[["tanggal", "total_transaksi"]],
-        on="tanggal",
-        how="left",
-    ).rename(columns={"total_transaksi": "Cup Plastik"})
+    if "Cup Plastik" not in df_usage.columns and "total_transaksi" in df_gabungan.columns:
+        df_usage = df_usage.merge(
+            df_gabungan[["tanggal", "total_transaksi"]],
+            on="tanggal",
+            how="left",
+        ).rename(columns={"total_transaksi": "Cup Plastik"})
+
+    # Deteksi seluruh kolom bahan di synthetic_daily_usage.csv
+    usage_items = [
+        col for col in df_usage.columns
+        if col.lower() not in NON_INGREDIENT_COLS
+    ]
+
+    # Ambil sisa stok terakhir per bahan
+    latest_stok = df_stok.sort_values("tanggal").groupby("item").last().reset_index()
+    latest_stok["stok_converted"] = latest_stok.apply(
+        lambda r: float(r["stok"]) if is_pcs_item(r["item"]) else float(r["stok"]) * get_gram_per_pcs(r["item"]),
+        axis=1,
+    )
+    stok_map_raw = dict(zip(latest_stok["item"], latest_stok["stok_converted"]))
+
+    # Susun daftar semua bahan secara konsisten (ID 1-11 dulu, lalu bahan lain dari usage & stok)
+    seen_lower: Dict[str, str] = {}
+    all_items: List[str] = []
+
+    def register_item(name: str):
+        key = name.strip().lower()
+        if key and key not in seen_lower:
+            seen_lower[key] = name.strip()
+            all_items.append(name.strip())
+
+    # 1. Prioritaskan urutan 11 bahan awal yang ada di data
+    usage_lower_lookup = {c.lower(): c for c in usage_items}
+    stok_lower_lookup = {k.lower(): k for k in stok_map_raw.keys()}
+
+    for item in PRIMARY_ITEM_ORDER:
+        low = item.lower()
+        if low in usage_lower_lookup:
+            register_item(usage_lower_lookup[low])
+        elif low in stok_lower_lookup:
+            register_item(stok_lower_lookup[low])
+
+    # 2. Tambahkan bahan lain dari synthetic_daily_usage.csv (urut abjad)
+    for col in sorted(usage_items, key=lambda x: x.lower()):
+        register_item(col)
+
+    # 3. Tambahkan bahan lain dari stok_telkop.csv yang belum ada di usage (usage dianggap 0)
+    for item in sorted(stok_map_raw.keys(), key=lambda x: x.lower()):
+        if item.lower() not in seen_lower:
+            register_item(item)
+
+    # Pastikan semua bahan punya kolom numerik di df_usage dan nilai stok di stok_map
+    stok_map: Dict[str, float] = {}
+    stok_lower_values = {k.lower(): v for k, v in stok_map_raw.items()}
+
+    for item in all_items:
+        if item not in df_usage.columns:
+            df_usage[item] = 0.0
+        else:
+            df_usage[item] = pd.to_numeric(df_usage[item], errors="coerce").fillna(0.0)
+
+        if item.lower() in stok_lower_values:
+            stok_map[item] = float(stok_lower_values[item.lower()])
+        elif item == "Cup Plastik":
+            stok_map[item] = 100.0
+        else:
+            stok_map[item] = 0.0
 
     df_usage = df_usage.sort_values("tanggal").reset_index(drop=True)
     df_usage["day_of_week"] = df_usage["tanggal"].dt.dayofweek
     df_usage["is_saturday"] = (df_usage["day_of_week"] == 5).astype(int)
-
-    # Ambil sisa stok terakhir per bahan dalam gram/ml (Cup Plastik default 100 pcs)
-    latest_stok = df_stok.sort_values("tanggal").groupby("item").last().reset_index()
-    latest_stok["stok_gram"] = latest_stok.apply(
-        lambda r: r["stok"] * get_gram_per_pcs(r["item"]), axis=1
-    )
-    stok_map = dict(zip(latest_stok["item"], latest_stok["stok_gram"]))
-    stok_map["Cup Plastik"] = 100.0
 
     # Siapkan dataframe transaksi baseline
     df_trx_clean = pd.DataFrame({
@@ -195,30 +268,34 @@ def load_datasets():
         "qty": 1,
     })
 
-    return df_usage, stok_map, df_trx_clean
+    return df_usage, stok_map, df_trx_clean, all_items
 
 
 def merge_realtime_data(
     df_usage: pd.DataFrame,
     stok_map: dict,
     df_trx: pd.DataFrame,
+    all_items: List[str],
     current_stocks: List[StockItemInput],
     recent_daily_usages: List[DailyUsageInput],
     recent_transactions: List[TransactionInput],
 ):
     """Menggabungkan data real-time dari DB Full-Stack ke atas baseline historis."""
+    id_to_item = {idx: name for idx, name in enumerate(all_items, start=1)}
+    item_lower_map = {name.lower(): name for name in all_items}
+
     stocks_updated = 0
     for entry in current_stocks:
-        item_name = resolve_item_name(entry.ingredient_id, entry.ingredient_name)
+        item_name = resolve_item_name(entry.ingredient_id, entry.ingredient_name, id_to_item, item_lower_map)
         if item_name:
             stok_map[item_name] = float(entry.current_stock)
             stocks_updated += 1
 
     daily_usages_added = 0
     if recent_daily_usages:
-        grouped_usages = {}
+        grouped_usages: Dict[pd.Timestamp, Dict[str, float]] = {}
         for entry in recent_daily_usages:
-            item_name = resolve_item_name(entry.ingredient_id, entry.ingredient_name)
+            item_name = resolve_item_name(entry.ingredient_id, entry.ingredient_name, id_to_item, item_lower_map)
             if not item_name:
                 continue
             try:
@@ -293,7 +370,7 @@ def merge_realtime_data(
     return df_usage, stok_map, top_menus, peak_hours, meta_updates
 
 
-def compute_monthly_trend(df_usage: pd.DataFrame, stok_map: dict):
+def compute_monthly_trend(df_usage: pd.DataFrame, stok_map: dict, all_items: List[str]):
     """Membandingkan otomatis 2 bulan terakhir dan menghitung proyeksi restock 1 bulan (26 hari kerja)."""
     df_temp = df_usage.copy()
     df_temp["periode_bulan"] = df_temp["tanggal"].dt.to_period("M")
@@ -309,14 +386,13 @@ def compute_monthly_trend(df_usage: pd.DataFrame, stok_map: dict):
     )
 
     monthly_rows = []
-    for idx, item in enumerate(TARGET_ITEMS, start=1):
+    for idx, item in enumerate(all_items, start=1):
         item_df = df_temp.dropna(subset=[item])
         if item_df.empty:
             continue
 
         avg_curr = item_df[item_df["periode_bulan"] == bulan_terbaru][item].mean()
         if pd.isna(avg_curr):
-            # Jika bulan terbaru hanya berisi update parsial untuk bahan lain, pakai bulan valid terakhir bahan ini
             last_valid_month = item_df["periode_bulan"].max()
             avg_curr = item_df[item_df["periode_bulan"] == last_valid_month][item].mean()
 
@@ -324,10 +400,19 @@ def compute_monthly_trend(df_usage: pd.DataFrame, stok_map: dict):
             avg_prev = item_df[item_df["periode_bulan"] == bulan_sebelumnya][item].mean()
             if pd.isna(avg_prev):
                 avg_prev = avg_curr
-            growth_pct = ((avg_curr - avg_prev) / avg_prev * 100) if avg_prev > 0 else 0.0
+            if avg_prev > 0:
+                growth_pct = (avg_curr - avg_prev) / avg_prev * 100
+                raw_growth = (avg_curr - avg_prev) / avg_prev
+            elif avg_curr > 0:
+                growth_pct = 100.0
+                raw_growth = 0.2
+            else:
+                growth_pct = 0.0
+                raw_growth = 0.0
         else:
             avg_prev = avg_curr
             growth_pct = 0.0
+            raw_growth = 0.0
 
         if growth_pct >= 5:
             arah_tren = "NAIK"
@@ -336,15 +421,14 @@ def compute_monthly_trend(df_usage: pd.DataFrame, stok_map: dict):
         else:
             arah_tren = "STABIL"
 
-        raw_growth = ((avg_curr - avg_prev) / avg_prev) if avg_prev > 0 else 0.0
         adj_growth = np.clip(raw_growth, -0.2, 0.2)
-        proj_daily_next_month = avg_curr * (1 + adj_growth)
+        proj_daily_next_month = max(0.0, avg_curr * (1 + adj_growth))
 
         # 26 hari operasional per bulan (Minggu libur) + 15% buffer
         need_1_month = proj_daily_next_month * 26
         curr_stok = float(stok_map.get(item, 0))
-        unit = "pcs" if item == "Cup Plastik" else "gr/ml"
-        rec_1_month = max(0, int(np.ceil(need_1_month * 1.15 - curr_stok)))
+        unit = get_item_unit(item)
+        rec_1_month = 0 if need_1_month <= 0 else max(0, int(np.ceil(need_1_month * 1.15 - curr_stok)))
 
         monthly_rows.append({
             "ingredient_id": idx,
@@ -376,6 +460,12 @@ def generate_ai_summary(
     top_menu_str = ", ".join([f"{k} ({v} cup)" for k, v in top_menus.items()])
     peak_hour_str = ", ".join(peak_hours)
 
+    # Format tabel agar nilai None (tidak ada pemakaian) terbaca jelas oleh LLM
+    df_forecast_display = df_forecast.copy()
+    df_forecast_display["days_until_empty"] = df_forecast_display["days_until_empty"].apply(
+        lambda x: "Tidak terpakai" if pd.isna(x) else x
+    )
+
     prompt = f"""
 Kamu adalah asisten manajemen inventaris cerdas untuk kafe kampus "Tel-U Coffee Purwokerto".
 Pola operasional: Senin–Jumat ramai (mahasiswa kuliah), Sabtu cukup sepi, Minggu libur.
@@ -383,15 +473,15 @@ Pola operasional: Senin–Jumat ramai (mahasiswa kuliah), Sabtu cukup sepi, Ming
 Jam Paling Sibuk: pukul {peak_hour_str} WIB.
 
 1) Hasil prediksi kebutuhan jangka pendek ({days} hari kerja ke depan - Model Linear Regression):
-{df_forecast.to_string(index=False)}
+{df_forecast_display.to_string(index=False)}
 
 2) Hasil analisis tren penjualan bulanan ({periode_info}) & proyeksi kebutuhan 1 bulan (26 hari kerja):
 {df_monthly.to_string(index=False)}
 
 Tugas kamu:
 1. Buat ringkasan kondisi stok saat ini secara singkat (maksimal 2 kalimat), kaitkan dengan menu terlaris.
-2. Urutkan daftar belanja mendesak ({days} hari ke depan) berdasarkan prioritas: mulai dari status CRITICAL, lalu WARNING. Sebutkan nama bahan, jumlah rekomendasi restock, dan satuannya.
-3. Berikan ringkasan rencana belanja 1 bulan ke depan (26 hari kerja) berdasarkan tren penjualan ({periode_info}): soroti bahan yang trennya NAIK agar kuota belanjanya ditambah, dan ingatkan bahan yang trennya TURUN agar tidak overstock.
+2. Urutkan daftar belanja mendesak ({days} hari ke depan) berdasarkan prioritas: mulai dari status CRITICAL, lalu WARNING. Sebutkan nama bahan, jumlah rekomendasi restock, dan satuannya. Abaikan bahan yang pemakaian hariannya 0 (tidak perlu dibeli).
+3. Berikan ringkasan rencana belanja 1 bulan ke depan (26 hari kerja) berdasarkan tren penjualan ({periode_info}): soroti bahan yang trennya NAIK agar kuota belanjanya ditambah, dan ingatkan bahan yang trennya TURUN atau pemakaiannya 0 agar tidak overstock.
 4. Berikan 1 saran operasional konkret terkait waktu restock sebelum jam sibuk ({peak_hour_str} WIB) agar kasir tidak membatalkan pesanan.
 
 Gunakan bahasa Indonesia yang profesional, ringkas, dan langsung bisa dipraktikkan oleh Manajer Operasional.
@@ -404,7 +494,6 @@ Gunakan bahasa Indonesia yang profesional, ringkas, dan langsung bisa dipraktikk
         )
         return response.text or "Rekomendasi AI belum tersedia saat ini."
     except Exception as e:
-        # Cetak detail error hanya di log server agar tampilan dashboard tetap bersih
         print(f"[Gemini Fallback Error] {e}")
         urgent = df_forecast[df_forecast["alert_status"].isin(["CRITICAL", "WARNING"])]
         items_str = ", ".join(
@@ -425,7 +514,7 @@ def run_forecast_pipeline(
     recent_transactions: Optional[List[TransactionInput]] = None,
 ):
     try:
-        df_usage, stok_map, df_trx = load_datasets()
+        df_usage, stok_map, df_trx, all_items = load_datasets()
     except FileNotFoundError as e:
         return {
             "status": "error",
@@ -438,6 +527,7 @@ def run_forecast_pipeline(
         df_usage=df_usage,
         stok_map=stok_map,
         df_trx=df_trx,
+        all_items=all_items,
         current_stocks=current_stocks or [],
         recent_daily_usages=recent_daily_usages or [],
         recent_transactions=recent_transactions or [],
@@ -454,31 +544,36 @@ def run_forecast_pipeline(
     features = ["day_of_week", "is_saturday", "lag_1", "rolling_mean_6"]
     results = []
 
-    for idx, item in enumerate(TARGET_ITEMS, start=1):
+    for idx, item in enumerate(all_items, start=1):
         sub = df_usage[["tanggal", "day_of_week", "is_saturday", item]].dropna(subset=[item]).copy()
         sub["lag_1"] = sub[item].shift(1)
         sub["rolling_mean_6"] = sub[item].shift(1).rolling(window=6).mean()
         sub = sub.dropna()
 
         if len(sub) < 5:
-            continue
-
-        model = LinearRegression().fit(sub[features], sub[item])
-        pred_daily = max(1.0, round(float(model.predict(sub[features].tail(1))[0]), 2))
+            pred_daily = round(float(max(0.0, df_usage[item].mean())), 2)
+        else:
+            model = LinearRegression().fit(sub[features], sub[item])
+            pred_daily = max(0.0, round(float(model.predict(sub[features].tail(1))[0]), 2))
 
         curr_stok = float(stok_map.get(item, 0))
-        unit = "pcs" if item == "Cup Plastik" else "gr/ml"
-        days_left = round(curr_stok / pred_daily, 1)
+        unit = get_item_unit(item)
 
-        target_stock = pred_daily * days * 1.2
-        recommended_restock = max(0, int(np.ceil(target_stock - curr_stok)))
-
-        if days_left <= 1.0:
-            alert_status = "CRITICAL"
-        elif days_left <= 3.0:
-            alert_status = "WARNING"
-        else:
+        if pred_daily <= 0.0:
+            days_left = None
+            recommended_restock = 0
             alert_status = "SAFE"
+        else:
+            days_left = round(curr_stok / pred_daily, 1)
+            target_stock = pred_daily * days * 1.2
+            recommended_restock = max(0, int(np.ceil(target_stock - curr_stok)))
+
+            if days_left <= 1.0:
+                alert_status = "CRITICAL"
+            elif days_left <= 3.0:
+                alert_status = "WARNING"
+            else:
+                alert_status = "SAFE"
 
         results.append({
             "ingredient_id": idx,
@@ -491,7 +586,7 @@ def run_forecast_pipeline(
             "alert_status": alert_status,
         })
 
-    periode_info, monthly_results = compute_monthly_trend(df_usage, stok_map)
+    periode_info, monthly_results = compute_monthly_trend(df_usage, stok_map, all_items)
 
     df_forecast = pd.DataFrame(results)
     df_monthly = pd.DataFrame(monthly_results)
@@ -508,6 +603,7 @@ def run_forecast_pipeline(
         "status": "success",
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "data_source_mode": "hybrid_realtime" if is_hybrid else "historical_baseline",
+        "total_ingredients": len(results),
         "realtime_updates_applied": meta_updates,
         "model_used": "Linear Regression",
         "forecast_days": days,
@@ -530,22 +626,33 @@ def health_check():
     return {
         "status": "ok",
         "service": "Tel-U Coffee AI Forecasting Service",
-        "version": "2.2.0",
+        "version": "2.3.0",
     }
 
 
 @app.get("/api/ai/ingredients")
 def list_ingredients():
-    """Daftar referensi 11 bahan baku beserta ID resmi untuk sinkronisasi database Full-Stack."""
+    """Daftar referensi seluruh bahan baku beserta ID resmi untuk sinkronisasi database Full-Stack."""
+    try:
+        _, _, _, all_items = load_datasets()
+    except FileNotFoundError as e:
+        return {
+            "status": "error",
+            "message": f"File dataset tidak ditemukan: {e}",
+            "total_ingredients": 0,
+            "ingredients": [],
+        }
+
     return {
         "status": "success",
+        "total_ingredients": len(all_items),
         "ingredients": [
             {
                 "ingredient_id": idx,
                 "ingredient_name": item,
-                "unit": "pcs" if item == "Cup Plastik" else "gr/ml",
+                "unit": get_item_unit(item),
             }
-            for idx, item in enumerate(TARGET_ITEMS, start=1)
+            for idx, item in enumerate(all_items, start=1)
         ],
     }
 
