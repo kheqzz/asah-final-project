@@ -1,9 +1,9 @@
-# Tel-U Coffee AI Forecasting Service (v2.2.0)
+# Tel-U Coffee AI Forecasting Service (v2.3.0)
 
-REST API layanan kecerdasan buatan untuk **Tim SYNAPSIX (A26-CS023)** dengan arsitektur **Hybrid Real-Time** yang menyediakan:
-1. **Prediksi Kebutuhan Stok Jangka Pendek** menggunakan model **Linear Regression** untuk 11 bahan baku utama (status `CRITICAL`, `WARNING`, dan `SAFE`).
+REST API layanan kecerdasan buatan untuk **Tim SYNAPSIX (A26-CS023)** dengan arsitektur **Hybrid Real-Time** dan deteksi bahan baku dinamis (**33 bahan baku**) yang menyediakan:
+1. **Prediksi Kebutuhan Stok Jangka Pendek** menggunakan model **Linear Regression** untuk seluruh bahan baku di dataset (status `CRITICAL`, `WARNING`, dan `SAFE`), termasuk penanganan aman untuk bahan dengan pemakaian harian `0`.
 2. **Analisis Tren Bulanan Dinamis** (perbandingan otomatis 2 bulan terakhir beserta estimasi restock 26 hari kerja).
-3. **Insight Transaksi** (Top 5 menu terlaris & jam sibuk operasional).
+3. **Insight Transaksi** (Top 5 menu terlaris & 3 jam tersibuk operasional).
 4. **Rekomendasi Belanja & Operasional (Generative AI)** berbasis **Gemini API** dengan mekanisme *fallback* otomatis.
 
 ---
@@ -22,8 +22,8 @@ REST API layanan kecerdasan buatan untuk **Tim SYNAPSIX (A26-CS023)** dengan ars
 GET /
 ```
 
-### 2. Daftar Referensi 11 Bahan Baku (Untuk Seeding DB)
-Gunakan endpoint ini untuk menyamakan `ingredient_id` (`1`–`11`) di database Full-Stack.
+### 2. Daftar Referensi Seluruh Bahan Baku (Untuk Seeding DB)
+Mengembalikan seluruh **33 bahan baku** beserta `ingredient_id` resmi (`1`–`33`) dan satuannya (`gr/ml` atau `pcs`) untuk sinkronisasi tabel `ingredients` di database Full-Stack.
 ```http
 GET /api/ai/ingredients
 ```
@@ -56,6 +56,7 @@ Content-Type: application/json
   ]
 }
 ```
+*(Catatan: Selain `ingredient_id`, payload juga menerima `ingredient_name` secara case-insensitive).*
 
 #### Contoh Integrasi (`JavaScript / Fetch`)
 ```javascript
@@ -81,7 +82,7 @@ GET /api/ai/forecast?days=6&include_ai_summary=true
 | Parameter | Tipe | Default | Rentang | Keterangan |
 | :--- | :--- | :--- | :--- | :--- |
 | `days` | `integer` | `6` | `1` – `30` | Jumlah hari kerja yang diprediksi (`6` = Senin–Sabtu). |
-| `include_ai_summary` | `boolean` | `true` | `true` / `false` | Sertakan teks rekomendasi belanja dari Gemini AI. Set `false` untuk respons instan tanpa LLM. |
+| `include_ai_summary` | `boolean` | `true` | `true` / `false` | Sertakan teks rekomendasi belanja dari Gemini AI. Set `false` untuk respons instan tanpa memanggil LLM. |
 
 ---
 
@@ -89,8 +90,10 @@ GET /api/ai/forecast?days=6&include_ai_summary=true
 
 Struktur respons `GET` dan `POST` identik:
 * **`data_source_mode`**: `"hybrid_realtime"` (jika ada input dari DB) atau `"historical_baseline"`.
-* **`realtime_updates_applied`**: Jumlah `stocks_updated`, `daily_usages_added`, dan `transactions_added` yang berhasil diproses.
-* **`data`**: Array 11 bahan berisi `current_stock`, `predicted_daily_usage`, `days_until_empty`, `recommended_restock`, dan `alert_status` (`CRITICAL`, `WARNING`, `SAFE`).
+* **`total_ingredients`**: Jumlah total bahan baku yang diproses (`33`).
+* **`realtime_updates_applied`**: Jumlah `stocks_updated`, `daily_usages_added`, dan `transactions_added` yang diterapkan.
+* **`data`**: Array seluruh bahan baku berisi `current_stock`, `predicted_daily_usage`, `days_until_empty`, `recommended_restock`, dan `alert_status` (`CRITICAL`, `WARNING`, `SAFE`).
+  * **Catatan UI:** Bahan dengan `predicted_daily_usage: 0` mengembalikan `"days_until_empty": null` dan `"recommended_restock": 0` — tampilkan sebagai `"-"` atau `"Tidak terpakai"` di Frontend.
 * **`monthly_trend_data`**: Perbandingan rata-rata harian 2 bulan terakhir (`trend_percentage`, `trend_direction`: `NAIK`/`STABIL`/`TURUN`, dan `recommended_monthly_restock`).
 * **`transaction_insights`**: `top_5_menus` dan `peak_hours_wib`.
 * **`ai_recommendation`**: Teks rekomendasi dalam format **Markdown** (disarankan dirender di Frontend menggunakan `react-markdown`).
@@ -111,7 +114,7 @@ Struktur respons `GET` dan `POST` identik:
    ```bash
    pip install -r requirements.txt
    ```
-4. Buat file `.env` di dalam folder `ai-service/`:
+4. Buat file `.env` di dalam folder `ai-service/` dan isi API key Gemini:
    ```env
    GEMINI_API_KEY=your_gemini_api_key_here
    ```

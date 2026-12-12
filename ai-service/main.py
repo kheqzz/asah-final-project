@@ -1,4 +1,5 @@
 import os
+import re
 from datetime import datetime, timezone
 from typing import Dict, List, Optional, Tuple
 
@@ -46,7 +47,7 @@ NON_INGREDIENT_COLS = {
     "tanggal", "date", "hari", "day_of_week", "is_saturday", "unnamed: 0"
 }
 
-PCS_KEYWORDS = ("cup", "gelas", "sedotan", "straw", "lid", "tutup", "pcs")
+PCS_KEYWORDS = {"cup", "gelas", "sedotan", "straw", "lid", "tutup", "pcs"}
 
 PCS_TO_GRAMS = {
     "Kopi": 1000,
@@ -126,8 +127,8 @@ class ForecastRequest(BaseModel):
 # Helper Functions
 # ==========================================
 def is_pcs_item(item_name: str) -> bool:
-    low = item_name.lower()
-    return any(kw in low for kw in PCS_KEYWORDS)
+    words = set(re.findall(r"[a-z]+", item_name.lower()))
+    return bool(words & PCS_KEYWORDS)
 
 
 def get_item_unit(item_name: str) -> str:
