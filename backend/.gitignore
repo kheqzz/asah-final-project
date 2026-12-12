@@ -1,0 +1,15 @@
+HEAD
+.mypy_cache
+.hf-space
+data-science/ml_pipeline_linear_regression.ipynb
+data-science/data/archive_v0
+data-science/models
+data-science/outputs
+data-science/sintetic_data.ipynb
+hf-space
+
+node_modules/
+.env
+coverage/
+src/generated/prisma/
+28a92a4 (feat(backend): add inventory, transaction, and order APIs)
