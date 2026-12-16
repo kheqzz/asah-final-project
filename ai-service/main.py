@@ -446,6 +446,20 @@ def compute_monthly_trend(df_usage: pd.DataFrame, stok_map: dict, all_items: Lis
     return periode_info, monthly_rows
 
 
+def clean_plain_text(text: str) -> str:
+    """Membersihkan sisa simbol Markdown agar rapi saat dirender sebagai plain text."""
+    # Hapus heading markdown (### Judul -> Judul)
+    text = re.sub(r"^\s*#{1,6}\s*", "", text, flags=re.MULTILINE)
+    # Hapus bold/italic (**teks** atau *teks* -> teks)
+    text = re.sub(r"\*\*(.+?)\*\*", r"\1", text)
+    text = re.sub(r"(?<!\w)\*(.+?)\*(?!\w)", r"\1", text)
+    # Ubah bullet markdown (* item atau - item) menjadi bullet rapi (• item)
+    text = re.sub(r"^(\s*)[*-]\s+", r"\1• ", text, flags=re.MULTILINE)
+    # Rapikan baris kosong berlebihan (maksimal 1 baris kosong antar bagian)
+    text = re.sub(r"\n{3,}", "\n\n", text)
+    return text.strip()
+
+
 def generate_ai_summary(
     df_forecast: pd.DataFrame,
     df_monthly: pd.DataFrame,
@@ -461,7 +475,6 @@ def generate_ai_summary(
     top_menu_str = ", ".join([f"{k} ({v} cup)" for k, v in top_menus.items()])
     peak_hour_str = ", ".join(peak_hours)
 
-    # Format tabel agar nilai None (tidak ada pemakaian) terbaca jelas oleh LLM
     df_forecast_display = df_forecast.copy()
     df_forecast_display["days_until_empty"] = df_forecast_display["days_until_empty"].apply(
         lambda x: "Tidak terpakai" if pd.isna(x) else x
@@ -480,12 +493,27 @@ Jam Paling Sibuk: pukul {peak_hour_str} WIB.
 {df_monthly.to_string(index=False)}
 
 Tugas kamu:
-1. Buat ringkasan kondisi stok saat ini secara singkat (maksimal 2 kalimat), kaitkan dengan menu terlaris.
-2. Urutkan daftar belanja mendesak ({days} hari ke depan) berdasarkan prioritas: mulai dari status CRITICAL, lalu WARNING. Sebutkan nama bahan, jumlah rekomendasi restock, dan satuannya. Abaikan bahan yang pemakaian hariannya 0 (tidak perlu dibeli).
-3. Berikan ringkasan rencana belanja 1 bulan ke depan (26 hari kerja) berdasarkan tren penjualan ({periode_info}): soroti bahan yang trennya NAIK agar kuota belanjanya ditambah, dan ingatkan bahan yang trennya TURUN atau pemakaiannya 0 agar tidak overstock.
-4. Berikan 1 saran operasional konkret terkait waktu restock sebelum jam sibuk ({peak_hour_str} WIB) agar kasir tidak membatalkan pesanan.
+Tulis laporan ringkas yang langsung siap ditampilkan di dashboard operasional (TANPA kalimat sapaan pembuka seperti "Halo!" atau penutup).
+WAJIB ikuti aturan format berikut:
+- JANGAN gunakan simbol Markdown apa pun (dilarang keras memakai **, *, #, _, atau backtick).
+- Gunakan format persis seperti struktur di bawah ini dengan bullet simbol "•":
 
-Gunakan bahasa Indonesia yang profesional, ringkas, dan langsung bisa dipraktikkan oleh Manajer Operasional.
+1. RINGKASAN KONDISI STOK
+(Maksimal 2 kalimat singkat, kaitkan dengan menu terlaris.)
+
+2. DAFTAR BELANJA MENDESAK ({days} HARI KE DEPAN)
+• [CRITICAL] Nama Bahan: restock X satuan
+• [WARNING] Nama Bahan: restock X satuan
+(Urutkan dari CRITICAL lalu WARNING. Abaikan bahan yang pemakaian hariannya 0.)
+
+3. RENCANA BELANJA 1 BULAN ({periode_info})
+• Tren NAIK (Tambah Kuota): sebutkan bahan utama yang naik signifikan beserta rekomendasi restock-nya.
+• Tren TURUN / Tidak Terpakai (Hindari Overstock): sebutkan bahan yang turun atau pemakaiannya 0 agar pembelian disesuaikan/dihentikan.
+
+4. SARAN OPERASIONAL
+(1 kalimat konkret terkait waktu restock sebelum jam sibuk {peak_hour_str} WIB agar kasir tidak membatalkan pesanan.)
+
+Gunakan bahasa Indonesia yang profesional, padat, dan langsung bisa dipraktikkan oleh Manajer Operasional.
 """
     try:
         client = genai.Client(api_key=GEMINI_API_KEY)
@@ -493,17 +521,19 @@ Gunakan bahasa Indonesia yang profesional, ringkas, dan langsung bisa dipraktikk
             model="gemini-2.5-flash",
             contents=prompt,
         )
-        return response.text or "Rekomendasi AI belum tersedia saat ini."
+        raw_text = response.text or "Rekomendasi AI belum tersedia saat ini."
+        return clean_plain_text(raw_text)
     except Exception as e:
         print(f"[Gemini Fallback Error] {e}")
         urgent = df_forecast[df_forecast["alert_status"].isin(["CRITICAL", "WARNING"])]
         items_str = ", ".join(
-            f"**{r['ingredient_name']}** (+{r['recommended_restock']} {r['unit']})"
+            f"{r['ingredient_name']} (+{r['recommended_restock']} {r['unit']})"
             for _, r in urgent.iterrows()
         )
         return (
-            f"**Rekomendasi Cepat (Mode Fallback):** Prioritas restock sebelum jam sibuk "
-            f"({peak_hour_str} WIB): {items_str or 'Semua stok saat ini dalam kondisi aman'}."
+            f"REKOMENDASI CEPAT (MODE FALLBACK)\n"
+            f"• Prioritas restock sebelum jam sibuk ({peak_hour_str} WIB): "
+            f"{items_str or 'Semua stok saat ini dalam kondisi aman'}."
         )
 
 
