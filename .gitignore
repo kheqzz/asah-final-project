@@ -6,6 +6,7 @@ data-science/models
 data-science/outputs
 data-science/sintetic_data.ipynb
 hf-space
+.vscode/
 
 # Environment & secrets
 .env
