@@ -7,6 +7,7 @@ data-science/outputs
 data-science/sintetic_data.ipynb
 hf-space
 .vscode/
+*.joblib
 
 # Environment & secrets
 .env

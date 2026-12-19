@@ -1,21 +1,71 @@
 # Tel-U Coffee AI Forecasting Service (v2.3.0)
 
-REST API layanan kecerdasan buatan untuk **Tim SYNAPSIX (A26-CS023)** dengan arsitektur **Hybrid Real-Time** dan deteksi bahan baku dinamis (**33 bahan baku**) yang menyediakan:
-1. **Prediksi Kebutuhan Stok Jangka Pendek** menggunakan model **Linear Regression** untuk seluruh bahan baku di dataset (status `CRITICAL`, `WARNING`, dan `SAFE`), termasuk penanganan aman untuk bahan dengan pemakaian harian `0`.
-2. **Analisis Tren Bulanan Dinamis** (perbandingan otomatis 2 bulan terakhir beserta estimasi restock 26 hari kerja).
-3. **Insight Transaksi** (Top 5 menu terlaris & 3 jam tersibuk operasional).
-4. **Rekomendasi Belanja & Operasional (Generative AI)** berbasis **Gemini API** dengan mekanisme *fallback* otomatis.
+REST API layanan kecerdasan buatan untuk **Tim SYNAPSIX (A26-CS023)** pada Capstone Project Asah 2026 (Mitra UMKM: **Tel-U Coffee Purwokerto**). Layanan ini menerapkan arsitektur **Hybrid Real-Time** dengan deteksi dinamis untuk **33 bahan baku** yang menyediakan:
+1. **Prediksi Kebutuhan Stok Jangka Pendek (6 Hari Kerja)** menggunakan **Linear Regression** untuk seluruh 33 bahan baku (status `CRITICAL`, `WARNING`, dan `SAFE`), termasuk penanganan aman untuk bahan dengan pemakaian harian `0`.
+2. **Analisis Tren Bulanan Dinamis** (perbandingan otomatis 2 bulan terakhir beserta proyeksi restock 26 hari kerja).
+3. **Insight Transaksi** (Top 5 menu terlaris & 3 jam tersibuk operasional WIB).
+4. **Rekomendasi Belanja & Operasional (Generative AI)** berbasis **Google Gemini 2.5 Flash API** dengan mekanisme *fallback* otomatis.
 
 ---
 
-## Live Deployment (Production)
+## 1. Permasalahan, Pengguna Sasaran, & Kondisi Sebelumnya
+
+* **Permasalahan yang Diselesaikan:** Kafe kesulitan memprediksi kebutuhan restock bahan baku secara akurat sesuai pola keramaian kampus, sehingga rentan mengalami kehabisan bahan (*stockout*) di jam sibuk yang memicu pembatalan pesanan maupun belanja berlebih (*overstock*).
+* **Pengguna Sasaran:** **Manajer Operasional** (untuk perencanaan belanja & pantauan tren stok) serta **Kasir/Barista** secara tidak langsung (untuk menjamin ketersediaan bahan baku di jam sibuk).
+* **Penanganan Sebelum Solusi:** Pengecekan sisa bahan baku (kopi, susu, *cup* plastik, dll.) dilakukan secara manual dan baru dilaporkan lewat WhatsApp saat *closing shift*, sementara penentuan jumlah belanja masih mengandalkan intuisi tanpa data riwayat pemakaian terstruktur.
+
+---
+
+## 2. Sumber Data, API, & Library
+
+| Komponen | Sumber / Pustaka | Keterangan & Batasan |
+| :--- | :--- | :--- |
+| **Data Primer UMKM** | Daftar menu & komposisi resep (`stok_telkop.csv` dari olahan data Tel-U Coffee Purwokerto) | Diperoleh atas izin PIC UMKM khusus untuk Capstone 2026; tidak mencakup data omzet atau data pribadi pelanggan. |
+| **Data Simulasi (Sintetis)** | `synthetic_daily_usage.csv`, `synthetic_transactions.csv`, `data_gabungan.csv` (disiapkan oleh tim Data Science A26-CS023) | Disintesis berdasarkan resep aktual UMKM dan pola operasional kampus (53 hari operasional, Senin–Sabtu, Minggu libur) karena data omzet riil bersifat rahasia. |
+| **Framework & ML Libraries** | Python 3.11, `FastAPI`, `Uvicorn`, `Pydantic`, `Pandas`, `NumPy`, `Scikit-Learn` | Pustaka *open-source* untuk *preprocessing*, pelatihan model regresi, dan *REST API serving*. |
+| **Generative AI API** | `google-genai` (**Gemini 2.5 Flash**) | API model *proprietary* sebagai fitur tambahan penyusun ringkasan prioritas belanja (dilengkapi teks *fallback* otomatis jika kuota/jaringan terkendala). |
+
+---
+
+## 3. Preprocessing, Evaluasi Model, & Tautan Model AI
+
+### Tahapan Preprocessing Data
+1. Penyeragaman tipe data `tanggal` ke format `datetime` dan pembersihan spasi berlebih pada nama bahan baku (`str.strip()`).
+2. Penggabungan kolom `total_transaksi` dari `data_gabungan.csv` sebagai pemakaian harian `Cup Plastik` (`pcs`), serta standarisasi satuan bahan baku (`gr/ml` dan `pcs`).
+3. Pemeriksaan *missing values* (`0` nilai hilang pada 53 hari operasional) dan pengurutan kronologis.
+4. *Feature engineering* deret waktu: `day_of_week`, `is_saturday`, `lag_1` (pemakaian 1 hari sebelumnya), dan `rolling_mean_6` (rata-rata bergerak 6 hari operasional).
+5. Pembagian data berbasis urutan waktu (*time-based split* **80% latih / 20% uji**) untuk mencegah kebocoran data (*data leakage*).
+
+### Perbandingan Performa Model
+Evaluasi dilakukan pada data uji yang sama (pemakaian harian bahan utama **Kopi** dalam gram) dengan metrik **MAE** dan **RMSE**:
+
+| Model | MAE (gram) | RMSE (gram) |
+| :--- | :---: | :---: |
+| 6-Day Moving Average *(Baseline)* | 331.67 | 395.86 |
+| **Linear Regression *(Terpilih)*** | **253.27** | **320.70** |
+| Random Forest Regressor (`n_estimators=100, max_depth=4`) | 250.84 | 325.65 |
+
+**Alasan Pemilihan Model Terbaik (`Linear Regression`):**
+* Menghasilkan **RMSE terendah (`320.70` gram)** sehingga lebih stabil dan tidak rentan terhadap lonjakan galat besar pada fluktuasi pemakaian harian.
+* Selisih MAE terhadap Random Forest sangat tipis (`~2,43` gram), namun jauh lebih tahan terhadap *overfitting* pada dataset berukuran 53 hari operasional.
+* Ringan dan cepat untuk dilatih ulang secara dinamis (*on-the-fly*) pada arsitektur **Hybrid Real-Time** di server *free-tier* Railway.
+
+Detail eksperimen lengkap tersedia pada notebook [`notebooks/Tel_U_Coffee_AI_forecasting.ipynb`](./notebooks/Tel_U_Coffee_AI_forecasting.ipynb).
+
+### Tautan Model AI (Google Drive)
+* **Google Drive Folder Model AI:** `https://drive.google.com/drive/folders/1UBgtvnUI5Y11eCdI5fmY6tLdHvxevYM9?usp=drive_link` *(akses Viewer diberikan kepada `capstone@student.devacademy.id`)*.
+* **Cara Memuat Model:** Pada layanan produksi (`main.py`), model Linear Regression dilatih secara dinamis (*on-the-fly*) mengikuti pembaruan data *Hybrid Real-Time* dari database Backend. Artefak model *baseline* terlatih (`baseline_linear_regression_models.joblib`) disediakan di Google Drive untuk keperluan verifikasi dan replikasi menggunakan `joblib.load(...)`.
+
+---
+
+## 4. Live Deployment (Production)
 
 * **Base URL:** `https://asah-final-project-production.up.railway.app`
 * **Interactive Swagger Docs:** `https://asah-final-project-production.up.railway.app/docs`
 
 ---
 
-## Dokumentasi Endpoint
+## 5. Dokumentasi Endpoint
 
 ### 1. Health Check
 ```http
@@ -86,7 +136,7 @@ GET /api/ai/forecast?days=6&include_ai_summary=true
 
 ---
 
-## Struktur Response (`200 OK`)
+## 6. Struktur Response (`200 OK`)
 
 Struktur respons `GET` dan `POST` identik:
 * **`data_source_mode`**: `"hybrid_realtime"` (jika ada input dari DB) atau `"historical_baseline"`.
@@ -100,7 +150,7 @@ Struktur respons `GET` dan `POST` identik:
 
 ---
 
-## Menjalankan Secara Lokal
+## 7. Menjalankan Secara Lokal
 
 1. Masuk ke folder `ai-service` dan buat *virtual environment*:
    ```bash
@@ -108,13 +158,13 @@ Struktur respons `GET` dan `POST` identik:
    python -m venv venv
    ```
 2. Aktifkan *virtual environment*:
-   * **Windows (PowerShell):** `.\venv\Scripts\activate`
+   * **Windows (PowerShell):** `.\venv\Scripts\Activate.ps1`
    * **macOS / Linux:** `source venv/bin/activate`
 3. Install dependensi:
    ```bash
    pip install -r requirements.txt
    ```
-4. Buat file `.env` di dalam folder `ai-service/` dan isi API key Gemini:
+4. Salin `.env.example` menjadi `.env` di dalam folder `ai-service/` dan isi API key Gemini:
    ```env
    GEMINI_API_KEY=your_gemini_api_key_here
    ```
