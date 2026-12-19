@@ -6,3 +6,24 @@ data-science/models
 data-science/outputs
 data-science/sintetic_data.ipynb
 hf-space
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Dependencies & build
+node_modules/
+dist/
+build/
+
+# Python cache & virtual env
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+temp
