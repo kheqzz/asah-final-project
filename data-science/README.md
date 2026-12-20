@@ -29,7 +29,7 @@ Shift dibagi dari jam transaksi: **pagi** 09.00–11.59 · **siang** 12.00–14.
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
+source .venv/bin/activate
 pip install -r requirements.txt
 
 jupyter notebook
