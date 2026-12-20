@@ -56,8 +56,8 @@ tanggal, jumlah bahan/menu yang ditampilkan, dan bahan yang digrafikkan.
 
 ## Isi folder
 
-| File                        | Isi                                                                  |
-| --------------------------- | -------------------------------------------------------------------- |
-| `data/`                     | data stok asli + data sintetis hasil notebook 1                      |
-| `data_analysis_exported.py` | logika `data_analysis.ipynb` dalam bentuk fungsi (dipakai dashboard) |
-| `data_analysis_dash.py`     | dashboard EDA (Streamlit)                                            |
+| File                        | Isi                                                          |
+| --------------------------- | ------------------------------------------------------------ |
+| `data/`                     | data stok asli + data sintetis hasil notebook 1              |
+| `data_analysis_exported.py` | hasil export dari data_analysis.ipynb yang sudah disesuaikan |
+| `data_analysis_dash.py`     | dashboard EDA (Streamlit)                                    |
