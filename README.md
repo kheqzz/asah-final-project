@@ -25,8 +25,8 @@ Proyek ini menghadirkan aplikasi web kasir dan manajemen inventaris *end-to-end*
 | :--- | :--- | :--- |
 | **Aplikasi Web Live (Frontend)** | [https://frontend-tel-u-coffe-purwokerto.vercel.app](https://frontend-tel-u-coffe-purwokerto.vercel.app) | Antarmuka responsif untuk Kasir, Barista, dan Manajer (Vercel) |
 | **AI Service & Swagger UI** | [https://asah-final-project-production.up.railway.app/docs](https://asah-final-project-production.up.railway.app/docs) | FastAPI v2.3.0 interaktif di Railway *(permintaan awal dapat mengalami cold start beberapa detik)* |
-| **Backend REST API** | `https://backend-telucoffe-purwokerto.onrender.com/` | Express 5 + Prisma 7 + PostgreSQL Supabase (Render) |
-| **Artefak Model AI (Google Drive)** | `https://drive.google.com/drive/folders/1UBgtvnUI5Y11eCdI5fmY6tLdHvxevYM9?usp=drive_link` | Model *baseline* terlatih (`.joblib`/`.pkl`), dataset latih sintetis, & metrik evaluasi |
+| **Backend REST API** | [https://backend-telucoffe-purwokerto.onrender.com/] | Express 5 + Prisma 7 + PostgreSQL Supabase (Render) |
+| **Artefak Model AI (Google Drive)** | [https://drive.google.com/drive/folders/1UBgtvnUI5Y11eCdI5fmY6tLdHvxevYM9?usp=drive_link] | Model *baseline* terlatih (`.joblib`/`.pkl`), dataset latih sintetis, & metrik evaluasi |
 
 > **Catatan Akses Akun Demo:** Kredensial akun uji untuk peran *Kasir*, *Barista*, dan *Manajer* tidak dicantumkan di repositori demi keamanan data dan diserahkan melalui kanal terbatas kepada asesor/UMKM.
 
