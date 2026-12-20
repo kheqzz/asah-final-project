@@ -37,10 +37,10 @@ jupyter notebook
 
 Lalu buka notebook sesuai urutan:
 
-| Urutan | Notebook | Isi |
-|---|---|---|
-| 1 | `sintetic_data.ipynb` | membuat dataset sintetis dari resep menu |
-| 2 | `data_analysis.ipynb` | EDA: stok, pemakaian, transaksi, analisis shift, kecukupan stok sampai restok berikutnya, dan jawaban 3 pertanyaan bisnis |
+| Urutan | Notebook              | Isi                                                                                                                       |
+| ------ | --------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| 1      | `sintetic_data.ipynb` | membuat dataset sintetis dari resep menu                                                                                  |
+| 2      | `data_analysis.ipynb` | EDA: stok, pemakaian, transaksi, analisis shift, kecukupan stok sampai restok berikutnya, dan jawaban 3 pertanyaan bisnis |
 
 Jalankan notebook **dari folder ini** (bukan dari folder lain), karena ada notebook yang
 mengimpor `data_analysis_exported.py` di folder yang sama.
@@ -56,9 +56,8 @@ tanggal, jumlah bahan/menu yang ditampilkan, dan bahan yang digrafikkan.
 
 ## Isi folder
 
-| File | Isi |
-|---|---|
-| `data/` | data stok asli + data sintetis hasil notebook 1 |
+| File                        | Isi                                                                  |
+| --------------------------- | -------------------------------------------------------------------- |
+| `data/`                     | data stok asli + data sintetis hasil notebook 1                      |
 | `data_analysis_exported.py` | logika `data_analysis.ipynb` dalam bentuk fungsi (dipakai dashboard) |
-| `data_analysis_dash.py` | dashboard EDA (Streamlit) |
-| `arsip_forecasting/` | file forecasting lama, tidak dipakai lagi di folder ini |
+| `data_analysis_dash.py`     | dashboard EDA (Streamlit)                                            |
