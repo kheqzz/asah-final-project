@@ -1,4 +1,16 @@
-matplotlib==3.10.8 ## KEEP
-matplotlib-inline==0.2.1 ## KEEP
-pandas==2.3.3 # KEEP
-seaborn==0.13.2 # KEEP
+pandas==2.3.3
+numpy==2.3.5
+scipy==1.17.1
+
+# --- grafik di notebook
+matplotlib==3.10.8
+seaborn==0.13.2
+
+# --- machine learning
+scikit-learn==1.6.1
+joblib==1.5.3
+
+# --- dashboard (Streamlit) dan grafiknya
+streamlit==1.62.0
+plotly==7.0.0
+altair==6.2.2

@@ -2,12 +2,14 @@
 .hf-space
 data-science/ml_pipeline_linear_regression.ipynb
 data-science/data/archive_v0
+forecasting_harian_per_bahan.ipynb
 data-science/models
 data-science/outputs
-data-science/sintetic_data.ipynb
+
 hf-space
 .vscode/
 *.joblib
+data-science/__pycache__
 
 # Environment & secrets
 .env
